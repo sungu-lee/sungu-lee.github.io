@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-29T01:54:31Z",
+  "updated": "2026-11-30T02:31:34Z",
   "sources": [
     "arXiv"
   ],
   "count": 18,
-  "aiCount": 16,
+  "aiCount": 15,
   "categories": [
     "High-resolution EO",
     "Standard products · L1",
@@ -53,15 +53,6 @@
     },
     {
       "source": "arXiv",
-      "cat": "High-resolution EO",
-      "title": "Sequential Monitoring of Image Streams Using Energy Statistics",
-      "url": "https://arxiv.org/abs/2611.30700v1",
-      "date": "2026-11-23",
-      "summary": "Sequential monitoring of image data is a high-velocity, high-dimensional big data problem in statistics and machine learning, with wide applications in manufacturing industries, satellite imaging, medical diagnostics, and remote sensing. T…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
       "cat": "L2 value-added",
       "title": "SpectralRoute: Adaptive Spectral Routing for Training-Free Open-Vocabulary Hyperspectral Segmentation",
       "url": "https://arxiv.org/abs/2611.29919v1",
@@ -71,11 +62,11 @@
     },
     {
       "source": "arXiv",
-      "cat": "Multi-sensor fusion",
-      "title": "FM4SAR-Bench 1.0: Towards A Fair Benchmark for Evaluating Foundation Models for SAR Image Interpretation",
-      "url": "https://arxiv.org/abs/2611.27158v1",
+      "cat": "Optical · multispectral",
+      "title": "One Model, Many Depths: Straightening Latent Trajectories for Post-Hoc Depth Reduction",
+      "url": "https://arxiv.org/abs/2611.35011v1",
       "date": "2026-11-20",
-      "summary": "Foundation models have advanced SAR image interpretation but created a heterogeneous, fragmented model ecosystem. Existing models differ substantially in their input, training data, objectives, architectures, and release policy, yet the fi…",
+      "summary": "Stacked layers in a transformer can be read as steps of a discretized ODE acting on a latent state. In standard models, this latent trajectory is strongly curved, and pruning layers after training sharply degrades performance. We propose a…",
       "ai": true
     },
     {
@@ -161,20 +152,29 @@
     },
     {
       "source": "arXiv",
+      "cat": "Multi-sensor fusion",
+      "title": "Interventional Analysis of Evidence Faithfulness in Generative Cloud Removal",
+      "url": "https://arxiv.org/abs/2611.35527v1",
+      "date": "2026-11-26",
+      "summary": "Cloud-free reconstruction from heavily obscured satellite imagery is inherently ambiguous. Task-specific restoration models may produce conservative or incom- plete outputs, whereas a strong pretrained generative prior enables sharper and …",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "High-resolution EO",
+      "title": "Anvil cirrus suppresses tropical altocumulus",
+      "url": "https://arxiv.org/abs/2611.35256v1",
+      "date": "2026-11-25",
+      "summary": "Tropical cloudiness in convective regions has three modes: boundary layer, mid-tropospheric, and cirrus clouds. In this study, we explore tropical cloudiness with a focus on the role of mid-tropospheric altocumulus and its formation. First…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
       "cat": "L2 value-added",
       "title": "Interpreting Speckle Effects Through Neuron Interventions",
       "url": "https://arxiv.org/abs/2611.33632v1",
       "date": "2026-11-25",
       "summary": "Speckle, the multiplicative noise inherent to synthetic aperture radar (SAR) imaging, reduces the performance of pretrained SAR models. We use interpretability methods to examine its effects inside pretrained vision models. We identify neu…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "SAR",
-      "title": "MOVR-SAR: A Multi-resolution SAR Registration Dataset under Orbit-crossing and View-variant Imaging Differences",
-      "url": "https://arxiv.org/abs/2611.33673v1",
-      "date": "2026-11-25",
-      "summary": "Synthetic aperture radar (SAR) image registration under varying acquisition geometries is challenging because orbit direction, look side, and incidence angle affect backscatter, terrain-induced distortion, and feature visibility. However, …",
       "ai": false
     }
   ]
