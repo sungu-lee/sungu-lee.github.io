@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-30T02:31:34Z",
+  "updated": "2026-12-01T09:46:07Z",
   "sources": [
     "arXiv"
   ],
   "count": 18,
-  "aiCount": 15,
+  "aiCount": 14,
   "categories": [
     "High-resolution EO",
     "Standard products · L1",
@@ -18,6 +18,60 @@
     {
       "source": "arXiv",
       "cat": "L2 value-added",
+      "title": "Towards True Multispectral Vision-Language Models for Earth Observation",
+      "url": "https://arxiv.org/abs/2611.40970v1",
+      "date": "2026-11-30",
+      "summary": "Vision-language models (VLMs) are highly attractive for Earth Observation (EO), where labeled data are scarce and tasks are diverse, as they allow downstream tasks to be specified in natural language. However, general-purpose VLMs such as …",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "Multi-sensor fusion",
+      "title": "EAGLE: Evidence-Aware Generative LatEnts for Any-Modal Earth Observation",
+      "url": "https://arxiv.org/abs/2611.39279v1",
+      "date": "2026-11-29",
+      "summary": "Earth observation sensors measure different properties of a scene, but their availability varies across locations and dates. Reconstructing missing observations requires combining the available evidence while accounting for information tha…",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "L2 value-added",
+      "title": "Look Back Before You Change: Exploring Multimodal LLM Feedback for Training-free Open-Vocabulary Change Detection",
+      "url": "https://arxiv.org/abs/2611.38701v1",
+      "date": "2026-11-28",
+      "summary": "Open-vocabulary change detection (OVCD) localizes changes specified by natural language queries in bi temporal remote sensing imagery. However, visual simi larities between land-cover categories and cross-temporal appearance variations can…",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "Multi-sensor fusion",
+      "title": "CMPF:Cross-modal Progressive Filtering for Referring Remote Sensing Image Segmentation",
+      "url": "https://arxiv.org/abs/2611.37033v1",
+      "date": "2026-11-27",
+      "summary": "Referring Remote Sensing Image Segmentation (RRSIS) aims to segment specific regions in remote sensing images guided by natural-language referring expressions. Although substantial progress has been made in improving vision-language alignm…",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "High-resolution EO",
+      "title": "GeomSat: Learning Geometric-Aware Representations for Very High Resolution Satellite Imagery",
+      "url": "https://arxiv.org/abs/2611.35769v1",
+      "date": "2026-11-26",
+      "summary": "Very-high-resolution (VHR) satellite imagery enables applications such as disaster management or environmental monitoring. Using these observations effectively requires recovering the geometry of the scene despite variations in viewpoint, …",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "L2 value-added",
+      "title": "Clay v1.5: An Open Sensor-Agnostic Earth Observation Foundation Model",
+      "url": "https://arxiv.org/abs/2611.35966v1",
+      "date": "2026-11-26",
+      "summary": "Earth observation imagery serves environmental, climate, and humanitarian work at global scale, but turning it into actionable insights often takes specialist pipelines and large amounts of compute. Foundation models aim to provide one reu…",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "L2 value-added",
       "title": "Assessing the Physical Interpretability of AlphaEarth Foundation Embeddings Through Multi-Sensor Satellite Time-Series Benchmarking for Agricultural Mapping",
       "url": "https://arxiv.org/abs/2611.34019v1",
       "date": "2026-11-25",
@@ -26,56 +80,20 @@
     },
     {
       "source": "arXiv",
-      "cat": "High-resolution EO",
-      "title": "Benchmarking Segmentation Models for Scalable Mangrove Mapping with Sentinel-1/2 Imagery",
-      "url": "https://arxiv.org/abs/2611.33369v1",
-      "date": "2026-11-24",
-      "summary": "Mangroves are dynamic coastal ecosystems that contribute to carbon storage, coastal protection and biodiversity conservation, but are vulnerable to climate change. Very-high-resolution imagery such as Pléiades enables detailed mangrove map…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
       "cat": "L2 value-added",
-      "title": "An Integrated Remote Sensing and Machine Learning Framework for Mapping Hazard Associated with Leached Metals",
-      "url": "https://arxiv.org/abs/2611.32505v1",
-      "date": "2026-11-24",
-      "summary": "This study integrates satellite remote sensing, groundwater monitoring, and machine learning to map leached-metal-associated hazards at four coal combustion residual (CCR) sites in Virginia, USA. Constituent-specific groundwater concentrat…",
+      "title": "LongEarth-Seek: Keeping Long-Horizon Remote Sensing Reasoning on Track through Process-Guided Evidence Seeking",
+      "url": "https://arxiv.org/abs/2611.38041v1",
+      "date": "2026-11-25",
+      "summary": "Understanding long-term surface change from remote sensing imagery requires identifying critical observations and maintaining coherent reasoning across extended temporal sequences. However, existing approaches face two fundamental challeng…",
       "ai": true
     },
     {
       "source": "arXiv",
-      "cat": "Multi-sensor fusion",
-      "title": "Resource-Efficient Multimodal Fusion for Early Rice Blast Forecasting in Sustainable Agriculture",
-      "url": "https://arxiv.org/abs/2611.33237v1",
-      "date": "2026-11-24",
-      "summary": "Resource-efficient artificial intelligence has become increasingly important for sustainable agriculture, where timely disease forecasting must be achieved under computational and energy constraints. Early estimation of rice blast can enha…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "L2 value-added",
+      "cat": "Optical · multispectral",
       "title": "SpectralRoute: Adaptive Spectral Routing for Training-Free Open-Vocabulary Hyperspectral Segmentation",
       "url": "https://arxiv.org/abs/2611.29919v1",
       "date": "2026-11-23",
       "summary": "Open-vocabulary semantic segmentation enables the recognition of arbitrary categories through natural language descriptions and has recently been extended from natural images to remote sensing. However, existing approaches primarily focus …",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "Optical · multispectral",
-      "title": "One Model, Many Depths: Straightening Latent Trajectories for Post-Hoc Depth Reduction",
-      "url": "https://arxiv.org/abs/2611.35011v1",
-      "date": "2026-11-20",
-      "summary": "Stacked layers in a transformer can be read as steps of a discretized ODE acting on a latent state. In standard models, this latent trajectory is strongly curved, and pruning layers after training sharply degrades performance. We propose a…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "Optical · multispectral",
-      "title": "Fusing Multimodal CNN Features with Structurally-Masked Transformers for Hierarchical Sub-Pixel Tree Species Mapping",
-      "url": "https://arxiv.org/abs/2611.25824v1",
-      "date": "2026-11-19",
-      "summary": "Precise forest species mapping using spaceborne hyperspectral data is challenging due to high spectral similarity and the inherent sub-pixel heterogeneity of natural forest stands. While traditional deep learning models exploit spatial con…",
       "ai": true
     },
     {
@@ -85,24 +103,6 @@
       "url": "https://arxiv.org/abs/2611.24827v1",
       "date": "2026-11-18",
       "summary": "The spectral range of the Field Imaging Nanosatellite for Crop residue Hyperspectral Mapping (FINCH), developed by the University of Toronto Aerospace Team's Space System Division, poses significant challenges for hyperspectral unmixing to…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "L2 value-added",
-      "title": "Lens: Training-Free Semantic Search for Cross-Tile Object and Scene Retrieval in Satellite Imagery",
-      "url": "https://arxiv.org/abs/2611.18251v1",
-      "date": "2026-11-13",
-      "summary": "We developed Lens, a training-free system for semantic object and scene search across large satellite mosaics that requires no detector trained for the class of interest. Lens represents each tile with a frozen, self-supervised vision tran…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "Hyperspectral",
-      "title": "Few-Shot Open-Set Hyperspectral Pixel-Wise Classification with Spatial Aware Label Propagation",
-      "url": "https://arxiv.org/abs/2611.17974v1",
-      "date": "2026-11-13",
-      "summary": "Pixelwise classification of hyperspectral images (HSI) is a fundamental task in remote sensing, but its deployment in real-world applications is often limited by the scarcity of labeled data and the presence of unknown classes at inference…",
       "ai": true
     },
     {
@@ -125,15 +125,6 @@
     },
     {
       "source": "arXiv",
-      "cat": "SAR",
-      "title": "Preserving the Manifold: Frozen Expert Alignment for Label-Efficient SAR Scene Understanding",
-      "url": "https://arxiv.org/abs/2610.25429v1",
-      "date": "2026-10-18",
-      "summary": "Cross-modal alignment of synthetic aperture radar (SAR) imagery to natural language is constrained by two distinct failures. The first is modality mismatch: text encoders pre-trained on optical imagery, such as CLIP, cannot be efficiently …",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
       "cat": "Standard products · L1",
       "title": "Multimodal Remote Sensing Image Registration: A Comprehensive Review, Challenges and Prospects",
       "url": "https://arxiv.org/abs/2610.11176v1",
@@ -152,29 +143,38 @@
     },
     {
       "source": "arXiv",
-      "cat": "Multi-sensor fusion",
-      "title": "Interventional Analysis of Evidence Faithfulness in Generative Cloud Removal",
-      "url": "https://arxiv.org/abs/2611.35527v1",
-      "date": "2026-11-26",
-      "summary": "Cloud-free reconstruction from heavily obscured satellite imagery is inherently ambiguous. Task-specific restoration models may produce conservative or incom- plete outputs, whereas a strong pretrained generative prior enables sharper and …",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
       "cat": "High-resolution EO",
-      "title": "Anvil cirrus suppresses tropical altocumulus",
-      "url": "https://arxiv.org/abs/2611.35256v1",
-      "date": "2026-11-25",
-      "summary": "Tropical cloudiness in convective regions has three modes: boundary layer, mid-tropospheric, and cirrus clouds. In this study, we explore tropical cloudiness with a focus on the role of mid-tropospheric altocumulus and its formation. First…",
+      "title": "TellusLoom: Weaving Knowledge into Synthetic Worlds for Dense Prediction in Remote Sensing",
+      "url": "https://arxiv.org/abs/2611.40887v1",
+      "date": "2026-11-30",
+      "summary": "Dense prediction in very-high-resolution (VHR) optical remote sensing requires costly manual annotations. Synthetic worlds provide scalable supervision, yet indiscriminate 3D asset and rendering complexity is costly and does not alone guar…",
       "ai": false
     },
     {
       "source": "arXiv",
-      "cat": "L2 value-added",
-      "title": "Interpreting Speckle Effects Through Neuron Interventions",
-      "url": "https://arxiv.org/abs/2611.33632v1",
-      "date": "2026-11-25",
-      "summary": "Speckle, the multiplicative noise inherent to synthetic aperture radar (SAR) imaging, reduces the performance of pretrained SAR models. We use interpretability methods to examine its effects inside pretrained vision models. We identify neu…",
+      "cat": "SAR",
+      "title": "SynSAR: A Scene-Scale Physics-Based SAR Simulator and Dataset for Remote Sensing",
+      "url": "https://arxiv.org/abs/2611.40899v1",
+      "date": "2026-11-30",
+      "summary": "Synthetic aperture radar (SAR) images the Earth by day and night and through clouds, but very-high-resolution (VHR) SAR analysis remains limited by scarce reliable supervision. Synthetic data offer a remedy, but SAR appearance is determine…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "Optical · multispectral",
+      "title": "Quantum-Inspired Multispectral Range Finding",
+      "url": "https://arxiv.org/abs/2611.41844v1",
+      "date": "2026-11-30",
+      "summary": "Optical remote sensing instruments either resolve the world in three dimensions through laser altimetry, or in two spatial dimensions and spectrum in hyperspectral imaging, but never in all four degrees of freedom simultaneously. Verticall…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "Hyperspectral",
+      "title": "HyperGPT: Toward Hyperspectral Image Understanding via Multimodal Large Language Models",
+      "url": "https://arxiv.org/abs/2611.40521v1",
+      "date": "2026-11-30",
+      "summary": "Multimodal large language models (MLLMs) have made substantial advances in visual understanding and natural language interaction, but they make limited use of the rich spectral information in hyperspectral imagery (HSI). Existing models ca…",
       "ai": false
     }
   ]
