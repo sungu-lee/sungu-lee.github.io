@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-01T09:46:07Z",
+  "updated": "2026-12-02T16:37:32Z",
   "sources": [
     "arXiv"
   ],
   "count": 18,
-  "aiCount": 14,
+  "aiCount": 10,
   "categories": [
     "High-resolution EO",
     "Standard products · L1",
@@ -17,9 +17,36 @@
   "items": [
     {
       "source": "arXiv",
+      "cat": "High-resolution EO",
+      "title": "Evaluating Super-Resolution Models for Real-World Sentinel-2 Applications: A Case Study",
+      "url": "https://arxiv.org/abs/2612.01662v1",
+      "date": "2026-12-01",
+      "summary": "High-resolution Earth observation data are crucial for applications such as agriculture, urban planning, and environmental monitoring. Although commercial satellites provide sub-meter imagery, open-access alternatives like Sentinel-2 are l…",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "High-resolution EO",
+      "title": "Mapping Slums from Satellite Imagery using Machine Learning",
+      "url": "https://arxiv.org/abs/2612.00453v1",
+      "date": "2026-11-30",
+      "summary": "Over a billion people live in slums, yet mapping them and keeping records current remains difficult, hindering service provision and tracking of Sustainable Development Goal 11.1. Census data are coarse and infrequently updated, while sate…",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "L2 value-added",
+      "title": "Detecting Prescribed Fire with AlphaEarth Foundations Embeddings",
+      "url": "https://arxiv.org/abs/2612.00313v1",
+      "date": "2026-11-30",
+      "summary": "Although wildfire activity is extensively mapped, prescribed fire is generally less comprehensively documented despite its importance for land management. We use AlphaEarth Foundations (AEF) embeddings, compact learned representations that…",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
       "cat": "L2 value-added",
       "title": "Towards True Multispectral Vision-Language Models for Earth Observation",
-      "url": "https://arxiv.org/abs/2611.40970v1",
+      "url": "https://arxiv.org/abs/2611.40970v2",
       "date": "2026-11-30",
       "summary": "Vision-language models (VLMs) are highly attractive for Earth Observation (EO), where labeled data are scarce and tasks are diverse, as they allow downstream tasks to be specified in natural language. However, general-purpose VLMs such as …",
       "ai": true
@@ -40,69 +67,6 @@
       "url": "https://arxiv.org/abs/2611.38701v1",
       "date": "2026-11-28",
       "summary": "Open-vocabulary change detection (OVCD) localizes changes specified by natural language queries in bi temporal remote sensing imagery. However, visual simi larities between land-cover categories and cross-temporal appearance variations can…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "Multi-sensor fusion",
-      "title": "CMPF:Cross-modal Progressive Filtering for Referring Remote Sensing Image Segmentation",
-      "url": "https://arxiv.org/abs/2611.37033v1",
-      "date": "2026-11-27",
-      "summary": "Referring Remote Sensing Image Segmentation (RRSIS) aims to segment specific regions in remote sensing images guided by natural-language referring expressions. Although substantial progress has been made in improving vision-language alignm…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "High-resolution EO",
-      "title": "GeomSat: Learning Geometric-Aware Representations for Very High Resolution Satellite Imagery",
-      "url": "https://arxiv.org/abs/2611.35769v1",
-      "date": "2026-11-26",
-      "summary": "Very-high-resolution (VHR) satellite imagery enables applications such as disaster management or environmental monitoring. Using these observations effectively requires recovering the geometry of the scene despite variations in viewpoint, …",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "L2 value-added",
-      "title": "Clay v1.5: An Open Sensor-Agnostic Earth Observation Foundation Model",
-      "url": "https://arxiv.org/abs/2611.35966v1",
-      "date": "2026-11-26",
-      "summary": "Earth observation imagery serves environmental, climate, and humanitarian work at global scale, but turning it into actionable insights often takes specialist pipelines and large amounts of compute. Foundation models aim to provide one reu…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "L2 value-added",
-      "title": "Assessing the Physical Interpretability of AlphaEarth Foundation Embeddings Through Multi-Sensor Satellite Time-Series Benchmarking for Agricultural Mapping",
-      "url": "https://arxiv.org/abs/2611.34019v1",
-      "date": "2026-11-25",
-      "summary": "Accurate and dynamic maps of agricultural LULC are important for agricultural water resource management, particularly in areas where water scarcity is prevalent, such as Morocco. Here, we evaluate the utility of AlphaEarth Foundation Model…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "L2 value-added",
-      "title": "LongEarth-Seek: Keeping Long-Horizon Remote Sensing Reasoning on Track through Process-Guided Evidence Seeking",
-      "url": "https://arxiv.org/abs/2611.38041v1",
-      "date": "2026-11-25",
-      "summary": "Understanding long-term surface change from remote sensing imagery requires identifying critical observations and maintaining coherent reasoning across extended temporal sequences. However, existing approaches face two fundamental challeng…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "Optical · multispectral",
-      "title": "SpectralRoute: Adaptive Spectral Routing for Training-Free Open-Vocabulary Hyperspectral Segmentation",
-      "url": "https://arxiv.org/abs/2611.29919v1",
-      "date": "2026-11-23",
-      "summary": "Open-vocabulary semantic segmentation enables the recognition of arbitrary categories through natural language descriptions and has recently been extended from natural images to remote sensing. However, existing approaches primarily focus …",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "Hyperspectral",
-      "title": "Synthesizing hyperspectral Data using generative Models to train spectral Unmixing Methods for low-cost Crop Residue Cover Mapping",
-      "url": "https://arxiv.org/abs/2611.24827v1",
-      "date": "2026-11-18",
-      "summary": "The spectral range of the Field Imaging Nanosatellite for Crop residue Hyperspectral Mapping (FINCH), developed by the University of Toronto Aerospace Team's Space System Division, poses significant challenges for hyperspectral unmixing to…",
       "ai": true
     },
     {
@@ -144,6 +108,51 @@
     {
       "source": "arXiv",
       "cat": "High-resolution EO",
+      "title": "Software-Defined Earth Sensor for Precision Attitude Determination in CubeSats: AI-Driven Landmark Recognition and FPGA-Accelerated Visual Navigation",
+      "url": "https://arxiv.org/abs/2612.01268v1",
+      "date": "2026-12-01",
+      "summary": "High-resolution Earth Observation from CubeSats demands precise, stable attitude. Star trackers provide that accuracy but are often too large, power-hungry and costly for CubeSats, so most attitude determination systems settle for 1 degree…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "High-resolution EO",
+      "title": "Single-pixel computational spectroscopy via reconfigurable multimode-fiber encoding",
+      "url": "https://arxiv.org/abs/2612.00883v1",
+      "date": "2026-12-01",
+      "summary": "Single-pixel computational spectroscopy offers a powerful approach to molecular spectroscopy and remote sensing, yet achieving sub-picometer spectral resolution remains challenging. Here, we demonstrate single-pixel computational spectrosc…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "L2 value-added",
+      "title": "Breaking Data Bottlenecks in Hyperspectral Remote Sensing: The OFA-HSI Dataset",
+      "url": "https://arxiv.org/abs/2612.00671v1",
+      "date": "2026-12-01",
+      "summary": "Hyperspectral remote sensing offers significant po- tential for Earth observation (EO). Its development remains con- strained by long-standing data limitations. Existing benchmark datasets are typically small and geographically restricted,…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "Optical · multispectral",
+      "title": "A Parallel Architecture and Implementation for Near-Lossless Hyperspectral Image Compression Based on CCSDS 123.0-B-2 With Scalable Data-Rate Performance",
+      "url": "https://arxiv.org/abs/2612.01224v1",
+      "date": "2026-12-01",
+      "summary": "Hyperspectral and multispectral imaging plays a crucial role in Earth observation, but the large data volumes require compression for storage and downlink. The CCSDS 123.0-B-2 standard, released in 2019, supports near-lossless compression …",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "Hyperspectral",
+      "title": "High-Performance Hardware Accelerators for Next Generation On-Board Data Processing",
+      "url": "https://arxiv.org/abs/2612.01244v1",
+      "date": "2026-12-01",
+      "summary": "Hyperspectral imaging is a key remote sensing technology. The explosive growth in hyperspectral image data volume (several TBs per orbit) and instrument data rates (in the range of 20 Gbps), compete with limited available on-board storage …",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "High-resolution EO",
       "title": "TellusLoom: Weaving Knowledge into Synthetic Worlds for Dense Prediction in Remote Sensing",
       "url": "https://arxiv.org/abs/2611.40887v1",
       "date": "2026-11-30",
@@ -166,15 +175,6 @@
       "url": "https://arxiv.org/abs/2611.41844v1",
       "date": "2026-11-30",
       "summary": "Optical remote sensing instruments either resolve the world in three dimensions through laser altimetry, or in two spatial dimensions and spectrum in hyperspectral imaging, but never in all four degrees of freedom simultaneously. Verticall…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "Hyperspectral",
-      "title": "HyperGPT: Toward Hyperspectral Image Understanding via Multimodal Large Language Models",
-      "url": "https://arxiv.org/abs/2611.40521v1",
-      "date": "2026-11-30",
-      "summary": "Multimodal large language models (MLLMs) have made substantial advances in visual understanding and natural language interaction, but they make limited use of the rich spectral information in hyperspectral imagery (HSI). Existing models ca…",
       "ai": false
     }
   ]
