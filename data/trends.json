@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-02T16:37:32Z",
+  "updated": "2026-12-04T10:33:32Z",
   "sources": [
     "arXiv"
   ],
   "count": 18,
-  "aiCount": 10,
+  "aiCount": 13,
   "categories": [
     "High-resolution EO",
     "Standard products · L1",
@@ -17,20 +17,47 @@
   "items": [
     {
       "source": "arXiv",
-      "cat": "High-resolution EO",
-      "title": "Evaluating Super-Resolution Models for Real-World Sentinel-2 Applications: A Case Study",
-      "url": "https://arxiv.org/abs/2612.01662v1",
-      "date": "2026-12-01",
-      "summary": "High-resolution Earth observation data are crucial for applications such as agriculture, urban planning, and environmental monitoring. Although commercial satellites provide sub-meter imagery, open-access alternatives like Sentinel-2 are l…",
+      "cat": "Multi-sensor fusion",
+      "title": "ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation",
+      "url": "https://arxiv.org/abs/2612.06315v1",
+      "date": "2026-12-03",
+      "summary": "Training models to interpret Earth observation (EO) imagery requires diverse images paired with reliable annotations, motivating controllable synthesis as a scalable source of supervision. Useful synthetic EO scenes require radiometric rea…",
       "ai": true
     },
     {
       "source": "arXiv",
       "cat": "High-resolution EO",
-      "title": "Mapping Slums from Satellite Imagery using Machine Learning",
-      "url": "https://arxiv.org/abs/2612.00453v1",
-      "date": "2026-11-30",
-      "summary": "Over a billion people live in slums, yet mapping them and keeping records current remains difficult, hindering service provision and tracking of Sustainable Development Goal 11.1. Census data are coarse and infrequently updated, while sate…",
+      "title": "A multidecadal resolution-enhanced Arctic Sea Ice record from Generative AI",
+      "url": "https://arxiv.org/abs/2612.04572v1",
+      "date": "2026-12-02",
+      "summary": "Passive-microwave satellite observations in the Arctic are the most important data sources for long, continuous sea-ice records, providing more than four decades of uninterrupted Arctic observations. These records provide far-reaching supp…",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "Multi-sensor fusion",
+      "title": "HeteroMix: A Metadata-Conditioned Mixture-of-Experts Foundation Model for Heterogeneous Earth Observation",
+      "url": "https://arxiv.org/abs/2612.03257v1",
+      "date": "2026-12-02",
+      "summary": "Earth observation (EO) data span multiple modalities and exhibit substantial heterogeneity in spatial resolution, spectral characteristics, and temporal coverage, making it challenging for existing foundation models to capture both shared …",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "Multi-sensor fusion",
+      "title": "Air Pollution Nowcasting via Multimodal Learning with Temporal and Visual Data",
+      "url": "https://arxiv.org/abs/2612.03109v1",
+      "date": "2026-12-02",
+      "summary": "Air pollution, especially fine particulate matter (PM2.5), poses a serious threat to global public health. Nowcasting (i.e., real-time prediction) is essential to mitigate exposure risks. However, effectively applying deep learning to PM2.…",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "High-resolution EO",
+      "title": "Evaluating Super-Resolution Models for Real-World Sentinel-2 Applications: A Case Study",
+      "url": "https://arxiv.org/abs/2612.01662v1",
+      "date": "2026-12-01",
+      "summary": "High-resolution Earth observation data are crucial for applications such as agriculture, urban planning, and environmental monitoring. Although commercial satellites provide sub-meter imagery, open-access alternatives like Sentinel-2 are l…",
       "ai": true
     },
     {
@@ -46,27 +73,18 @@
       "source": "arXiv",
       "cat": "L2 value-added",
       "title": "Towards True Multispectral Vision-Language Models for Earth Observation",
-      "url": "https://arxiv.org/abs/2611.40970v2",
+      "url": "https://arxiv.org/abs/2611.40970v3",
       "date": "2026-11-30",
       "summary": "Vision-language models (VLMs) are highly attractive for Earth Observation (EO), where labeled data are scarce and tasks are diverse, as they allow downstream tasks to be specified in natural language. However, general-purpose VLMs such as …",
       "ai": true
     },
     {
       "source": "arXiv",
-      "cat": "Multi-sensor fusion",
-      "title": "EAGLE: Evidence-Aware Generative LatEnts for Any-Modal Earth Observation",
-      "url": "https://arxiv.org/abs/2611.39279v1",
-      "date": "2026-11-29",
-      "summary": "Earth observation sensors measure different properties of a scene, but their availability varies across locations and dates. Reconstructing missing observations requires combining the available evidence while accounting for information tha…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "L2 value-added",
-      "title": "Look Back Before You Change: Exploring Multimodal LLM Feedback for Training-free Open-Vocabulary Change Detection",
-      "url": "https://arxiv.org/abs/2611.38701v1",
-      "date": "2026-11-28",
-      "summary": "Open-vocabulary change detection (OVCD) localizes changes specified by natural language queries in bi temporal remote sensing imagery. However, visual simi larities between land-cover categories and cross-temporal appearance variations can…",
+      "cat": "Optical · multispectral",
+      "title": "Mapping Slums from Satellite Imagery using Machine Learning",
+      "url": "https://arxiv.org/abs/2612.00453v1",
+      "date": "2026-11-30",
+      "summary": "Over a billion people live in slums, yet mapping them and keeping records current remains difficult, hindering service provision and tracking of Sustainable Development Goal 11.1. Census data are coarse and infrequently updated, while sate…",
       "ai": true
     },
     {
@@ -107,74 +125,56 @@
     },
     {
       "source": "arXiv",
+      "cat": "Standard products · L1",
+      "title": "LoRetta: A Foundation Model and Extensive Dataset for Global-Scale Remote Sensing Dense Image Matching",
+      "url": "https://arxiv.org/abs/2608.04106v2",
+      "date": "2026-08-04",
+      "summary": "Dense image matching establishes pixel-wise correspondences and underpins broad applications in computer vision and photogrammetry. However, extending dense matching to global-scale remote sensing remains challenging because image pairs ma…",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
       "cat": "High-resolution EO",
-      "title": "Software-Defined Earth Sensor for Precision Attitude Determination in CubeSats: AI-Driven Landmark Recognition and FPGA-Accelerated Visual Navigation",
-      "url": "https://arxiv.org/abs/2612.01268v1",
-      "date": "2026-12-01",
-      "summary": "High-resolution Earth Observation from CubeSats demands precise, stable attitude. Star trackers provide that accuracy but are often too large, power-hungry and costly for CubeSats, so most attitude determination systems settle for 1 degree…",
+      "title": "The most metal-poor star cluster stream of the Sagittarius dwarf galaxy near the Sun",
+      "url": "https://arxiv.org/abs/2612.06268v1",
+      "date": "2026-12-03",
+      "summary": "Context: Stellar streams from dissolved star clusters retain the chemistry and orbits of their progenitors and the galaxies that once hosted them. Aim: We confirm and characterise Vaigai (Stream #17), a nearby stream candidate identified b…",
       "ai": false
     },
     {
       "source": "arXiv",
       "cat": "High-resolution EO",
-      "title": "Single-pixel computational spectroscopy via reconfigurable multimode-fiber encoding",
-      "url": "https://arxiv.org/abs/2612.00883v1",
-      "date": "2026-12-01",
-      "summary": "Single-pixel computational spectroscopy offers a powerful approach to molecular spectroscopy and remote sensing, yet achieving sub-picometer spectral resolution remains challenging. Here, we demonstrate single-pixel computational spectrosc…",
+      "title": "RSPrune: Removal-Sensitivity-Guided Visual Token Pruning for Ultra-High-Resolution Remote Sensing MLLMs",
+      "url": "https://arxiv.org/abs/2612.06109v1",
+      "date": "2026-12-03",
+      "summary": "Processing ultra-high-resolution remote sensing images with multimodal large language models incurs substantial computational overhead due to long visual token sequences. Existing pruning methods typically remove visual tokens after the vi…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "High-resolution EO",
+      "title": "EDGE: The emergence of the plateau and scatter in the stellar mass-metallicity relation",
+      "url": "https://arxiv.org/abs/2612.05907v1",
+      "date": "2026-12-03",
+      "summary": "Below $M_{*}\\sim10^5\\ \\mathrm{M_\\odot}$, dwarf galaxy satellites of the Milky Way depart from the canonical stellar mass-metallicity relation, producing a 'plateau' with markedly increased scatter. The origin of this feature is unresolved.…",
       "ai": false
     },
     {
       "source": "arXiv",
       "cat": "L2 value-added",
-      "title": "Breaking Data Bottlenecks in Hyperspectral Remote Sensing: The OFA-HSI Dataset",
-      "url": "https://arxiv.org/abs/2612.00671v1",
-      "date": "2026-12-01",
-      "summary": "Hyperspectral remote sensing offers significant po- tential for Earth observation (EO). Its development remains con- strained by long-standing data limitations. Existing benchmark datasets are typically small and geographically restricted,…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "Optical · multispectral",
-      "title": "A Parallel Architecture and Implementation for Near-Lossless Hyperspectral Image Compression Based on CCSDS 123.0-B-2 With Scalable Data-Rate Performance",
-      "url": "https://arxiv.org/abs/2612.01224v1",
-      "date": "2026-12-01",
-      "summary": "Hyperspectral and multispectral imaging plays a crucial role in Earth observation, but the large data volumes require compression for storage and downlink. The CCSDS 123.0-B-2 standard, released in 2019, supports near-lossless compression …",
+      "title": "Diagnosing Classification Uncertainty of Hyperspectral Land-Cover Maps with Conformal Prediction and Spectral Unmixing",
+      "url": "https://arxiv.org/abs/2612.06068v1",
+      "date": "2026-12-03",
+      "summary": "Overall classification accuracy of land-cover maps provides little information about the reliability of individual pixel predictions. Standard conformal prediction provides marginal coverage, but coverage can be substantially lower for mix…",
       "ai": false
     },
     {
       "source": "arXiv",
       "cat": "Hyperspectral",
-      "title": "High-Performance Hardware Accelerators for Next Generation On-Board Data Processing",
-      "url": "https://arxiv.org/abs/2612.01244v1",
-      "date": "2026-12-01",
-      "summary": "Hyperspectral imaging is a key remote sensing technology. The explosive growth in hyperspectral image data volume (several TBs per orbit) and instrument data rates (in the range of 20 Gbps), compete with limited available on-board storage …",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "High-resolution EO",
-      "title": "TellusLoom: Weaving Knowledge into Synthetic Worlds for Dense Prediction in Remote Sensing",
-      "url": "https://arxiv.org/abs/2611.40887v1",
-      "date": "2026-11-30",
-      "summary": "Dense prediction in very-high-resolution (VHR) optical remote sensing requires costly manual annotations. Synthetic worlds provide scalable supervision, yet indiscriminate 3D asset and rendering complexity is costly and does not alone guar…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "SAR",
-      "title": "SynSAR: A Scene-Scale Physics-Based SAR Simulator and Dataset for Remote Sensing",
-      "url": "https://arxiv.org/abs/2611.40899v1",
-      "date": "2026-11-30",
-      "summary": "Synthetic aperture radar (SAR) images the Earth by day and night and through clouds, but very-high-resolution (VHR) SAR analysis remains limited by scarce reliable supervision. Synthetic data offer a remedy, but SAR appearance is determine…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "Optical · multispectral",
-      "title": "Quantum-Inspired Multispectral Range Finding",
-      "url": "https://arxiv.org/abs/2611.41844v1",
-      "date": "2026-11-30",
-      "summary": "Optical remote sensing instruments either resolve the world in three dimensions through laser altimetry, or in two spatial dimensions and spectrum in hyperspectral imaging, but never in all four degrees of freedom simultaneously. Verticall…",
+      "title": "ZSHSI: Zero-Shot Hyperspectral Compression via Spectral Dimensionality Reduction",
+      "url": "https://arxiv.org/abs/2612.04809v1",
+      "date": "2026-12-03",
+      "summary": "Hyperspectral images (HSIs) capture scene information across numerous spectral bands, exhibiting strong spectral redundancy that can be exploited for compression. We propose ZSHSI, a zero-shot HSI compression framework that combines PCA-ba…",
       "ai": false
     }
   ]
