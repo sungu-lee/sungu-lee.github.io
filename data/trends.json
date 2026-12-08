@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-07T02:19:28Z",
+  "updated": "2026-12-08T07:00:21Z",
   "sources": [
     "arXiv"
   ],
   "count": 18,
-  "aiCount": 14,
+  "aiCount": 13,
   "categories": [
     "High-resolution EO",
     "Standard products · L1",
@@ -15,6 +15,33 @@
     "Multi-sensor fusion"
   ],
   "items": [
+    {
+      "source": "arXiv",
+      "cat": "Multi-sensor fusion",
+      "title": "IMALCast: Intensity-Aware Multimodal Alignment Learning for Heavy-Rainfall Nowcasting",
+      "url": "https://arxiv.org/abs/2612.10714v1",
+      "date": "2026-12-07",
+      "summary": "Accurate precipitation nowcasting, particularly for extreme rainfall events, plays a vital role in supporting decision-making across multiple sectors of society. However, pointwise regression objectives commonly used in deep learning model…",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "L2 value-added",
+      "title": "Dual Encoder Vision Language Model for Transductive Zero-shot Land Usage Classification",
+      "url": "https://arxiv.org/abs/2612.07564v1",
+      "date": "2026-12-04",
+      "summary": "Land use and land cover (LULC) maps describe the physical cover of the Earth's surface, such as forests, croplands, and water bodies, and how the land is used. Supervised classifiers perform well but need large annotated datasets that are …",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "Optical · multispectral",
+      "title": "Sensing Downstream Uncertainty via Spectral-Adaptive Conformal Prediction",
+      "url": "https://arxiv.org/abs/2612.07719v1",
+      "date": "2026-12-04",
+      "summary": "Machine learning models onboard Earth observation platforms increasingly perform critical tasks autonomously, yet incoming sensor data can be degraded by calibration drift, detector artifacts and noise. Such disturbances shift the distribu…",
+      "ai": true
+    },
     {
       "source": "arXiv",
       "cat": "Optical · multispectral",
@@ -31,33 +58,6 @@
       "url": "https://arxiv.org/abs/2612.06315v1",
       "date": "2026-12-03",
       "summary": "Training models to interpret Earth observation (EO) imagery requires diverse images paired with reliable annotations, motivating controllable synthesis as a scalable source of supervision. Useful synthetic EO scenes require radiometric rea…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "High-resolution EO",
-      "title": "A multidecadal resolution-enhanced Arctic Sea Ice record from Generative AI",
-      "url": "https://arxiv.org/abs/2612.04572v1",
-      "date": "2026-12-02",
-      "summary": "Passive-microwave satellite observations in the Arctic are the most important data sources for long, continuous sea-ice records, providing more than four decades of uninterrupted Arctic observations. These records provide far-reaching supp…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "Multi-sensor fusion",
-      "title": "HeteroMix: A Metadata-Conditioned Mixture-of-Experts Foundation Model for Heterogeneous Earth Observation",
-      "url": "https://arxiv.org/abs/2612.03257v1",
-      "date": "2026-12-02",
-      "summary": "Earth observation (EO) data span multiple modalities and exhibit substantial heterogeneity in spatial resolution, spectral characteristics, and temporal coverage, making it challenging for existing foundation models to capture both shared …",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "Multi-sensor fusion",
-      "title": "Air Pollution Nowcasting via Multimodal Learning with Temporal and Visual Data",
-      "url": "https://arxiv.org/abs/2612.03109v1",
-      "date": "2026-12-02",
-      "summary": "Air pollution, especially fine particulate matter (PM2.5), poses a serious threat to global public health. Nowcasting (i.e., real-time prediction) is essential to mitigate exposure risks. However, effectively applying deep learning to PM2.…",
       "ai": true
     },
     {
@@ -85,15 +85,6 @@
       "url": "https://arxiv.org/abs/2611.40970v3",
       "date": "2026-11-30",
       "summary": "Vision-language models (VLMs) are highly attractive for Earth Observation (EO), where labeled data are scarce and tasks are diverse, as they allow downstream tasks to be specified in natural language. However, general-purpose VLMs such as …",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "Optical · multispectral",
-      "title": "Mapping Slums from Satellite Imagery using Machine Learning",
-      "url": "https://arxiv.org/abs/2612.00453v1",
-      "date": "2026-11-30",
-      "summary": "Over a billion people live in slums, yet mapping them and keeping records current remains difficult, hindering service provision and tracking of Sustainable Development Goal 11.1. Census data are coarse and infrequently updated, while sate…",
       "ai": true
     },
     {
@@ -144,37 +135,46 @@
     {
       "source": "arXiv",
       "cat": "High-resolution EO",
-      "title": "The Magpie project: simulating the faintest satellite galaxies around the Milky Way with hydrodynamical and semi-analytical methods",
-      "url": "https://arxiv.org/abs/2612.06626v1",
-      "date": "2026-12-03",
-      "summary": "We introduce the MilkyWay-Alike Galaxies' Population Inventory and Environment (MAGPIE) project, a suite of high-resolution hydrodynamical zoom-in simulations of Milky Way analogues. We investigate the properties and dynamics of their sate…",
+      "title": "SPoC: Training-Free Selective Positional Control for High-Resolution Remote-Sensing Diffusion",
+      "url": "https://arxiv.org/abs/2612.09512v1",
+      "date": "2026-12-06",
+      "summary": "High-resolution remote-sensing synthesis is important for jointly depicting wide-area layouts and fine-grained infrastructure, but directly training diffusion transformers at such resolutions is prohibitively expensive because self-attenti…",
       "ai": false
     },
     {
       "source": "arXiv",
       "cat": "High-resolution EO",
-      "title": "The most metal-poor star cluster stream of the Sagittarius dwarf galaxy near the Sun",
-      "url": "https://arxiv.org/abs/2612.06268v1",
-      "date": "2026-12-03",
-      "summary": "Context: Stellar streams from dissolved star clusters retain the chemistry and orbits of their progenitors and the galaxies that once hosted them. Aim: We confirm and characterise Vaigai (Stream #17), a nearby stream candidate identified b…",
+      "title": "ModElling the Chemo-dynamics in Hydrodynamical cosmological Analogues (MECHA) II: The accretion history of simulated satellite galaxies",
+      "url": "https://arxiv.org/abs/2612.08188v1",
+      "date": "2026-12-04",
+      "summary": "We investigate the hierarchical accretion history of satellite galaxies spanning five orders of magnitude in stellar mass using our high-resolution chemo-dynamical cosmological zoom-in simulations of the Local Group. Using particle infall …",
       "ai": false
     },
     {
       "source": "arXiv",
       "cat": "High-resolution EO",
-      "title": "RSPrune: Removal-Sensitivity-Guided Visual Token Pruning for Ultra-High-Resolution Remote Sensing MLLMs",
-      "url": "https://arxiv.org/abs/2612.06109v1",
-      "date": "2026-12-03",
-      "summary": "Processing ultra-high-resolution remote sensing images with multimodal large language models incurs substantial computational overhead due to long visual token sequences. Existing pruning methods typically remove visual tokens after the vi…",
+      "title": "The Magpie project II: evolution of the plane of faintest satellite galaxies around Milky Way alike haloes",
+      "url": "https://arxiv.org/abs/2612.07677v1",
+      "date": "2026-12-04",
+      "summary": "The classical satellite galaxies of the Milky Way form a thin, kinematically coherent plane, known as the \"plane of satellites\". Whether this anisotropy extends to the much more numerous ultra-faint satellites has been difficult to test be…",
       "ai": false
     },
     {
       "source": "arXiv",
       "cat": "High-resolution EO",
-      "title": "EDGE: The emergence of the plateau and scatter in the stellar mass-metallicity relation",
-      "url": "https://arxiv.org/abs/2612.05907v1",
-      "date": "2026-12-03",
-      "summary": "Below $M_{*}\\sim10^5\\ \\mathrm{M_\\odot}$, dwarf galaxy satellites of the Milky Way depart from the canonical stellar mass-metallicity relation, producing a 'plateau' with markedly increased scatter. The origin of this feature is unresolved.…",
+      "title": "Evaluation of Southern Ocean mesoscale air-sea coupling in two high-resolution models",
+      "url": "https://arxiv.org/abs/2612.07537v1",
+      "date": "2026-12-04",
+      "summary": "Eddy-resolving Earth system models provide a detailed representation of ocean mesoscale dynamics. However, the ocean-atmosphere coupling still presents a source of uncertainty. This study investigates the causal and spatial structure of So…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "Hyperspectral",
+      "title": "Evaluating AlphaEarth Foundations for Tree Genus or Species Classification: Site Effects and Label Transfer",
+      "url": "https://arxiv.org/abs/2612.07850v1",
+      "date": "2026-12-04",
+      "summary": "Classifying tree genus or species is a decades-old problem essential for carbon accounting, biodiversity monitoring, and fire-risk assessment. Airborne hyperspectral and LiDAR campaigns can provide high-fidelity data locally, but scaling t…",
       "ai": false
     }
   ]

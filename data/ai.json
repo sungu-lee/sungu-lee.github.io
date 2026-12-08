@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T02:20:26Z",
+  "updated": "2026-12-08T07:05:16Z",
   "source": "arXiv API (cs.CV · cs.LG · eess.IV), filtered to Earth-observation context",
   "window": "last 12 months",
   "trackCounts": {
@@ -16,32 +16,88 @@
       "count": 55
     },
     {
-      "month": "2026-01",
-      "count": 48
-    },
-    {
       "month": "2026-02",
-      "count": 45
-    },
-    {
-      "month": "2026-03",
-      "count": 78
-    },
-    {
-      "month": "2026-04",
-      "count": 66
+      "count": null
     },
     {
       "month": "2026-05",
-      "count": 76
+      "count": null
     },
     {
       "month": "2026-06",
       "count": 58
+    },
+    {
+      "month": "2026-09",
+      "count": 47
+    },
+    {
+      "month": "2026-10",
+      "count": 45
+    },
+    {
+      "month": "2026-11",
+      "count": 66
     }
   ],
-  "count": 24,
+  "count": 26,
   "papers": [
+    {
+      "track": "vlm",
+      "title": "DisasterSAGE: Evidence-to-Action Learning for Disaster Response from Remote Sensing",
+      "authors": "Yuhang Yan, Xuning Tan, Junsheng Yao 외 2명",
+      "url": "https://arxiv.org/abs/2612.10599v1",
+      "date": "2026-12-07",
+      "summary": "Vision-language models (VLMs) have shown promising capabilities in understanding remote sensing imagery, but disaster response requires more than visual recognition or question answering. Turning complete visual evidence into verifiable, rule-constrained deci…"
+    },
+    {
+      "track": "ssl",
+      "title": "Evaluation of a Cross-Domain SSL-Pretrained Point-Cloud Encoder on Aerial LiDAR",
+      "authors": "Nischal Singh",
+      "url": "https://arxiv.org/abs/2612.10974v1",
+      "date": "2026-12-07",
+      "summary": "Each point-cloud domain still gets its own model, trained from scratch on its own labels. Point-cloud self-supervision has followed scaling \\emph{within} domains rather than across them. Utonia is a step towards one encoder for all point clouds, pretrained jo…"
+    },
+    {
+      "track": "restoration",
+      "title": "ReInsGen: Visual Prior-Guided Layout-to-Image Generation for Remote Sensing",
+      "authors": "Yi Zuo, Lingling Li, Xiaowen Zhang 외 2명",
+      "url": "https://arxiv.org/abs/2612.10337v1",
+      "date": "2026-12-07",
+      "summary": "Layout-to-image generation can create annotated remote sensing imagery, yet existing methods often suffer from low-fidelity objects, structural distortions, and weak semantic consistency. More importantly, their generation capability is usually limited by cat…"
+    },
+    {
+      "track": "vlm",
+      "title": "GeoScaleSeg: Scale-Consistent Instruction-Driven Segmentation for Remote Sensing",
+      "authors": "Dongchen Si, Di Wang, Mingzhen Xu 외 3명",
+      "url": "https://arxiv.org/abs/2612.09637v1",
+      "date": "2026-12-06",
+      "summary": "Remote sensing (RS) imagery exhibits wide-ranging ground sampling distances (GSDs), leading to drastic differences in object scales and spatial details. However, existing instruction-driven segmentation models largely overlook GSD variations, limiting their c…"
+    },
+    {
+      "track": "sar",
+      "title": "FAIR-SAR-2M: A Measured-Generated Full-Aspect SAR Dataset for Automatic Target Recognition",
+      "authors": "Yingyan Hou, Yuhong Huang, Zhenghao Lu 외 9명",
+      "url": "https://arxiv.org/abs/2612.09873v1",
+      "date": "2026-12-06",
+      "summary": "Automatic target recognition (ATR) from synthetic aperture radar (SAR) is challenged by aspect-dependent scattering and incomplete angular coverage in measured datasets. Existing generative models can supplement missing observations, but semantic and angular …"
+    },
+    {
+      "track": "foundation",
+      "title": "Evaluating AlphaEarth Foundations for Tree Genus or Species Classification: Site Effects and Label Transfer",
+      "authors": "Patrick N. Hadinata, Zachary Crennen, Rodman R. Linn 외 2명",
+      "url": "https://arxiv.org/abs/2612.07850v1",
+      "date": "2026-12-04",
+      "summary": "Classifying tree genus or species is a decades-old problem essential for carbon accounting, biodiversity monitoring, and fire-risk assessment. Airborne hyperspectral and LiDAR campaigns can provide high-fidelity data locally, but scaling these methods to cont…"
+    },
+    {
+      "track": "foundation",
+      "title": "Sensing Downstream Uncertainty via Spectral-Adaptive Conformal Prediction",
+      "authors": "Luis Marchante Arjona, Protim Bhattacharjee, Peter Jung",
+      "url": "https://arxiv.org/abs/2612.07719v1",
+      "date": "2026-12-04",
+      "summary": "Machine learning models onboard Earth observation platforms increasingly perform critical tasks autonomously, yet incoming sensor data can be degraded by calibration drift, detector artifacts and noise. Such disturbances shift the distribution between calibra…"
+    },
     {
       "track": "foundation",
       "title": "COIN: Training-Free Remote-Sensing Mapping From a Few Labeled Regions via TabPFN In-Context Learning",
@@ -52,6 +108,22 @@
     },
     {
       "track": "vlm",
+      "title": "TARPLE: Target-Aware Semantic Prompt Learning for Few-Shot Object Detection in Remote Sensing",
+      "authors": "Madeline Anderson, Miriam Cha, Nathaniel Maidel 외 4명",
+      "url": "https://arxiv.org/abs/2612.08219v1",
+      "date": "2026-12-04",
+      "summary": "Vision-language models align visual and textual representations, yet prior remote sensing detection methods in low-label settings typically rely on either zero-shot text prompting or visual feature comparisons, rather than jointly leveraging both modalities. …"
+    },
+    {
+      "track": "vlm",
+      "title": "Where Sight Ends, Silence Begins: CLEG, an Evidence-Sufficiency Discriminator for Vision-Language Models",
+      "authors": "Yuxuan Hu, Haojian Liang, Hao Wang 외 3명",
+      "url": "https://arxiv.org/abs/2612.07039v1",
+      "date": "2026-12-04",
+      "summary": "Spatial reasoning in vision-language models (VLMs) presupposes complete local visual observations. In high-stakes observation scenarios, exemplified by disaster-response remote sensing, clouds, smoke, or shadows frequently cause severe local occlusions that d…"
+    },
+    {
+      "track": "ssl",
       "title": "Generalist VLMs Are (Almost) Natural Earth Observers",
       "authors": "Niccolo Avogaro, Adrian Selk, Li Mi 외 3명",
       "url": "https://arxiv.org/abs/2612.06651v1",
@@ -59,7 +131,31 @@
       "summary": "Vision-Language Models (VLMs) promise to replace fragmented, task-specific remote sensing pipelines with a single framework that aligns diverse sensors and image sequences to language. However, because each new geospatial VLM changes the encoder, dataset, and…"
     },
     {
-      "track": "vlm",
+      "track": "agentic",
+      "title": "What Do Language Models and Web Agents Reconstruct About Health and Living Conditions? Temporal Provenance and Multimodal Mapping in Africa",
+      "authors": "Satiyabooshan Murugaboopathy, Connor T. Jerzak, Adel Daoud",
+      "url": "https://arxiv.org/abs/2612.08248v1",
+      "date": "2026-12-04",
+      "summary": "Because household surveys cover Africa sparsely, researchers have started using satellites, language models, and web agents to estimate local health and living conditions. Yet a model can perform well on held-out locations without measuring local conditions: …"
+    },
+    {
+      "track": "agentic",
+      "title": "AgentEOS-Bench: Benchmarking LLM Agents for Multi-Satellite Earth Observation Scheduling",
+      "authors": "Yu Yan, Ran Sun, Chengxi Zhang 외 1명",
+      "url": "https://arxiv.org/abs/2612.07180v1",
+      "date": "2026-12-04",
+      "summary": "The multi-satellite Earth observation scheduling problem (MSEOSP) requires maximizing observation reward under coupled time-window, attitude slewing, and dynamic resource constraints. However, traditional solvers need manual tuning, while direct prompting, fu…"
+    },
+    {
+      "track": "agentic",
+      "title": "SHARP: A Self-Improving Hyperspectral Agent for Restoration and Planning",
+      "authors": "Zhehui Wu, Yong Chen, He Huang 외 3명",
+      "url": "https://arxiv.org/abs/2612.07138v1",
+      "date": "2026-12-04",
+      "summary": "Hyperspectral images (HSIs) often suffer from diverse composite degradations during acquisition, which challenge restoration methods with fixed capabilities. Cascaded task-specific models accumulate errors, while all-in-one models suffer from interference amo…"
+    },
+    {
+      "track": "ssl",
       "title": "ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation",
       "authors": "Ziqi Ye, Zepeng Xin, Zhen Zou 외 15명",
       "url": "https://arxiv.org/abs/2612.06315v1",
@@ -67,12 +163,12 @@
       "summary": "Training models to interpret Earth observation (EO) imagery requires diverse images paired with reliable annotations, motivating controllable synthesis as a scalable source of supervision. Useful synthetic EO scenes require radiometric realism, accurate seman…"
     },
     {
-      "track": "vlm",
-      "title": "RSPrune: Removal-Sensitivity-Guided Visual Token Pruning for Ultra-High-Resolution Remote Sensing MLLMs",
-      "authors": "Sihang Zhao, Chengjie Jiang, Jing Li 외 3명",
-      "url": "https://arxiv.org/abs/2612.06109v1",
+      "track": "agentic",
+      "title": "Building New York City with Agents",
+      "authors": "Zizhang Li, Carlos Esteves, Haochen Wang 외 4명",
+      "url": "https://arxiv.org/abs/2612.07444v1",
       "date": "2026-12-03",
-      "summary": "Processing ultra-high-resolution remote sensing images with multimodal large language models incurs substantial computational overhead due to long visual token sequences. Existing pruning methods typically remove visual tokens after the vision encoder, reduci…"
+      "summary": "We present an agentic framework for reconstructing real-world cities as articulated 3D digital twins with semantic parts, operable joints, carved openings and interior floors, starting from building map locations. While prior works are restricted to static su…"
     },
     {
       "track": "foundation",
@@ -89,54 +185,6 @@
       "url": "https://arxiv.org/abs/2612.03257v1",
       "date": "2026-12-02",
       "summary": "Earth observation (EO) data span multiple modalities and exhibit substantial heterogeneity in spatial resolution, spectral characteristics, and temporal coverage, making it challenging for existing foundation models to capture both shared cross-modal patterns…"
-    },
-    {
-      "track": "foundation",
-      "title": "Pale Blue Dot on a Dime: Compute-Efficient Foundation Model Pretraining for Remote Sensing",
-      "authors": "Charith Wickrema, Eliza Mace, Heidys Cabrera 외 4명",
-      "url": "https://arxiv.org/abs/2612.03025v1",
-      "date": "2026-12-02",
-      "summary": "The rapid proliferation of Earth observation platforms has produced an unprecedented volume of unlabeled satellite imagery, creating new opportunities for self-supervised pretraining of remote sensing foundation models. In practice, however, training is incre…"
-    },
-    {
-      "track": "vlm",
-      "title": "The Change You Want To Talk About: Spatial and narrative Change Detection in Earth Observation with a single VLM architecture",
-      "authors": "Yanis Benidir, Elliot Vincent, Clément Mallet 외 1명",
-      "url": "https://arxiv.org/abs/2612.03848v1",
-      "date": "2026-12-02",
-      "summary": "Bi-temporal change detection (CD) of Earth Observation images is fragmented into disconnected spatial and textual prediction tasks. While recent vision language models (VLM) explore open-vocabulary and query-driven challenges, their semantic flexibility is of…"
-    },
-    {
-      "track": "agentic",
-      "title": "STEM: Active Abductive Reasoning for Long-Horizon Sparse State Evolution via Spatio-Temporal Episodic Memory",
-      "authors": "Han Wu, Hongyu Chen, Hongyan Zhang",
-      "url": "https://arxiv.org/abs/2612.03803v1",
-      "date": "2026-12-02",
-      "summary": "Long-horizon sparse state evolution reasoning seeks to explain how environments, infrastructure, and biological states evolve from sparse, asynchronous observations. Unlike dense video understanding, this setting provides fragmented snapshots separated by lon…"
-    },
-    {
-      "track": "agentic",
-      "title": "PhiLiveBench: Benchmarking LLMs in Agentic Frameworks for Earth Observation",
-      "authors": "Riccardo D'Ercole, Kaushik Pillalamarri, Eva Gmelich Meijling 외 3명",
-      "url": "https://arxiv.org/abs/2612.03735v1",
-      "date": "2026-12-02",
-      "summary": "Earth Observation (EO) workflows require agents to retrieve heterogeneous data, coordinate specialised tools, execute multi-step analyses, and interpret scientific outputs. Yet existing benchmarks often rely on static environments or evaluate execution trajec…"
-    },
-    {
-      "track": "foundation",
-      "title": "Breaking Data Bottlenecks in Hyperspectral Remote Sensing: The OFA-HSI Dataset",
-      "authors": "Sirui Wang, Jiang He, Zhenghang Yuan 외 3명",
-      "url": "https://arxiv.org/abs/2612.00671v1",
-      "date": "2026-12-01",
-      "summary": "Hyperspectral remote sensing offers significant po- tential for Earth observation (EO). Its development remains con- strained by long-standing data limitations. Existing benchmark datasets are typically small and geographically restricted, while large-scale h…"
-    },
-    {
-      "track": "agentic",
-      "title": "FusionArbiter: Evidence-Constrained Agentic Reasoning for Reliable Remote Sensing Image Fusion",
-      "authors": "Chuang Liu, Xiao Wu, Mi Wang 외 3명",
-      "url": "https://arxiv.org/abs/2612.00848v1",
-      "date": "2026-12-01",
-      "summary": "Remote sensing image fusion (RSIF) performance depends on sensor observations, model implementations, checkpoints, and evaluation protocols, yet high reconstruction quality alone does not establish the validity of experimental conclusions. The fundamental cha…"
     },
     {
       "track": "restoration",
@@ -171,22 +219,6 @@
       "summary": "Most synthetic aperture radar (SAR) foundation models follow the optical recipe: Transformers, often initialized from ImageNet, pretrained with masked image modeling, plus designs that suppress speckle as interference. This recipe pays the quadratic cost of s…"
     },
     {
-      "track": "ssl",
-      "title": "Less Is More: Semantic Curation of Earth Observation Data for Self-Supervised Learning",
-      "authors": "Guillaume Astruc, Nicolas Gonthier, Clément Mallet 외 1명",
-      "url": "https://arxiv.org/abs/2611.41412v1",
-      "date": "2026-11-30",
-      "summary": "Earth-observation (EO) foundation models are pretrained on large satellite archives with substantial spatial redundancy. While these archives are often sampled using hand-designed geographic and metadata-based rules, they are rarely curated semantically, desp…"
-    },
-    {
-      "track": "agentic",
-      "title": "HyperGPT: Toward Hyperspectral Image Understanding via Multimodal Large Language Models",
-      "authors": "Mingzhen Xu, Chunyao Wu, Liqing Yang 외 4명",
-      "url": "https://arxiv.org/abs/2611.40521v1",
-      "date": "2026-11-30",
-      "summary": "Multimodal large language models (MLLMs) have made substantial advances in visual understanding and natural language interaction, but they make limited use of the rich spectral information in hyperspectral imagery (HSI). Existing models cannot directly proces…"
-    },
-    {
       "track": "sar",
       "title": "EAGLE: Evidence-Aware Generative LatEnts for Any-Modal Earth Observation",
       "authors": "Buddhi Wijenayake, Rohita Mocharla, Dhananjaya Jayasundara 외 1명",
@@ -211,35 +243,21 @@
       "summary": "Transportation networks have become a vital component of city infrastructure, with private cars accounting for the largest share of urban transportation. Private car activity reflects individualized travel behaviors, such as Arrive-Stay-Leave (ASL) sequences,…"
     },
     {
-      "track": "sar",
-      "title": "A Quantum Capon Beamformer for TomoSAR: Super-Resolution Retrieval of Forest Vertical Structure via Quantum Singular Value Transformation",
-      "authors": "Nikolaos Petropoulos, Andrii Semenov, Niall Murphy 외 3명",
-      "url": "https://arxiv.org/abs/2611.35299v1",
-      "date": "2026-11-25",
-      "summary": "Synthetic aperture radar tomography (TomoSAR) reconstructs the vertical distribution of backscattered power within each resolution cell, enabling the separation of ground and canopy returns that is central to forest height and biomass retrieval. The Capon, or…"
-    },
-    {
       "track": "restoration",
       "title": "Adaptive and Detection-Aware Super-Resolution for Small Object Detection",
       "authors": "Cezica-Elena Luncanu, Stelian Spînu",
       "url": "https://arxiv.org/abs/2611.32394v1",
       "date": "2026-11-24",
       "summary": "Image super-resolution aims to reconstruct a high-resolution image from a low-resolution input and is relevant for surveillance, satellite imagery, medical imaging, and object detection. This paper investigates SRCNN-based single-image super-resolution for a …"
-    },
-    {
-      "track": "restoration",
-      "title": "You Only Encode Once: Sub-Pixel-Shifted Frames for Arbitrary-Scale Remote Sensing Super-Resolution with 2D Gaussian Splatting",
-      "authors": "Canjie Liu, Liuqian Wang, Qi Ming 외 5명",
-      "url": "https://arxiv.org/abs/2611.22898v1",
-      "date": "2026-11-17",
-      "summary": "Arbitrary-scale super-resolution (ASSR) of remote sensing images remains challenging due to the limited high-frequency information in a single low-resolution (LR) observation. While multi-frame SR can exploit complementary sub-pixel information, existing appr…"
     }
   ],
   "warnings": [
-    "volume/2026-07: HTTP 429 ",
-    "volume/2026-08: HTTP 429 ",
-    "volume/2026-09: HTTP 429 ",
-    "volume/2026-10: HTTP 429 ",
-    "volume/2026-11: HTTP 429 "
+    "volume/2026-01: HTTP 429 Rate exceeded.",
+    "volume/2026-02: TimeoutError: The read operation timed out",
+    "volume/2026-03: HTTP 429 Rate exceeded.",
+    "volume/2026-04: HTTP 429 Rate exceeded.",
+    "volume/2026-05: TimeoutError: The read operation timed out",
+    "volume/2026-07: HTTP 429 Rate exceeded.",
+    "volume/2026-08: HTTP 429 Rate exceeded."
   ]
 }
