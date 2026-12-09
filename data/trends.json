@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T07:00:21Z",
+  "updated": "2026-12-09T05:22:01Z",
   "sources": [
     "arXiv"
   ],
@@ -135,6 +135,33 @@
     {
       "source": "arXiv",
       "cat": "High-resolution EO",
+      "title": "FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning",
+      "url": "https://arxiv.org/abs/2612.13625v1",
+      "date": "2026-12-08",
+      "summary": "Ultra-high-resolution remote sensing reasoning poses a distinctive challenge for foundation models: critical evidence is often small, sparse, and spatially distributed across a broad visual field. Answering such questions requires not only…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "High-resolution EO",
+      "title": "Agroforestree: A Multimodal Dataset for Individual Tree Detection and Species Identification",
+      "url": "https://arxiv.org/abs/2612.12318v1",
+      "date": "2026-12-08",
+      "summary": "Accurate tree species maps are needed for measuring and advancing carbon, biodiversity, and food-security outcomes in agroforestry, but labeled species data do not exist at scale. Data are particularly sparse in tropical countries, such as…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "Multi-sensor fusion",
+      "title": "Ground3: Large Multimodal Model for Grounded Detection across Optical, SAR, and Text Modalities",
+      "url": "https://arxiv.org/abs/2612.11050v1",
+      "date": "2026-12-07",
+      "summary": "Multimodal large language models (MLLMs) are increasingly applied to remote-sensing (RS) grounding, but existing approaches remain confined to text reference-guided grounding; visual reference-guided grounding offers a flexible complement …",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "High-resolution EO",
       "title": "SPoC: Training-Free Selective Positional Control for High-Resolution Remote-Sensing Diffusion",
       "url": "https://arxiv.org/abs/2612.09512v1",
       "date": "2026-12-06",
@@ -148,33 +175,6 @@
       "url": "https://arxiv.org/abs/2612.08188v1",
       "date": "2026-12-04",
       "summary": "We investigate the hierarchical accretion history of satellite galaxies spanning five orders of magnitude in stellar mass using our high-resolution chemo-dynamical cosmological zoom-in simulations of the Local Group. Using particle infall …",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "High-resolution EO",
-      "title": "The Magpie project II: evolution of the plane of faintest satellite galaxies around Milky Way alike haloes",
-      "url": "https://arxiv.org/abs/2612.07677v1",
-      "date": "2026-12-04",
-      "summary": "The classical satellite galaxies of the Milky Way form a thin, kinematically coherent plane, known as the \"plane of satellites\". Whether this anisotropy extends to the much more numerous ultra-faint satellites has been difficult to test be…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "High-resolution EO",
-      "title": "Evaluation of Southern Ocean mesoscale air-sea coupling in two high-resolution models",
-      "url": "https://arxiv.org/abs/2612.07537v1",
-      "date": "2026-12-04",
-      "summary": "Eddy-resolving Earth system models provide a detailed representation of ocean mesoscale dynamics. However, the ocean-atmosphere coupling still presents a source of uncertainty. This study investigates the causal and spatial structure of So…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "Hyperspectral",
-      "title": "Evaluating AlphaEarth Foundations for Tree Genus or Species Classification: Site Effects and Label Transfer",
-      "url": "https://arxiv.org/abs/2612.07850v1",
-      "date": "2026-12-04",
-      "summary": "Classifying tree genus or species is a decades-old problem essential for carbon accounting, biodiversity monitoring, and fire-risk assessment. Airborne hyperspectral and LiDAR campaigns can provide high-fidelity data locally, but scaling t…",
       "ai": false
     }
   ]
