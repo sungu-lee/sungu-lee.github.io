@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T05:23:00Z",
+  "updated": "2026-12-10T09:16:40Z",
   "source": "arXiv API (cs.CV · cs.LG · eess.IV), filtered to Earth-observation context",
   "window": "last 12 months",
   "trackCounts": {
@@ -42,6 +42,14 @@
   ],
   "count": 26,
   "papers": [
+    {
+      "track": "foundation",
+      "title": "TerraMoisture: satellite foundation-model embeddings reveal global root-zone soil moisture dynamics across space and time",
+      "authors": "Prajwal Khanal, Yijian Zeng, Joost Beckers 외 2명",
+      "url": "https://arxiv.org/abs/2612.14734v1",
+      "date": "2026-12-09",
+      "summary": "Root-zone soil moisture regulates the exchange of water, energy and carbon between land and atmosphere. Machine-learning models are increasingly trained on in-situ observations with meteorology, maps of soil, elevation and land cover, and satellite-derived in…"
+    },
     {
       "track": "foundation",
       "title": "FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning",
@@ -107,20 +115,20 @@
       "summary": "Multimodal large language models (MLLMs) are increasingly applied to remote-sensing (RS) grounding, but existing approaches remain confined to text reference-guided grounding; visual reference-guided grounding offers a flexible complement that remote-sensing …"
     },
     {
-      "track": "vlm",
-      "title": "DisasterSAGE: Evidence-to-Action Learning for Disaster Response from Remote Sensing",
-      "authors": "Yuhang Yan, Xuning Tan, Junsheng Yao 외 2명",
-      "url": "https://arxiv.org/abs/2612.10599v1",
-      "date": "2026-12-07",
-      "summary": "Vision-language models (VLMs) have shown promising capabilities in understanding remote sensing imagery, but disaster response requires more than visual recognition or question answering. Turning complete visual evidence into verifiable, rule-constrained deci…"
-    },
-    {
       "track": "ssl",
       "title": "Evaluation of a Cross-Domain SSL-Pretrained Point-Cloud Encoder on Aerial LiDAR",
       "authors": "Nischal Singh",
       "url": "https://arxiv.org/abs/2612.10974v1",
       "date": "2026-12-07",
       "summary": "Each point-cloud domain still gets its own model, trained from scratch on its own labels. Point-cloud self-supervision has followed scaling \\emph{within} domains rather than across them. Utonia is a step towards one encoder for all point clouds, pretrained jo…"
+    },
+    {
+      "track": "agentic",
+      "title": "DisasterSAGE: Evidence-to-Action Learning for Disaster Response from Remote Sensing",
+      "authors": "Yuhang Yan, Xuning Tan, Junsheng Yao 외 2명",
+      "url": "https://arxiv.org/abs/2612.10599v1",
+      "date": "2026-12-07",
+      "summary": "Vision-language models (VLMs) have shown promising capabilities in understanding remote sensing imagery, but disaster response requires more than visual recognition or question answering. Turning complete visual evidence into verifiable, rule-constrained deci…"
     },
     {
       "track": "restoration",
@@ -137,14 +145,6 @@
       "url": "https://arxiv.org/abs/2612.09873v1",
       "date": "2026-12-06",
       "summary": "Automatic target recognition (ATR) from synthetic aperture radar (SAR) is challenged by aspect-dependent scattering and incomplete angular coverage in measured datasets. Existing generative models can supplement missing observations, but semantic and angular …"
-    },
-    {
-      "track": "foundation",
-      "title": "Evaluating AlphaEarth Foundations for Tree Genus or Species Classification: Site Effects and Label Transfer",
-      "authors": "Patrick N. Hadinata, Zachary Crennen, Rodman R. Linn 외 2명",
-      "url": "https://arxiv.org/abs/2612.07850v1",
-      "date": "2026-12-04",
-      "summary": "Classifying tree genus or species is a decades-old problem essential for carbon accounting, biodiversity monitoring, and fire-risk assessment. Airborne hyperspectral and LiDAR campaigns can provide high-fidelity data locally, but scaling these methods to cont…"
     },
     {
       "track": "ssl",

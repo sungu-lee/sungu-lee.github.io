@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-09T05:22:01Z",
+  "updated": "2026-12-10T09:15:40Z",
   "sources": [
     "arXiv"
   ],
   "count": 18,
-  "aiCount": 13,
+  "aiCount": 11,
   "categories": [
     "High-resolution EO",
     "Standard products · L1",
@@ -15,6 +15,15 @@
     "Multi-sensor fusion"
   ],
   "items": [
+    {
+      "source": "arXiv",
+      "cat": "L2 value-added",
+      "title": "TerraMoisture: satellite foundation-model embeddings reveal global root-zone soil moisture dynamics across space and time",
+      "url": "https://arxiv.org/abs/2612.14734v1",
+      "date": "2026-12-09",
+      "summary": "Root-zone soil moisture regulates the exchange of water, energy and carbon between land and atmosphere. Machine-learning models are increasingly trained on in-situ observations with meteorology, maps of soil, elevation and land cover, and …",
+      "ai": true
+    },
     {
       "source": "arXiv",
       "cat": "Multi-sensor fusion",
@@ -71,24 +80,6 @@
     },
     {
       "source": "arXiv",
-      "cat": "L2 value-added",
-      "title": "Detecting Prescribed Fire with AlphaEarth Foundations Embeddings",
-      "url": "https://arxiv.org/abs/2612.00313v1",
-      "date": "2026-11-30",
-      "summary": "Although wildfire activity is extensively mapped, prescribed fire is generally less comprehensively documented despite its importance for land management. We use AlphaEarth Foundations (AEF) embeddings, compact learned representations that…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "L2 value-added",
-      "title": "Towards True Multispectral Vision-Language Models for Earth Observation",
-      "url": "https://arxiv.org/abs/2611.40970v3",
-      "date": "2026-11-30",
-      "summary": "Vision-language models (VLMs) are highly attractive for Earth Observation (EO), where labeled data are scarce and tasks are diverse, as they allow downstream tasks to be specified in natural language. However, general-purpose VLMs such as …",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
       "cat": "SAR",
       "title": "Polarization Aware Deep Learning Framework for SAR Despeckling",
       "url": "https://arxiv.org/abs/2611.10091v2",
@@ -125,12 +116,30 @@
     },
     {
       "source": "arXiv",
+      "cat": "High-resolution EO",
+      "title": "GeoSurprise: Geometry-Aware Spatial Surprise Diffusion for Low-Altitude Remote Sensing Shadow Removal",
+      "url": "https://arxiv.org/abs/2612.14367v1",
+      "date": "2026-12-09",
+      "summary": "Cast shadows in low-altitude remote sensing (LARS) imagery obscure surface appearance and hinder downstream visual understanding. Existing LARS shadow-removal methods face three major challenges: (1) scarcity of real paired datasets; (2) a…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
       "cat": "Standard products · L1",
-      "title": "LoRetta: A Foundation Model and Extensive Dataset for Global-Scale Remote Sensing Dense Image Matching",
-      "url": "https://arxiv.org/abs/2608.04106v2",
-      "date": "2026-08-04",
-      "summary": "Dense image matching establishes pixel-wise correspondences and underpins broad applications in computer vision and photogrammetry. However, extending dense matching to global-scale remote sensing remains challenging because image pairs ma…",
-      "ai": true
+      "title": "GeoRefiner: Ephemeris- and Attitude-Free Georeferencing of Satellite Imagery via Deep Feature Matching and Rational Function Models",
+      "url": "https://arxiv.org/abs/2612.14524v1",
+      "date": "2026-12-09",
+      "summary": "Small satellites often lack accurate geolocation, limiting their use in precision Earth observation applications such as disaster monitoring. For PhiSat-2, the observed onboard georeferencing errors reach 5.6-35.9 km. We present GeoRefiner…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "Standard products · L1",
+      "title": "MapLift: Multi-View Pointmap Prediction from Orthorectified Satellite Imagery",
+      "url": "https://arxiv.org/abs/2612.14409v1",
+      "date": "2026-12-09",
+      "summary": "Overlapping satellite maps capture buildings from different viewing directions, offering a source of observations for urban 3D reconstruction. Their geometry, however, differs from that of raw satellite images: terrain orthorectification a…",
+      "ai": false
     },
     {
       "source": "arXiv",
@@ -166,15 +175,6 @@
       "url": "https://arxiv.org/abs/2612.09512v1",
       "date": "2026-12-06",
       "summary": "High-resolution remote-sensing synthesis is important for jointly depicting wide-area layouts and fine-grained infrastructure, but directly training diffusion transformers at such resolutions is prohibitively expensive because self-attenti…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "High-resolution EO",
-      "title": "ModElling the Chemo-dynamics in Hydrodynamical cosmological Analogues (MECHA) II: The accretion history of simulated satellite galaxies",
-      "url": "https://arxiv.org/abs/2612.08188v1",
-      "date": "2026-12-04",
-      "summary": "We investigate the hierarchical accretion history of satellite galaxies spanning five orders of magnitude in stellar mass using our high-resolution chemo-dynamical cosmological zoom-in simulations of the Local Group. Using particle infall …",
       "ai": false
     }
   ]
