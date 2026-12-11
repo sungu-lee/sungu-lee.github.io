@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-10T09:15:40Z",
+  "updated": "2026-12-11T10:48:37Z",
   "sources": [
     "arXiv"
   ],
   "count": 18,
-  "aiCount": 11,
+  "aiCount": 10,
   "categories": [
     "High-resolution EO",
     "Standard products · L1",
@@ -62,15 +62,6 @@
     },
     {
       "source": "arXiv",
-      "cat": "Multi-sensor fusion",
-      "title": "ControlEarth: Controllable Ultra-High-Resolution Image Generation for Earth Observation",
-      "url": "https://arxiv.org/abs/2612.06315v1",
-      "date": "2026-12-03",
-      "summary": "Training models to interpret Earth observation (EO) imagery requires diverse images paired with reliable annotations, motivating controllable synthesis as a scalable source of supervision. Useful synthetic EO scenes require radiometric rea…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
       "cat": "Optical · multispectral",
       "title": "Evaluating Super-Resolution Models for Real-World Sentinel-2 Applications: A Case Study",
       "url": "https://arxiv.org/abs/2612.01662v1",
@@ -117,6 +108,33 @@
     {
       "source": "arXiv",
       "cat": "High-resolution EO",
+      "title": "Low-noise erbium-doped NALM fiber laser with dispersion wedges for precision applications",
+      "url": "https://arxiv.org/abs/2612.16615v1",
+      "date": "2026-12-10",
+      "summary": "In this work, we propose and experimentally investigate a low-noise figure-9 erbium-doped fiber laser mode-locked via a nonlinear amplifying loop mirror (NALM). We studied the effect of the net cavity dispersion (NCD) on the laser output c…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "High-resolution EO",
+      "title": "GeoFocus: Reallocating Visual Tokens to Where MLLMs Look for Training-Free Ultra-High-Resolution Remote Sensing VQA",
+      "url": "https://arxiv.org/abs/2612.16608v1",
+      "date": "2026-12-10",
+      "summary": "For multimodal large language models (MLLMs), visual question answering on ultra-high-resolution (UHR) remote sensing images is a challenge not only of resolution but also of how a fixed token budget is allocated, as resizing leaves only a…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "Hyperspectral",
+      "title": "DECIPHER: A Modular Pipeline for Quantifiable Spectral Unmixing in Vibrational Hyperspectral Imaging",
+      "url": "https://arxiv.org/abs/2612.16965v1",
+      "date": "2026-12-10",
+      "summary": "Vibrational hyperspectral imaging techniques, such as hyperspectral coherent Raman scattering and vibrational photothermal imaging, provide spatially resolved spectra that reveal the biochemical organization of living systems. However, qua…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "High-resolution EO",
       "title": "GeoSurprise: Geometry-Aware Spatial Surprise Diffusion for Low-Altitude Remote Sensing Shadow Removal",
       "url": "https://arxiv.org/abs/2612.14367v1",
       "date": "2026-12-09",
@@ -157,24 +175,6 @@
       "url": "https://arxiv.org/abs/2612.12318v1",
       "date": "2026-12-08",
       "summary": "Accurate tree species maps are needed for measuring and advancing carbon, biodiversity, and food-security outcomes in agroforestry, but labeled species data do not exist at scale. Data are particularly sparse in tropical countries, such as…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "Multi-sensor fusion",
-      "title": "Ground3: Large Multimodal Model for Grounded Detection across Optical, SAR, and Text Modalities",
-      "url": "https://arxiv.org/abs/2612.11050v1",
-      "date": "2026-12-07",
-      "summary": "Multimodal large language models (MLLMs) are increasingly applied to remote-sensing (RS) grounding, but existing approaches remain confined to text reference-guided grounding; visual reference-guided grounding offers a flexible complement …",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "High-resolution EO",
-      "title": "SPoC: Training-Free Selective Positional Control for High-Resolution Remote-Sensing Diffusion",
-      "url": "https://arxiv.org/abs/2612.09512v1",
-      "date": "2026-12-06",
-      "summary": "High-resolution remote-sensing synthesis is important for jointly depicting wide-area layouts and fine-grained infrastructure, but directly training diffusion transformers at such resolutions is prohibitively expensive because self-attenti…",
       "ai": false
     }
   ]
