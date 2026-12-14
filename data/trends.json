@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-13T09:00:02Z",
+  "updated": "2026-12-14T09:24:32Z",
   "sources": [
     "arXiv"
   ],
   "count": 18,
-  "aiCount": 10,
+  "aiCount": 12,
   "categories": [
     "High-resolution EO",
     "Standard products · L1",
@@ -15,6 +15,24 @@
     "Multi-sensor fusion"
   ],
   "items": [
+    {
+      "source": "arXiv",
+      "cat": "High-resolution EO",
+      "title": "EO-DINO: Self-Distillation with No Labels for Earth Observation",
+      "url": "https://arxiv.org/abs/2612.18500v1",
+      "date": "2026-12-11",
+      "summary": "We introduce EO-DINO, an Earth observation foundation model that extends DINO-style self-distillation to optical and radar imagery through sensor-specific inputs and a shared encoder. The model combines a shared vision encoder with three l…",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "L2 value-added",
+      "title": "Context-Conditioned Multimodal Transformer With Water-Balance Dynamics for Multi-Depth Soil Moisture Estimation on a 10-m Grid",
+      "url": "https://arxiv.org/abs/2612.18136v1",
+      "date": "2026-12-11",
+      "summary": "Soil moisture (SM) across the soil profile controls plant water availability, agricultural drought and land-atmosphere exchanges. Yet fine-grid estimates below the surface remain difficult to obtain because satellite measurements primarily…",
+      "ai": true
+    },
     {
       "source": "arXiv",
       "cat": "L2 value-added",
@@ -157,24 +175,6 @@
       "url": "https://arxiv.org/abs/2612.14409v1",
       "date": "2026-12-09",
       "summary": "Overlapping satellite maps capture buildings from different viewing directions, offering a source of observations for urban 3D reconstruction. Their geometry, however, differs from that of raw satellite images: terrain orthorectification a…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "High-resolution EO",
-      "title": "FOVIS: FOveated VISion for Ultra-High-Resolution Remote Sensing Reasoning",
-      "url": "https://arxiv.org/abs/2612.13625v1",
-      "date": "2026-12-08",
-      "summary": "Ultra-high-resolution remote sensing reasoning poses a distinctive challenge for foundation models: critical evidence is often small, sparse, and spatially distributed across a broad visual field. Answering such questions requires not only…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "High-resolution EO",
-      "title": "Agroforestree: A Multimodal Dataset for Individual Tree Detection and Species Identification",
-      "url": "https://arxiv.org/abs/2612.12318v1",
-      "date": "2026-12-08",
-      "summary": "Accurate tree species maps are needed for measuring and advancing carbon, biodiversity, and food-security outcomes in agroforestry, but labeled species data do not exist at scale. Data are particularly sparse in tropical countries, such as…",
       "ai": false
     }
   ]
