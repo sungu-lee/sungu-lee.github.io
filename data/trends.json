@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-14T09:24:32Z",
+  "updated": "2026-12-15T15:18:32Z",
   "sources": [
     "arXiv"
   ],
   "count": 18,
-  "aiCount": 12,
+  "aiCount": 14,
   "categories": [
     "High-resolution EO",
     "Standard products · L1",
@@ -15,6 +15,51 @@
     "Multi-sensor fusion"
   ],
   "items": [
+    {
+      "source": "arXiv",
+      "cat": "L2 value-added",
+      "title": "HyMFU-Net: Fuzzy Uncertainty-Aware Hybrid Feature Fusion for Multispectral Classification",
+      "url": "https://arxiv.org/abs/2612.22376v1",
+      "date": "2026-12-14",
+      "summary": "Accurate land-use and land-cover classification from satellite imagery supports a range of environmental monitoring tasks. Models that rely on a single feature representation may struggle to capture the diverse spatial and spectral pattern…",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "Hyperspectral",
+      "title": "Onboard Georeferencing on a CubeSat: In-Orbit Demonstration Enabling Location-Aware Data Reduction",
+      "url": "https://arxiv.org/abs/2612.22104v1",
+      "date": "2026-12-14",
+      "summary": "Small satellites increasingly carry high data-rate payloads, but they are still constrained in downlink capabilities. Onboard processing can reduce the data volume to be transmitted to the ground. Many applications require the captured dat…",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "Optical · multispectral",
+      "title": "TerraWorld: A Conditional Generative Foundation Model for Sparse-to-Continuous Earth Observation",
+      "url": "https://arxiv.org/abs/2612.20684v1",
+      "date": "2026-12-13",
+      "summary": "Earth observation imagery captures discrete measurements of a continuously evolving Earth system under specific acquisition conditions, leaving substantial gaps in its temporal coverage, spatial detail, and sensor observations. We propose …",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "Multi-sensor fusion",
+      "title": "The Evolution of Multisource Remote Sensing Change Analysis: From Change Detection to Change Understanding",
+      "url": "https://arxiv.org/abs/2612.20919v1",
+      "date": "2026-12-13",
+      "summary": "Monitoring the Earth's surface increasingly relies on multisource remote sensing, because no single sensor provides both all-weather coverage and sufficiently detailed measurements. However, multisource observations are not directly compar…",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "Hyperspectral",
+      "title": "SIGMA: Self-supervised Isotropic-Gaussian-regularized Mamba Architecture for Spectral-Spatial Hyperspectral Image Classification with Adaptive Gated Fusion",
+      "url": "https://arxiv.org/abs/2612.19797v1",
+      "date": "2026-12-12",
+      "summary": "Hyperspectral image classification (HSIC) is limited by the scarcity and cost of pixel-level labels, despite the high dimensionality and spectral redundancy of the data. Yet recent CNN-based, transformer-based, and Mamba-based advances rem…",
+      "ai": true
+    },
     {
       "source": "arXiv",
       "cat": "High-resolution EO",
@@ -45,19 +90,10 @@
     {
       "source": "arXiv",
       "cat": "Multi-sensor fusion",
-      "title": "IMALCast: Intensity-Aware Multimodal Alignment Learning for Heavy-Rainfall Nowcasting",
-      "url": "https://arxiv.org/abs/2612.10714v1",
-      "date": "2026-12-07",
-      "summary": "Accurate precipitation nowcasting, particularly for extreme rainfall events, plays a vital role in supporting decision-making across multiple sectors of society. However, pointwise regression objectives commonly used in deep learning model…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "L2 value-added",
-      "title": "Dual Encoder Vision Language Model for Transductive Zero-shot Land Usage Classification",
-      "url": "https://arxiv.org/abs/2612.07564v1",
-      "date": "2026-12-04",
-      "summary": "Land use and land cover (LULC) maps describe the physical cover of the Earth's surface, such as forests, croplands, and water bodies, and how the land is used. Supervised classifiers perform well but need large annotated datasets that are …",
+      "title": "Exploring Contextual and Interpretable Spectral Learning for Active Fire Segmentation using Multi-Sensor Landsat-8 and Sentinel-2 Data",
+      "url": "https://arxiv.org/abs/2612.19165v1",
+      "date": "2026-12-08",
+      "summary": "Active fire detection from satellite imagery is critical for environmental monitoring, disaster response, and climate studies. However, existing methods suffer from the lack of interpretability in deep learning models and the rigidity of t…",
       "ai": true
     },
     {
@@ -67,24 +103,6 @@
       "url": "https://arxiv.org/abs/2612.07719v1",
       "date": "2026-12-04",
       "summary": "Machine learning models onboard Earth observation platforms increasingly perform critical tasks autonomously, yet incoming sensor data can be degraded by calibration drift, detector artifacts and noise. Such disturbances shift the distribu…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "Optical · multispectral",
-      "title": "COIN: Training-Free Remote-Sensing Mapping From a Few Labeled Regions via TabPFN In-Context Learning",
-      "url": "https://arxiv.org/abs/2612.06662v1",
-      "date": "2026-12-04",
-      "summary": "Dense labels for remote-sensing segmentation are expensive, and boundaries such as smoke margins or ecotones are hard to label reliably, whereas an analyst can quickly mark a limited number of regions with confidence. We propose COIN, a tr…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "Optical · multispectral",
-      "title": "Evaluating Super-Resolution Models for Real-World Sentinel-2 Applications: A Case Study",
-      "url": "https://arxiv.org/abs/2612.01662v1",
-      "date": "2026-12-01",
-      "summary": "High-resolution Earth observation data are crucial for applications such as agriculture, urban planning, and environmental monitoring. Although commercial satellites provide sub-meter imagery, open-access alternatives like Sentinel-2 are l…",
       "ai": true
     },
     {
@@ -126,55 +144,37 @@
     {
       "source": "arXiv",
       "cat": "High-resolution EO",
-      "title": "Low-noise erbium-doped NALM fiber laser with dispersion wedges for precision applications",
-      "url": "https://arxiv.org/abs/2612.16615v1",
-      "date": "2026-12-10",
-      "summary": "In this work, we propose and experimentally investigate a low-noise figure-9 erbium-doped fiber laser mode-locked via a nonlinear amplifying loop mirror (NALM). We studied the effect of the net cavity dispersion (NCD) on the laser output c…",
+      "title": "Imaging Interval Selection and Adaptive Autofocus for Spaceborne Distributed ISAR under Dynamic Geometry and Unsynchronized Clocks",
+      "url": "https://arxiv.org/abs/2612.22485v1",
+      "date": "2026-12-14",
+      "summary": "Distributed spaceborne radar sensing offers new opportunities for high-resolution imaging of resident space objects in support of space domain awareness. Within distributed spaceborne sensing systems, bistatic inverse synthetic aperture ra…",
       "ai": false
     },
     {
       "source": "arXiv",
       "cat": "High-resolution EO",
-      "title": "GeoFocus: Reallocating Visual Tokens to Where MLLMs Look for Training-Free Ultra-High-Resolution Remote Sensing VQA",
-      "url": "https://arxiv.org/abs/2612.16608v1",
-      "date": "2026-12-10",
-      "summary": "For multimodal large language models (MLLMs), visual question answering on ultra-high-resolution (UHR) remote sensing images is a challenge not only of resolution but also of how a fixed token budget is allocated, as resizing leaves only a…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "Hyperspectral",
-      "title": "DECIPHER: A Modular Pipeline for Quantifiable Spectral Unmixing in Vibrational Hyperspectral Imaging",
-      "url": "https://arxiv.org/abs/2612.16965v1",
-      "date": "2026-12-10",
-      "summary": "Vibrational hyperspectral imaging techniques, such as hyperspectral coherent Raman scattering and vibrational photothermal imaging, provide spatially resolved spectra that reveal the biochemical organization of living systems. However, qua…",
+      "title": "Inferring Halo Mass from Member Galaxies Using Conditional Luminosity Functions and Application to the Milky Way",
+      "url": "https://arxiv.org/abs/2612.22269v1",
+      "date": "2026-12-14",
+      "summary": "We present a hierarchical Bayesian framework for inferring the mass of individual dark matter halos directly from the luminosity distribution of their member galaxies. The approach relies on the conditional luminosity function (CLF), which…",
       "ai": false
     },
     {
       "source": "arXiv",
       "cat": "High-resolution EO",
-      "title": "GeoSurprise: Geometry-Aware Spatial Surprise Diffusion for Low-Altitude Remote Sensing Shadow Removal",
-      "url": "https://arxiv.org/abs/2612.14367v1",
-      "date": "2026-12-09",
-      "summary": "Cast shadows in low-altitude remote sensing (LARS) imagery obscure surface appearance and hinder downstream visual understanding. Existing LARS shadow-removal methods face three major challenges: (1) scarcity of real paired datasets; (2) a…",
+      "title": "Degradation-Aware HRSI-Guided DSM Super-Resolution with Bidirectional Cross-Scale Interaction and Anisotropic Diffusion",
+      "url": "https://arxiv.org/abs/2612.21763v1",
+      "date": "2026-12-14",
+      "summary": "Digital surface models (DSMs) are widely used for urban 3D reconstruction, but low-resolution DSMs (LRDSMs) often lack fine geometric details. High-resolution remote sensing imagery (HRSI) can help recover these details. However, spatially…",
       "ai": false
     },
     {
       "source": "arXiv",
-      "cat": "Standard products · L1",
-      "title": "GeoRefiner: Ephemeris- and Attitude-Free Georeferencing of Satellite Imagery via Deep Feature Matching and Rational Function Models",
-      "url": "https://arxiv.org/abs/2612.14524v1",
-      "date": "2026-12-09",
-      "summary": "Small satellites often lack accurate geolocation, limiting their use in precision Earth observation applications such as disaster monitoring. For PhiSat-2, the observed onboard georeferencing errors reach 5.6-35.9 km. We present GeoRefiner…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "Standard products · L1",
-      "title": "MapLift: Multi-View Pointmap Prediction from Orthorectified Satellite Imagery",
-      "url": "https://arxiv.org/abs/2612.14409v1",
-      "date": "2026-12-09",
-      "summary": "Overlapping satellite maps capture buildings from different viewing directions, offering a source of observations for urban 3D reconstruction. Their geometry, however, differs from that of raw satellite images: terrain orthorectification a…",
+      "cat": "High-resolution EO",
+      "title": "Multi-Resolution Satellite Data Processing for Contextually Relevant Land Use-Land Cover Mapping",
+      "url": "https://arxiv.org/abs/2612.21756v1",
+      "date": "2026-12-14",
+      "summary": "Scrub-shrub areas and rain-fed farmlands form a major share of India's semi-arid and dryland landscapes but are difficult to distinguish reliably in global land-use products derived from satellite data, such as Google's Dynamic World, beca…",
       "ai": false
     }
   ]
