@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-15T15:19:31Z",
+  "updated": "2026-12-16T09:33:58Z",
   "source": "arXiv API (cs.CV · cs.LG · eess.IV), filtered to Earth-observation context",
   "window": "last 12 months",
   "trackCounts": {
-    "foundation": 5,
+    "foundation": 0,
     "vlm": 5,
-    "sar": 5,
+    "sar": 0,
     "ssl": 5,
     "agentic": 5,
     "restoration": 5
@@ -21,15 +21,7 @@
     },
     {
       "month": "2026-02",
-      "count": 45
-    },
-    {
-      "month": "2026-03",
-      "count": 78
-    },
-    {
-      "month": "2026-04",
-      "count": 66
+      "count": null
     },
     {
       "month": "2026-05",
@@ -38,10 +30,86 @@
     {
       "month": "2026-06",
       "count": 58
+    },
+    {
+      "month": "2026-07",
+      "count": 57
+    },
+    {
+      "month": "2026-08",
+      "count": 69
+    },
+    {
+      "month": "2026-09",
+      "count": 48
+    },
+    {
+      "month": "2026-10",
+      "count": 46
+    },
+    {
+      "month": "2026-11",
+      "count": 67
     }
   ],
-  "count": 25,
+  "count": 18,
   "papers": [
+    {
+      "track": "vlm",
+      "title": "When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation",
+      "authors": "Atul Dev, Shivank Garg, Gaurav Kumar Nayak",
+      "url": "https://arxiv.org/abs/2612.24920v1",
+      "date": "2026-12-15",
+      "summary": "Earth Observation (EO) uses satellite and aerial imagery to monitor the Earth's surface, supporting critical applications in infrastructure, agriculture, and climate change. As governments and industry scale EO pipelines, reliable automation has become essent…"
+    },
+    {
+      "track": "vlm",
+      "title": "Agentic visual retrieval-augmented generation for evidence-grounded land-use characterization",
+      "authors": "Evania Cheng, Daniela Ushizima",
+      "url": "https://arxiv.org/abs/2612.24630v1",
+      "date": "2026-12-15",
+      "summary": "Vision language models (VLMs) perform well at interpreting satellite and remote sensing imagery for tasks such as land use classification, infrastructure identification, and environmental monitoring. However, they remain prone to plausible but unsupported cla…"
+    },
+    {
+      "track": "vlm",
+      "title": "ReDAT: Reasoning-Enriched Description-Anchored Transfer for Open-Vocabulary Remote Sensing Scene Segmentation",
+      "authors": "Ziyi Wang, Maonan Wang, Ziyao Wang 외 3명",
+      "url": "https://arxiv.org/abs/2612.24190v1",
+      "date": "2026-12-15",
+      "summary": "Recent advances in vision-language models have significantly promoted open-vocabulary remote sensing image semantic segmentation (OVRSIS). However, existing methods typically rely on isolated class names or fixed textual prompts, which provide limited visual …"
+    },
+    {
+      "track": "vlm",
+      "title": "HelioBench: A Multispectral Remote Sensing Vision-Language Benchmark for Photovoltaic Assessment and Energy Reasoning",
+      "authors": "Kan Wei, Hengyu Lin, Xukun Zhu 외 11명",
+      "url": "https://arxiv.org/abs/2612.24001v1",
+      "date": "2026-12-15",
+      "summary": "Vision-language models (VLMs) are now widely applied in Earth observation, yet their ability to understand photovoltaic (PV) infrastructure and support energy-oriented assessment remains unevaluated, and whether the additional bands of multispectral imagery c…"
+    },
+    {
+      "track": "vlm",
+      "title": "Separate Changes from Differences: Common-Feature Learning for Multimodal Remote Sensing Change Detection",
+      "authors": "Kan Wei, Jiahui Cui, Enze Zhu 외 6명",
+      "url": "https://arxiv.org/abs/2612.23991v1",
+      "date": "2026-12-15",
+      "summary": "Multimodal change detection is essential for Earth observation yet remains challenging due to pervasive spatial misregistration and domain discrepancies. Existing approaches either address these issues in isolation or struggle to exploit Vision Foundation Mod…"
+    },
+    {
+      "track": "restoration",
+      "title": "Beyond Local Reconstruction: Transition Reconstruction for Quantizing Diffusion Models",
+      "authors": "Zhouyi Qian, Dazhi Zhang, Junqi Gao 외 3명",
+      "url": "https://arxiv.org/abs/2612.23758v1",
+      "date": "2026-12-15",
+      "summary": "Post-training quantization (PTQ) of diffusion models typically reconstructs individual layers or blocks using intermediate features as local reconstruction targets. At inference, all quantized operators participate in every reverse step, so local quantization…"
+    },
+    {
+      "track": "restoration",
+      "title": "TerraZoom-RAE: Arbitrary-Scale Super-Resolution of Sentinel-2 Imagery with Representation Autoencoders",
+      "authors": "Pranav Asthana, Elizabeth Mary Hou, Matthias Zwicker",
+      "url": "https://arxiv.org/abs/2612.23633v1",
+      "date": "2026-12-15",
+      "summary": "High-resolution remote-sensing imagery is essential for large-scale Earth monitoring, yet it remains scarce and costly to acquire. A natural alternative is to super-resolve widely available low-resolution imagery; however, existing methods typically operate a…"
+    },
     {
       "track": "ssl",
       "title": "CollaSpace: Consistency-Aware Space Collaboration for Contrastive Semi-Supervised Medical Image Segmentation",
@@ -49,6 +117,14 @@
       "url": "https://arxiv.org/abs/2612.22630v1",
       "date": "2026-12-14",
       "summary": "Recent advances in Semi-Supervised Semantic Segmentation (S4) combine ideas from consistency regularization, pseudo-labeling, and contrastive learning, but still struggle in scenarios of extreme data scarcity, e.g., 1% labeled data. This is primarily because …"
+    },
+    {
+      "track": "agentic",
+      "title": "Multimodal Foundation Models for Natural Hazard Monitoring and Forecasting: Methods, Benchmarks, and Perspectives",
+      "authors": "Qingsong Xu, Yao Li, Jonathan L. Bamber 외 1명",
+      "url": "https://arxiv.org/abs/2612.23292v1",
+      "date": "2026-12-14",
+      "summary": "As climate change intensifies and human exposure expands, effective monitoring and forecasting of natural hazards are increasingly important for disaster risk reduction. Yet monitoring and forecasting have largely developed as separate research streams: monit…"
     },
     {
       "track": "agentic",
@@ -67,7 +143,7 @@
       "summary": "Digital surface models (DSMs) are widely used for urban 3D reconstruction, but low-resolution DSMs (LRDSMs) often lack fine geometric details. High-resolution remote sensing imagery (HRSI) can help recover these details. However, spatially varying blur, eleva…"
     },
     {
-      "track": "foundation",
+      "track": "agentic",
       "title": "The Evolution of Multisource Remote Sensing Change Analysis: From Change Detection to Change Understanding",
       "authors": "Yongjie Zheng, Hao Liu, Sicong Liu 외 1명",
       "url": "https://arxiv.org/abs/2612.20919v1",
@@ -75,84 +151,12 @@
       "summary": "Monitoring the Earth's surface increasingly relies on multisource remote sensing, because no single sensor provides both all-weather coverage and sufficiently detailed measurements. However, multisource observations are not directly comparable: differences in…"
     },
     {
-      "track": "foundation",
+      "track": "restoration",
       "title": "TerraWorld: A Conditional Generative Foundation Model for Sparse-to-Continuous Earth Observation",
       "authors": "Yingyan Hou, Xianchi Dong, Fangjie Tan 외 8명",
       "url": "https://arxiv.org/abs/2612.20684v1",
       "date": "2026-12-13",
       "summary": "Earth observation imagery captures discrete measurements of a continuously evolving Earth system under specific acquisition conditions, leaving substantial gaps in its temporal coverage, spatial detail, and sensor observations. We propose TerraWorld, an obser…"
-    },
-    {
-      "track": "foundation",
-      "title": "RingMo-World: A World Modeling Framework for Dynamic Remote Sensing Perception, Understanding, Prediction, and Generation",
-      "authors": "Yingyan Hou, Yi Jiang, Wanxuan Lu 외 6명",
-      "url": "https://arxiv.org/abs/2612.20098v1",
-      "date": "2026-12-12",
-      "summary": "Remote sensing (RS) captures the dynamic world at large spatial scales with fine-grained details, and supports a broad spectrum of tasks spanning perception, understanding, prediction, and generation. However, existing RS foundation models each cover only a s…"
-    },
-    {
-      "track": "foundation",
-      "title": "EO-DINO: Self-Distillation with No Labels for Earth Observation",
-      "authors": "Gajesh Ladhar, Shashank Vasisht, Bharati Khanijo 외 2명",
-      "url": "https://arxiv.org/abs/2612.18500v1",
-      "date": "2026-12-11",
-      "summary": "We introduce EO-DINO, an Earth observation foundation model that extends DINO-style self-distillation to optical and radar imagery through sensor-specific inputs and a shared encoder. The model combines a shared vision encoder with three lightweight sensor-sp…"
-    },
-    {
-      "track": "sar",
-      "title": "OmniSAR: A Unified Dataset and Benchmark for Few-Shot SAR Image Classification",
-      "authors": "Jiyao Qin, Qiwei Ma, Junjie Zhu 외 4명",
-      "url": "https://arxiv.org/abs/2612.18029v1",
-      "date": "2026-12-11",
-      "summary": "Few-shot learning (FSL) offers a way to recognize new categories and adapt to new imaging conditions with only a few labeled examples. However, its development for synthetic aperture radar (SAR) image classification has been significantly limited by the absen…"
-    },
-    {
-      "track": "foundation",
-      "title": "Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images",
-      "authors": "Zhongxiang Xie, Shuangxi Miao, Pinzhou Guan 외 6명",
-      "url": "https://arxiv.org/abs/2612.16118v1",
-      "date": "2026-12-10",
-      "summary": "Remote sensing image change captioning (RSICC) aims to describe bi-temporal changes with natural language, but its reliability is often compromised by object hallucination and insufficient direction-aware modeling. Existing methods may generate visually plaus…"
-    },
-    {
-      "track": "vlm",
-      "title": "GeoFocus: Reallocating Visual Tokens to Where MLLMs Look for Training-Free Ultra-High-Resolution Remote Sensing VQA",
-      "authors": "Yuzeng Chen, Pengyu Dai, Junjue Wang 외 4명",
-      "url": "https://arxiv.org/abs/2612.16608v1",
-      "date": "2026-12-10",
-      "summary": "For multimodal large language models (MLLMs), visual question answering on ultra-high-resolution (UHR) remote sensing images is a challenge not only of resolution but also of how a fixed token budget is allocated, as resizing leaves only a few tokens for tiny…"
-    },
-    {
-      "track": "vlm",
-      "title": "Knowledge-Guided Geometric Adaptation of Vision-Language Models",
-      "authors": "Akash Rao, Sathyanarayanan N. Aakur",
-      "url": "https://arxiv.org/abs/2612.15686v1",
-      "date": "2026-12-09",
-      "summary": "Vision-language models (VLMs) encode rich visual-semantic knowledge, yet their transfer to new tasks and specialized domains is limited by similarity relationships learned during pretraining. We hypothesize that relevant information may already exist within t…"
-    },
-    {
-      "track": "vlm",
-      "title": "TerraMoisture: satellite foundation-model embeddings reveal global root-zone soil moisture dynamics across space and time",
-      "authors": "Prajwal Khanal, Yijian Zeng, Joost Beckers 외 2명",
-      "url": "https://arxiv.org/abs/2612.14734v1",
-      "date": "2026-12-09",
-      "summary": "Root-zone soil moisture regulates the exchange of water, energy and carbon between land and atmosphere. Machine-learning models are increasingly trained on in-situ observations with meteorology, maps of soil, elevation and land cover, and satellite-derived in…"
-    },
-    {
-      "track": "sar",
-      "title": "Learning Heterogeneous Spatial Frequency Mappings for SAR-to-Optical Image Translation via Mixture-of-Experts Routing",
-      "authors": "He Gao, Baoxiang Huang, Milena Radenkovic 외 1명",
-      "url": "https://arxiv.org/abs/2612.12350v1",
-      "date": "2026-12-08",
-      "summary": "SAR-to-optical image translation (S2OIT) aims to convert all-weather, day-and-night Synthetic Aperture Radar (SAR) observations into intuitive optical representations. However, this translation is fundamentally challenged by a cross-frequency uncertainty: hig…"
-    },
-    {
-      "track": "agentic",
-      "title": "DIRA: An Agentic Feedback Loop for Earth Mapping",
-      "authors": "Akram Zaytar, Nils Lehmann, Caleb Robinson 외 8명",
-      "url": "https://arxiv.org/abs/2612.19155v1",
-      "date": "2026-12-08",
-      "summary": "Earth observation (EO) archives continue to grow rapidly, but curated reference labels remain scarce, expensive to create, and geographically concentrated. This limits the development of data-driven maps for important applications like agriculture, urban plan…"
     },
     {
       "track": "ssl",
@@ -171,28 +175,12 @@
       "summary": "Each point-cloud domain still gets its own model, trained from scratch on its own labels. Point-cloud self-supervision has followed scaling \\emph{within} domains rather than across them. Utonia is a step towards one encoder for all point clouds, pretrained jo…"
     },
     {
-      "track": "agentic",
-      "title": "Ground3: Large Multimodal Model for Grounded Detection across Optical, SAR, and Text Modalities",
-      "authors": "Ruiqing Yu, Jiancheng Pan, Yanxing Liu 외 2명",
-      "url": "https://arxiv.org/abs/2612.11050v1",
-      "date": "2026-12-07",
-      "summary": "Multimodal large language models (MLLMs) are increasingly applied to remote-sensing (RS) grounding, but existing approaches remain confined to text reference-guided grounding; visual reference-guided grounding offers a flexible complement that remote-sensing …"
-    },
-    {
       "track": "restoration",
       "title": "ReInsGen: Visual Prior-Guided Layout-to-Image Generation for Remote Sensing",
       "authors": "Yi Zuo, Lingling Li, Xiaowen Zhang 외 2명",
       "url": "https://arxiv.org/abs/2612.10337v1",
       "date": "2026-12-07",
       "summary": "Layout-to-image generation can create annotated remote sensing imagery, yet existing methods often suffer from low-fidelity objects, structural distortions, and weak semantic consistency. More importantly, their generation capability is usually limited by cat…"
-    },
-    {
-      "track": "sar",
-      "title": "FAIR-SAR-2M: A Measured-Generated Full-Aspect SAR Dataset for Automatic Target Recognition",
-      "authors": "Yingyan Hou, Yuhong Huang, Zhenghao Lu 외 9명",
-      "url": "https://arxiv.org/abs/2612.09873v1",
-      "date": "2026-12-06",
-      "summary": "Automatic target recognition (ATR) from synthetic aperture radar (SAR) is challenged by aspect-dependent scattering and incomplete angular coverage in measured datasets. Existing generative models can supplement missing observations, but semantic and angular …"
     },
     {
       "track": "ssl",
@@ -209,45 +197,13 @@
       "url": "https://arxiv.org/abs/2612.06651v1",
       "date": "2026-12-04",
       "summary": "Vision-Language Models (VLMs) promise to replace fragmented, task-specific remote sensing pipelines with a single framework that aligns diverse sensors and image sequences to language. However, because each new geospatial VLM changes the encoder, dataset, and…"
-    },
-    {
-      "track": "restoration",
-      "title": "Evaluating Super-Resolution Models for Real-World Sentinel-2 Applications: A Case Study",
-      "authors": "Ron Mühlhaus, Sandeep Kumar Jangir, Cecilia Curreli 외 2명",
-      "url": "https://arxiv.org/abs/2612.01662v1",
-      "date": "2026-12-01",
-      "summary": "High-resolution Earth observation data are crucial for applications such as agriculture, urban planning, and environmental monitoring. Although commercial satellites provide sub-meter imagery, open-access alternatives like Sentinel-2 are limited to resolution…"
-    },
-    {
-      "track": "restoration",
-      "title": "Single-pixel computational spectroscopy via reconfigurable multimode-fiber encoding",
-      "authors": "Dongxu Zhu, Sen Geng, Yuanhao Li 외 9명",
-      "url": "https://arxiv.org/abs/2612.00883v1",
-      "date": "2026-12-01",
-      "summary": "Single-pixel computational spectroscopy offers a powerful approach to molecular spectroscopy and remote sensing, yet achieving sub-picometer spectral resolution remains challenging. Here, we demonstrate single-pixel computational spectroscopy with sub-correla…"
-    },
-    {
-      "track": "sar",
-      "title": "SynSAR: A Scene-Scale Physics-Based SAR Simulator and Dataset for Remote Sensing",
-      "authors": "Jian Song, Hongruixuan Chen, Hao Zheng 외 8명",
-      "url": "https://arxiv.org/abs/2611.40899v1",
-      "date": "2026-11-30",
-      "summary": "Synthetic aperture radar (SAR) images the Earth by day and night and through clouds, but very-high-resolution (VHR) SAR analysis remains limited by scarce reliable supervision. Synthetic data offer a remedy, but SAR appearance is determined by 3D structure, a…"
-    },
-    {
-      "track": "sar",
-      "title": "Pretraining Linear-Time Foundation Models on Information-Thin SAR Images",
-      "authors": "Ke Wang, Jiale Liu, Lei Chen 외 4명",
-      "url": "https://arxiv.org/abs/2611.40319v1",
-      "date": "2026-11-30",
-      "summary": "Most synthetic aperture radar (SAR) foundation models follow the optical recipe: Transformers, often initialized from ImageNet, pretrained with masked image modeling, plus designs that suppress speckle as interference. This recipe pays the quadratic cost of s…"
     }
   ],
   "warnings": [
-    "volume/2026-07: HTTP 429 ",
-    "volume/2026-08: HTTP 429 ",
-    "volume/2026-09: HTTP 429 ",
-    "volume/2026-10: HTTP 429 ",
-    "volume/2026-11: HTTP 429 "
+    "foundation: HTTP Error 429: Too Many Requests",
+    "sar: The read operation timed out",
+    "volume/2026-02: TimeoutError: The read operation timed out",
+    "volume/2026-03: HTTP 429 Rate exceeded.",
+    "volume/2026-04: HTTP 429 Rate exceeded."
   ]
 }
