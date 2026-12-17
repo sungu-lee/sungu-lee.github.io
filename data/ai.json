@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-16T09:33:58Z",
+  "updated": "2026-12-17T01:44:47Z",
   "source": "arXiv API (cs.CV · cs.LG · eess.IV), filtered to Earth-observation context",
   "window": "last 12 months",
   "trackCounts": {
-    "foundation": 0,
+    "foundation": 5,
     "vlm": 5,
-    "sar": 0,
+    "sar": 5,
     "ssl": 5,
     "agentic": 5,
     "restoration": 5
@@ -21,7 +21,15 @@
     },
     {
       "month": "2026-02",
-      "count": null
+      "count": 45
+    },
+    {
+      "month": "2026-03",
+      "count": 78
+    },
+    {
+      "month": "2026-04",
+      "count": 66
     },
     {
       "month": "2026-05",
@@ -30,30 +38,42 @@
     {
       "month": "2026-06",
       "count": 58
-    },
-    {
-      "month": "2026-07",
-      "count": 57
-    },
-    {
-      "month": "2026-08",
-      "count": 69
-    },
-    {
-      "month": "2026-09",
-      "count": 48
-    },
-    {
-      "month": "2026-10",
-      "count": 46
-    },
-    {
-      "month": "2026-11",
-      "count": 67
     }
   ],
-  "count": 18,
+  "count": 26,
   "papers": [
+    {
+      "track": "foundation",
+      "title": "TokenGeo: Dense Differential Token Matching for Zero-Shot UAV-Satellite Geo-Localization",
+      "authors": "Cong Pan, Yueqiang Tang, Wentong Li 외 1명",
+      "url": "https://arxiv.org/abs/2612.25006v1",
+      "date": "2026-12-15",
+      "summary": "Cross-view geo-localization is commonly learned by matching independently encoded global representations from paired training data, an approach that breaks down in a strictly zero-shot setting where no paired UAV-satellite images of the target region are avai…"
+    },
+    {
+      "track": "foundation",
+      "title": "Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models",
+      "authors": "Filip Wolf, Blaž Rolih, Luka Čehovin Zajc",
+      "url": "https://arxiv.org/abs/2612.24482v1",
+      "date": "2026-12-15",
+      "summary": "Foundation models are increasingly used as pretrained backbones for dense prediction tasks in Earth observation, such as segmentation, where downstream adaptation is commonly performed by attaching large hierarchical decoders, such as UPerNet, to backbone fea…"
+    },
+    {
+      "track": "foundation",
+      "title": "InFORM: InSAR Foundation Model for Observation and Risk Monitoring",
+      "authors": "Ashutosh Tiwari, Manoochehr Shirzaei, Jonathan Lucy 외 6명",
+      "url": "https://arxiv.org/abs/2612.24040v1",
+      "date": "2026-12-15",
+      "summary": "Satellite interferometric synthetic aperture radar (InSAR) records ground deformation across cities, coasts, volcanoes and fault zones, yet its multi-temporal observations remain difficult to exploit across regions and applications. Most Earth-observation fou…"
+    },
+    {
+      "track": "foundation",
+      "title": "Separate Changes from Differences: Common-Feature Learning for Multimodal Remote Sensing Change Detection",
+      "authors": "Kan Wei, Jiahui Cui, Enze Zhu 외 6명",
+      "url": "https://arxiv.org/abs/2612.23991v1",
+      "date": "2026-12-15",
+      "summary": "Multimodal change detection is essential for Earth observation yet remains challenging due to pervasive spatial misregistration and domain discrepancies. Existing approaches either address these issues in isolation or struggle to exploit Vision Foundation Mod…"
+    },
     {
       "track": "vlm",
       "title": "When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation",
@@ -87,14 +107,6 @@
       "summary": "Vision-language models (VLMs) are now widely applied in Earth observation, yet their ability to understand photovoltaic (PV) infrastructure and support energy-oriented assessment remains unevaluated, and whether the additional bands of multispectral imagery c…"
     },
     {
-      "track": "vlm",
-      "title": "Separate Changes from Differences: Common-Feature Learning for Multimodal Remote Sensing Change Detection",
-      "authors": "Kan Wei, Jiahui Cui, Enze Zhu 외 6명",
-      "url": "https://arxiv.org/abs/2612.23991v1",
-      "date": "2026-12-15",
-      "summary": "Multimodal change detection is essential for Earth observation yet remains challenging due to pervasive spatial misregistration and domain discrepancies. Existing approaches either address these issues in isolation or struggle to exploit Vision Foundation Mod…"
-    },
-    {
       "track": "restoration",
       "title": "Beyond Local Reconstruction: Transition Reconstruction for Quantizing Diffusion Models",
       "authors": "Zhouyi Qian, Dazhi Zhang, Junqi Gao 외 3명",
@@ -111,20 +123,20 @@
       "summary": "High-resolution remote-sensing imagery is essential for large-scale Earth monitoring, yet it remains scarce and costly to acquire. A natural alternative is to super-resolve widely available low-resolution imagery; however, existing methods typically operate a…"
     },
     {
+      "track": "foundation",
+      "title": "Multimodal Foundation Models for Natural Hazard Monitoring and Forecasting: Methods, Benchmarks, and Perspectives",
+      "authors": "Qingsong Xu, Yao Li, Jonathan L. Bamber 외 1명",
+      "url": "https://arxiv.org/abs/2612.23292v1",
+      "date": "2026-12-14",
+      "summary": "As climate change intensifies and human exposure expands, effective monitoring and forecasting of natural hazards are increasingly important for disaster risk reduction. Yet monitoring and forecasting have largely developed as separate research streams: monit…"
+    },
+    {
       "track": "ssl",
       "title": "CollaSpace: Consistency-Aware Space Collaboration for Contrastive Semi-Supervised Medical Image Segmentation",
       "authors": "Qianying Liu, Zhuo He, Nanqing Guo 외 6명",
       "url": "https://arxiv.org/abs/2612.22630v1",
       "date": "2026-12-14",
       "summary": "Recent advances in Semi-Supervised Semantic Segmentation (S4) combine ideas from consistency regularization, pseudo-labeling, and contrastive learning, but still struggle in scenarios of extreme data scarcity, e.g., 1% labeled data. This is primarily because …"
-    },
-    {
-      "track": "agentic",
-      "title": "Multimodal Foundation Models for Natural Hazard Monitoring and Forecasting: Methods, Benchmarks, and Perspectives",
-      "authors": "Qingsong Xu, Yao Li, Jonathan L. Bamber 외 1명",
-      "url": "https://arxiv.org/abs/2612.23292v1",
-      "date": "2026-12-14",
-      "summary": "As climate change intensifies and human exposure expands, effective monitoring and forecasting of natural hazards are increasingly important for disaster risk reduction. Yet monitoring and forecasting have largely developed as separate research streams: monit…"
     },
     {
       "track": "agentic",
@@ -159,6 +171,22 @@
       "summary": "Earth observation imagery captures discrete measurements of a continuously evolving Earth system under specific acquisition conditions, leaving substantial gaps in its temporal coverage, spatial detail, and sensor observations. We propose TerraWorld, an obser…"
     },
     {
+      "track": "sar",
+      "title": "OmniSAR: A Unified Dataset and Benchmark for Few-Shot SAR Image Classification",
+      "authors": "Jiyao Qin, Qiwei Ma, Junjie Zhu 외 4명",
+      "url": "https://arxiv.org/abs/2612.18029v1",
+      "date": "2026-12-11",
+      "summary": "Few-shot learning (FSL) offers a way to recognize new categories and adapt to new imaging conditions with only a few labeled examples. However, its development for synthetic aperture radar (SAR) image classification has been significantly limited by the absen…"
+    },
+    {
+      "track": "sar",
+      "title": "Learning Heterogeneous Spatial Frequency Mappings for SAR-to-Optical Image Translation via Mixture-of-Experts Routing",
+      "authors": "He Gao, Baoxiang Huang, Milena Radenkovic 외 1명",
+      "url": "https://arxiv.org/abs/2612.12350v1",
+      "date": "2026-12-08",
+      "summary": "SAR-to-optical image translation (S2OIT) aims to convert all-weather, day-and-night Synthetic Aperture Radar (SAR) observations into intuitive optical representations. However, this translation is fundamentally challenged by a cross-frequency uncertainty: hig…"
+    },
+    {
       "track": "ssl",
       "title": "Dual-Branch Adaptation of Geospatial Foundation Models for Satellite Image Time Series",
       "authors": "Jan Philipps, Barış Büyüktaş, Begüm Demir",
@@ -183,6 +211,14 @@
       "summary": "Layout-to-image generation can create annotated remote sensing imagery, yet existing methods often suffer from low-fidelity objects, structural distortions, and weak semantic consistency. More importantly, their generation capability is usually limited by cat…"
     },
     {
+      "track": "sar",
+      "title": "FAIR-SAR-2M: A Measured-Generated Full-Aspect SAR Dataset for Automatic Target Recognition",
+      "authors": "Yingyan Hou, Yuhong Huang, Zhenghao Lu 외 9명",
+      "url": "https://arxiv.org/abs/2612.09873v1",
+      "date": "2026-12-06",
+      "summary": "Automatic target recognition (ATR) from synthetic aperture radar (SAR) is challenged by aspect-dependent scattering and incomplete angular coverage in measured datasets. Existing generative models can supplement missing observations, but semantic and angular …"
+    },
+    {
       "track": "ssl",
       "title": "TARPLE: Target-Aware Semantic Prompt Learning for Few-Shot Object Detection in Remote Sensing",
       "authors": "Madeline Anderson, Miriam Cha, Nathaniel Maidel 외 4명",
@@ -197,13 +233,29 @@
       "url": "https://arxiv.org/abs/2612.06651v1",
       "date": "2026-12-04",
       "summary": "Vision-Language Models (VLMs) promise to replace fragmented, task-specific remote sensing pipelines with a single framework that aligns diverse sensors and image sequences to language. However, because each new geospatial VLM changes the encoder, dataset, and…"
+    },
+    {
+      "track": "sar",
+      "title": "SynSAR: A Scene-Scale Physics-Based SAR Simulator and Dataset for Remote Sensing",
+      "authors": "Jian Song, Hongruixuan Chen, Hao Zheng 외 8명",
+      "url": "https://arxiv.org/abs/2611.40899v1",
+      "date": "2026-11-30",
+      "summary": "Synthetic aperture radar (SAR) images the Earth by day and night and through clouds, but very-high-resolution (VHR) SAR analysis remains limited by scarce reliable supervision. Synthetic data offer a remedy, but SAR appearance is determined by 3D structure, a…"
+    },
+    {
+      "track": "sar",
+      "title": "Pretraining Linear-Time Foundation Models on Information-Thin SAR Images",
+      "authors": "Ke Wang, Jiale Liu, Lei Chen 외 4명",
+      "url": "https://arxiv.org/abs/2611.40319v1",
+      "date": "2026-11-30",
+      "summary": "Most synthetic aperture radar (SAR) foundation models follow the optical recipe: Transformers, often initialized from ImageNet, pretrained with masked image modeling, plus designs that suppress speckle as interference. This recipe pays the quadratic cost of s…"
     }
   ],
   "warnings": [
-    "foundation: HTTP Error 429: Too Many Requests",
-    "sar: The read operation timed out",
-    "volume/2026-02: TimeoutError: The read operation timed out",
-    "volume/2026-03: HTTP 429 Rate exceeded.",
-    "volume/2026-04: HTTP 429 Rate exceeded."
+    "volume/2026-07: HTTP 429 ",
+    "volume/2026-08: HTTP 429 ",
+    "volume/2026-09: HTTP 429 ",
+    "volume/2026-10: HTTP 429 ",
+    "volume/2026-11: HTTP 429 "
   ]
 }

@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-16T09:29:04Z",
+  "updated": "2026-12-17T01:43:47Z",
   "sources": [
     "arXiv"
   ],
   "count": 18,
-  "aiCount": 7,
+  "aiCount": 12,
   "categories": [
     "High-resolution EO",
     "Standard products · L1",
@@ -15,6 +15,15 @@
     "Multi-sensor fusion"
   ],
   "items": [
+    {
+      "source": "arXiv",
+      "cat": "High-resolution EO",
+      "title": "Reusing Computation to Maintain Earth Embeddings of Dynamic Rasters",
+      "url": "https://arxiv.org/abs/2612.24011v1",
+      "date": "2026-12-15",
+      "summary": "Earth embeddings are dense vector layers that a neural network, the encoder, computes over satellite images, elevation models and other rasters. Keeping them current is hard because these rasters are large, high-resolution and refreshed of…",
+      "ai": true
+    },
     {
       "source": "arXiv",
       "cat": "SAR",
@@ -44,7 +53,7 @@
     },
     {
       "source": "arXiv",
-      "cat": "Optical · multispectral",
+      "cat": "L2 value-added",
       "title": "HyMFU-Net: Fuzzy Uncertainty-Aware Hybrid Feature Fusion for Multispectral Classification",
       "url": "https://arxiv.org/abs/2612.22376v1",
       "date": "2026-12-14",
@@ -62,11 +71,38 @@
     },
     {
       "source": "arXiv",
+      "cat": "Multi-sensor fusion",
+      "title": "The Evolution of Multisource Remote Sensing Change Analysis: From Change Detection to Change Understanding",
+      "url": "https://arxiv.org/abs/2612.20919v1",
+      "date": "2026-12-13",
+      "summary": "Monitoring the Earth's surface increasingly relies on multisource remote sensing, because no single sensor provides both all-weather coverage and sufficiently detailed measurements. However, multisource observations are not directly compar…",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
       "cat": "Hyperspectral",
       "title": "SIGMA: Self-supervised Isotropic-Gaussian-regularized Mamba Architecture for Spectral-Spatial Hyperspectral Image Classification with Adaptive Gated Fusion",
       "url": "https://arxiv.org/abs/2612.19797v1",
       "date": "2026-12-12",
       "summary": "Hyperspectral image classification (HSIC) is limited by the scarcity and cost of pixel-level labels, despite the high dimensionality and spectral redundancy of the data. Yet recent CNN-based, transformer-based, and Mamba-based advances rem…",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "L2 value-added",
+      "title": "Context-Conditioned Multimodal Transformer With Water-Balance Dynamics for Multi-Depth Soil Moisture Estimation on a 10-m Grid",
+      "url": "https://arxiv.org/abs/2612.18136v1",
+      "date": "2026-12-11",
+      "summary": "Soil moisture (SM) across the soil profile controls plant water availability, agricultural drought and land-atmosphere exchanges. Yet fine-grid estimates below the surface remain difficult to obtain because satellite measurements primarily…",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "L2 value-added",
+      "title": "TerraMoisture: satellite foundation-model embeddings reveal global root-zone soil moisture dynamics across space and time",
+      "url": "https://arxiv.org/abs/2612.14734v1",
+      "date": "2026-12-09",
+      "summary": "Root-zone soil moisture regulates the exchange of water, energy and carbon between land and atmosphere. Machine-learning models are increasingly trained on in-situ observations with meteorology, maps of soil, elevation and land cover, and …",
       "ai": true
     },
     {
@@ -77,6 +113,42 @@
       "date": "2026-11-06",
       "summary": "Speckle is an inherent characteristic of synthetic aperture radar (SAR) imagery that complicates image interpretation and the extraction of reliable information. Although deep-learning-based despeckling methods have demonstrated promising …",
       "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "Standard products · L1",
+      "title": "Multimodal Remote Sensing Image Registration: A Comprehensive Review, Challenges and Prospects",
+      "url": "https://arxiv.org/abs/2610.11176v1",
+      "date": "2026-10-08",
+      "summary": "Multimodal remote sensing image registration is a crucial prerequisite for the collaborative processing and downstream application of remote sensing data, such as image fusion, change detection, and target recognition. However, significant…",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "High-resolution EO",
+      "title": "MOSS: Generative Super-Resolved Semantic Segmentation from Satellite Image Time Series",
+      "url": "https://arxiv.org/abs/2612.24898v1",
+      "date": "2026-12-15",
+      "summary": "Satellite image time series (SITS) provide rich temporal information, but their spatial resolution is often insufficient to map fine-scale structures such as buildings, roads, and field boundaries. We investigate super-resolved semantic se…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "High-resolution EO",
+      "title": "TerraZoom-RAE: Arbitrary-Scale Super-Resolution of Sentinel-2 Imagery with Representation Autoencoders",
+      "url": "https://arxiv.org/abs/2612.23633v1",
+      "date": "2026-12-15",
+      "summary": "High-resolution remote-sensing imagery is essential for large-scale Earth monitoring, yet it remains scarce and costly to acquire. A natural alternative is to super-resolve widely available low-resolution imagery; however, existing methods…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "Standard products · L1",
+      "title": "Product-Level RPC Refinement from Sparse Local Bundle Adjustment for High-Resolution Remote Sensing Imagery",
+      "url": "https://arxiv.org/abs/2612.24485v1",
+      "date": "2026-12-15",
+      "summary": "Bundle adjustment is commonly used to refine Rational Polynomial Coefficients (RPCs) in optical satellite imagery. However, the large size of modern satellite products makes exhaustive correspondence extraction across the full image footpr…",
+      "ai": false
     },
     {
       "source": "arXiv",
@@ -98,83 +170,11 @@
     },
     {
       "source": "arXiv",
-      "cat": "Optical · multispectral",
-      "title": "TerraZoom-RAE: Arbitrary-Scale Super-Resolution of Sentinel-2 Imagery with Representation Autoencoders",
-      "url": "https://arxiv.org/abs/2612.23633v1",
+      "cat": "Multi-sensor fusion",
+      "title": "Separate Changes from Differences: Common-Feature Learning for Multimodal Remote Sensing Change Detection",
+      "url": "https://arxiv.org/abs/2612.23991v1",
       "date": "2026-12-15",
-      "summary": "High-resolution remote-sensing imagery is essential for large-scale Earth monitoring, yet it remains scarce and costly to acquire. A natural alternative is to super-resolve widely available low-resolution imagery; however, existing methods…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "Optical · multispectral",
-      "title": "Degradation-Aware HRSI-Guided DSM Super-Resolution with Bidirectional Cross-Scale Interaction and Anisotropic Diffusion",
-      "url": "https://arxiv.org/abs/2612.21763v1",
-      "date": "2026-12-14",
-      "summary": "Digital surface models (DSMs) are widely used for urban 3D reconstruction, but low-resolution DSMs (LRDSMs) often lack fine geometric details. High-resolution remote sensing imagery (HRSI) can help recover these details. However, spatially…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "Hyperspectral",
-      "title": "Class-Structured Optimal Transport Flow Matching for Joint Classification of Hyperspectral and LiDAR Data",
-      "url": "https://arxiv.org/abs/2612.21439v1",
-      "date": "2026-12-14",
-      "summary": "Hyperspectral imagery (HSI) and Light Detection and Ranging (LiDAR) data provide complementary spectral and structural information, naturally synergizing to boost multimodal joint classification performance. Existing methods primarily rely…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "Hyperspectral",
-      "title": "Associate, Match, and Propagate: Full-Spectrum Guidance for Training-free Zero-Shot Hyperspectral Classification",
-      "url": "https://arxiv.org/abs/2612.19830v1",
-      "date": "2026-12-12",
-      "summary": "Zero-shot hyperspectral image classification aims to recognize land-cover categories without labeled training examples. Vision--language models (VLMs) provide transferable semantic knowledge, but their predictions on RGB proxies do not dir…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "Hyperspectral",
-      "title": "DECIPHER: A Modular Pipeline for Quantifiable Spectral Unmixing in Vibrational Hyperspectral Imaging",
-      "url": "https://arxiv.org/abs/2612.16965v1",
-      "date": "2026-12-10",
-      "summary": "Vibrational hyperspectral imaging techniques, such as hyperspectral coherent Raman scattering and vibrational photothermal imaging, provide spatially resolved spectra that reveal the biochemical organization of living systems. However, qua…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "Hyperspectral",
-      "title": "Evaluating AlphaEarth Foundations for Tree Genus or Species Classification: Site Effects and Label Transfer",
-      "url": "https://arxiv.org/abs/2612.07850v1",
-      "date": "2026-12-04",
-      "summary": "Classifying tree genus or species is a decades-old problem essential for carbon accounting, biodiversity monitoring, and fire-risk assessment. Airborne hyperspectral and LiDAR campaigns can provide high-fidelity data locally, but scaling t…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "SAR",
-      "title": "SynSAR: A Scene-Scale Physics-Based SAR Simulator and Dataset for Remote Sensing",
-      "url": "https://arxiv.org/abs/2611.40899v1",
-      "date": "2026-11-30",
-      "summary": "Synthetic aperture radar (SAR) images the Earth by day and night and through clouds, but very-high-resolution (VHR) SAR analysis remains limited by scarce reliable supervision. Synthetic data offer a remedy, but SAR appearance is determine…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "SAR",
-      "title": "A Quantum Capon Beamformer for TomoSAR: Super-Resolution Retrieval of Forest Vertical Structure via Quantum Singular Value Transformation",
-      "url": "https://arxiv.org/abs/2611.35299v1",
-      "date": "2026-11-25",
-      "summary": "Synthetic aperture radar tomography (TomoSAR) reconstructs the vertical distribution of backscattered power within each resolution cell, enabling the separation of ground and canopy returns that is central to forest height and biomass retr…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "SAR",
-      "title": "MOVR-SAR: A Multi-resolution SAR Registration Dataset under Orbit-crossing and View-variant Imaging Differences",
-      "url": "https://arxiv.org/abs/2611.33673v1",
-      "date": "2026-11-25",
-      "summary": "Synthetic aperture radar (SAR) image registration under varying acquisition geometries is challenging because orbit direction, look side, and incidence angle affect backscatter, terrain-induced distortion, and feature visibility. However, …",
+      "summary": "Multimodal change detection is essential for Earth observation yet remains challenging due to pervasive spatial misregistration and domain discrepancies. Existing approaches either address these issues in isolation or struggle to exploit V…",
       "ai": false
     }
   ]
