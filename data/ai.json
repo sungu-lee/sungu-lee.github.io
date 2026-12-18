@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T01:44:47Z",
+  "updated": "2026-12-18T00:18:41Z",
   "source": "arXiv API (cs.CV · cs.LG · eess.IV), filtered to Earth-observation context",
   "window": "last 12 months",
   "trackCounts": {
@@ -38,10 +38,38 @@
     {
       "month": "2026-06",
       "count": 58
+    },
+    {
+      "month": "2026-07",
+      "count": 57
+    },
+    {
+      "month": "2026-08",
+      "count": 69
+    },
+    {
+      "month": "2026-09",
+      "count": 48
+    },
+    {
+      "month": "2026-10",
+      "count": 46
+    },
+    {
+      "month": "2026-11",
+      "count": 67
     }
   ],
-  "count": 26,
+  "count": 27,
   "papers": [
+    {
+      "track": "foundation",
+      "title": "RingMo-Embedding: Structured Spatiotemporal Representation Learning for Earth Observation",
+      "authors": "Di Jiang, Chang Ge, Wanxuan Lu 외 5명",
+      "url": "https://arxiv.org/abs/2612.25836v1",
+      "date": "2026-12-16",
+      "summary": "Geospatial embeddings provide reusable representations for Earth observation (EO), but features effective for surface recognition may be insufficient for predicting surface evolution or reconstructing fine spatial structures. Temporal aggregation may entangle…"
+    },
     {
       "track": "foundation",
       "title": "TokenGeo: Dense Differential Token Matching for Zero-Shot UAV-Satellite Geo-Localization",
@@ -123,20 +151,20 @@
       "summary": "High-resolution remote-sensing imagery is essential for large-scale Earth monitoring, yet it remains scarce and costly to acquire. A natural alternative is to super-resolve widely available low-resolution imagery; however, existing methods typically operate a…"
     },
     {
-      "track": "foundation",
-      "title": "Multimodal Foundation Models for Natural Hazard Monitoring and Forecasting: Methods, Benchmarks, and Perspectives",
-      "authors": "Qingsong Xu, Yao Li, Jonathan L. Bamber 외 1명",
-      "url": "https://arxiv.org/abs/2612.23292v1",
-      "date": "2026-12-14",
-      "summary": "As climate change intensifies and human exposure expands, effective monitoring and forecasting of natural hazards are increasingly important for disaster risk reduction. Yet monitoring and forecasting have largely developed as separate research streams: monit…"
-    },
-    {
       "track": "ssl",
       "title": "CollaSpace: Consistency-Aware Space Collaboration for Contrastive Semi-Supervised Medical Image Segmentation",
       "authors": "Qianying Liu, Zhuo He, Nanqing Guo 외 6명",
       "url": "https://arxiv.org/abs/2612.22630v1",
       "date": "2026-12-14",
       "summary": "Recent advances in Semi-Supervised Semantic Segmentation (S4) combine ideas from consistency regularization, pseudo-labeling, and contrastive learning, but still struggle in scenarios of extreme data scarcity, e.g., 1% labeled data. This is primarily because …"
+    },
+    {
+      "track": "agentic",
+      "title": "Multimodal Foundation Models for Natural Hazard Monitoring and Forecasting: Methods, Benchmarks, and Perspectives",
+      "authors": "Qingsong Xu, Yao Li, Jonathan L. Bamber 외 1명",
+      "url": "https://arxiv.org/abs/2612.23292v1",
+      "date": "2026-12-14",
+      "summary": "As climate change intensifies and human exposure expands, effective monitoring and forecasting of natural hazards are increasingly important for disaster risk reduction. Yet monitoring and forecasting have largely developed as separate research streams: monit…"
     },
     {
       "track": "agentic",
@@ -251,11 +279,5 @@
       "summary": "Most synthetic aperture radar (SAR) foundation models follow the optical recipe: Transformers, often initialized from ImageNet, pretrained with masked image modeling, plus designs that suppress speckle as interference. This recipe pays the quadratic cost of s…"
     }
   ],
-  "warnings": [
-    "volume/2026-07: HTTP 429 ",
-    "volume/2026-08: HTTP 429 ",
-    "volume/2026-09: HTTP 429 ",
-    "volume/2026-10: HTTP 429 ",
-    "volume/2026-11: HTTP 429 "
-  ]
+  "warnings": []
 }

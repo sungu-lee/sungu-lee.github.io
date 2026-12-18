@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-17T01:43:47Z",
+  "updated": "2026-12-18T00:17:20Z",
   "sources": [
     "arXiv"
   ],
   "count": 18,
-  "aiCount": 12,
+  "aiCount": 13,
   "categories": [
     "High-resolution EO",
     "Standard products · L1",
@@ -15,6 +15,15 @@
     "Multi-sensor fusion"
   ],
   "items": [
+    {
+      "source": "arXiv",
+      "cat": "Hyperspectral",
+      "title": "A Hybrid Lightweight DNN Framework for Artificial Degreening Detection in Lemons Leveraging Hyperspectral Imaging",
+      "url": "https://arxiv.org/abs/2612.26969v1",
+      "date": "2026-12-16",
+      "summary": "Artificial degreening is used in the fruit supply chain to modify peel colour, raising concerns about the reliability of visual inspection for distinguishing naturally and artificially degreened fruits. In lemons, surface appearance alone …",
+      "ai": true
+    },
     {
       "source": "arXiv",
       "cat": "High-resolution EO",
@@ -126,6 +135,24 @@
     {
       "source": "arXiv",
       "cat": "High-resolution EO",
+      "title": "Thirty Planet Candidates around K and M Dwarfs from an Independent Search of TESS Light Curves",
+      "url": "https://arxiv.org/abs/2612.26493v1",
+      "date": "2026-12-16",
+      "summary": "We present a catalog of 30 transiting-planet candidates around K and M dwarfs identified in an independent search of public light curves from the Transiting Exoplanet Survey Satellite (TESS). The search covered 10,334 stars with two-minute…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "Multi-sensor fusion",
+      "title": "RingMo-Embedding: Structured Spatiotemporal Representation Learning for Earth Observation",
+      "url": "https://arxiv.org/abs/2612.25836v1",
+      "date": "2026-12-16",
+      "summary": "Geospatial embeddings provide reusable representations for Earth observation (EO), but features effective for surface recognition may be insufficient for predicting surface evolution or reconstructing fine spatial structures. Temporal aggr…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "High-resolution EO",
       "title": "MOSS: Generative Super-Resolved Semantic Segmentation from Satellite Image Time Series",
       "url": "https://arxiv.org/abs/2612.24898v1",
       "date": "2026-12-15",
@@ -148,33 +175,6 @@
       "url": "https://arxiv.org/abs/2612.24485v1",
       "date": "2026-12-15",
       "summary": "Bundle adjustment is commonly used to refine Rational Polynomial Coefficients (RPCs) in optical satellite imagery. However, the large size of modern satellite products makes exhaustive correspondence extraction across the full image footpr…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "SAR",
-      "title": "Image Quality Improvement based on the Variance of Diffusion Restoration Models : an Application to SAR and Medical Ultrasound Imagery",
-      "url": "https://arxiv.org/abs/2612.24563v1",
-      "date": "2026-12-15",
-      "summary": "The combination of speckle, additive noise and blurring poses a major challenge in coherent imaging modalities such as Synthetic Aperture Radar (SAR), degrading image quality and hindering accurate interpretation. This paper proposes a hyb…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "Optical · multispectral",
-      "title": "Beyond Local Reconstruction: Transition Reconstruction for Quantizing Diffusion Models",
-      "url": "https://arxiv.org/abs/2612.23758v1",
-      "date": "2026-12-15",
-      "summary": "Post-training quantization (PTQ) of diffusion models typically reconstructs individual layers or blocks using intermediate features as local reconstruction targets. At inference, all quantized operators participate in every reverse step, s…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "Multi-sensor fusion",
-      "title": "Separate Changes from Differences: Common-Feature Learning for Multimodal Remote Sensing Change Detection",
-      "url": "https://arxiv.org/abs/2612.23991v1",
-      "date": "2026-12-15",
-      "summary": "Multimodal change detection is essential for Earth observation yet remains challenging due to pervasive spatial misregistration and domain discrepancies. Existing approaches either address these issues in isolation or struggle to exploit V…",
       "ai": false
     }
   ]
