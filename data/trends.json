@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-18T00:17:20Z",
+  "updated": "2026-12-19T00:10:00Z",
   "sources": [
     "arXiv"
   ],
   "count": 18,
-  "aiCount": 13,
+  "aiCount": 16,
   "categories": [
     "High-resolution EO",
     "Standard products · L1",
@@ -15,6 +15,42 @@
     "Multi-sensor fusion"
   ],
   "items": [
+    {
+      "source": "arXiv",
+      "cat": "Optical · multispectral",
+      "title": "IIT Patna at \"ICPR 2026 Competition on Beyond Visible Spectrum: AI for Agriculture 2026\"",
+      "url": "https://arxiv.org/abs/2612.28273v1",
+      "date": "2026-12-17",
+      "summary": "The competition \"Beyond Visible Spectrum: AI for Agriculture 2026\" focused on leveraging multimodal and multispectral remote sensing data for automated crop disease recognition. We participated in both competition tasks with three independ…",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "Optical · multispectral",
+      "title": "Latent Diffusion with a Detail Prior for Continuous Remote Sensing Super-Resolution",
+      "url": "https://arxiv.org/abs/2612.27968v1",
+      "date": "2026-12-17",
+      "summary": "Continuous super-resolution reconstructs a remote sensing image on a user-selected grid, where narrow gaps and repeated boundaries may occupy only a few pixels in the observation. A latent diffusion model can generate plausible detail at t…",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "Multi-sensor fusion",
+      "title": "Towards a Universal Optical Foundation Model for Earth Observation",
+      "url": "https://arxiv.org/abs/2612.28858v1",
+      "date": "2026-12-17",
+      "summary": "Optical remote sensing foundation models are expected to serve as reusable backbones across diverse sensors and spatial resolutions, yet most remain tied to a fixed channel layout and tokenization scale. Transferring them to heterogeneous …",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "Multi-sensor fusion",
+      "title": "CloudCLIP: Leveraging Point Clouds for Geolocalization of Images",
+      "url": "https://arxiv.org/abs/2612.28410v1",
+      "date": "2026-12-17",
+      "summary": "Image geo-localization has been studied extensively with deep learning. While recent methods nearly saturate retrieval benchmarks when the query is a panoramic image, performance on non-panoramic, ground-level queries still lags behind. We…",
+      "ai": true
+    },
     {
       "source": "arXiv",
       "cat": "Hyperspectral",
@@ -80,15 +116,6 @@
     },
     {
       "source": "arXiv",
-      "cat": "Multi-sensor fusion",
-      "title": "The Evolution of Multisource Remote Sensing Change Analysis: From Change Detection to Change Understanding",
-      "url": "https://arxiv.org/abs/2612.20919v1",
-      "date": "2026-12-13",
-      "summary": "Monitoring the Earth's surface increasingly relies on multisource remote sensing, because no single sensor provides both all-weather coverage and sufficiently detailed measurements. However, multisource observations are not directly compar…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
       "cat": "Hyperspectral",
       "title": "SIGMA: Self-supervised Isotropic-Gaussian-regularized Mamba Architecture for Spectral-Spatial Hyperspectral Image Classification with Adaptive Gated Fusion",
       "url": "https://arxiv.org/abs/2612.19797v1",
@@ -134,47 +161,20 @@
     },
     {
       "source": "arXiv",
+      "cat": "Optical · multispectral",
+      "title": "A physically motivated layered-interface model for mapping alpine snowpack stratigraphy using SAR tomography",
+      "url": "https://arxiv.org/abs/2612.28392v1",
+      "date": "2026-12-17",
+      "summary": "Characterising the internal structure of seasonal snow over spatially distributed areas remains challenging, as conventional stratigraphic measurements are limited to individual locations. Previous ground-based SAR tomography experiments h…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
       "cat": "High-resolution EO",
       "title": "Thirty Planet Candidates around K and M Dwarfs from an Independent Search of TESS Light Curves",
       "url": "https://arxiv.org/abs/2612.26493v1",
       "date": "2026-12-16",
       "summary": "We present a catalog of 30 transiting-planet candidates around K and M dwarfs identified in an independent search of public light curves from the Transiting Exoplanet Survey Satellite (TESS). The search covered 10,334 stars with two-minute…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "Multi-sensor fusion",
-      "title": "RingMo-Embedding: Structured Spatiotemporal Representation Learning for Earth Observation",
-      "url": "https://arxiv.org/abs/2612.25836v1",
-      "date": "2026-12-16",
-      "summary": "Geospatial embeddings provide reusable representations for Earth observation (EO), but features effective for surface recognition may be insufficient for predicting surface evolution or reconstructing fine spatial structures. Temporal aggr…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "High-resolution EO",
-      "title": "MOSS: Generative Super-Resolved Semantic Segmentation from Satellite Image Time Series",
-      "url": "https://arxiv.org/abs/2612.24898v1",
-      "date": "2026-12-15",
-      "summary": "Satellite image time series (SITS) provide rich temporal information, but their spatial resolution is often insufficient to map fine-scale structures such as buildings, roads, and field boundaries. We investigate super-resolved semantic se…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "High-resolution EO",
-      "title": "TerraZoom-RAE: Arbitrary-Scale Super-Resolution of Sentinel-2 Imagery with Representation Autoencoders",
-      "url": "https://arxiv.org/abs/2612.23633v1",
-      "date": "2026-12-15",
-      "summary": "High-resolution remote-sensing imagery is essential for large-scale Earth monitoring, yet it remains scarce and costly to acquire. A natural alternative is to super-resolve widely available low-resolution imagery; however, existing methods…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "Standard products · L1",
-      "title": "Product-Level RPC Refinement from Sparse Local Bundle Adjustment for High-Resolution Remote Sensing Imagery",
-      "url": "https://arxiv.org/abs/2612.24485v1",
-      "date": "2026-12-15",
-      "summary": "Bundle adjustment is commonly used to refine Rational Polynomial Coefficients (RPCs) in optical satellite imagery. However, the large size of modern satellite products makes exhaustive correspondence extraction across the full image footpr…",
       "ai": false
     }
   ]

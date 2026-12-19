@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T00:18:41Z",
+  "updated": "2026-12-19T00:11:51Z",
   "source": "arXiv API (cs.CV · cs.LG · eess.IV), filtered to Earth-observation context",
   "window": "last 12 months",
   "trackCounts": {
@@ -29,7 +29,7 @@
     },
     {
       "month": "2026-04",
-      "count": 66
+      "count": 65
     },
     {
       "month": "2026-05",
@@ -49,7 +49,7 @@
     },
     {
       "month": "2026-09",
-      "count": 48
+      "count": 49
     },
     {
       "month": "2026-10",
@@ -64,11 +64,75 @@
   "papers": [
     {
       "track": "foundation",
+      "title": "Faster, lighter, better: compressed earth observation foundation models",
+      "authors": "Mengting Ai, Alice L. Fan, Xinrui He 외 7명",
+      "url": "https://arxiv.org/abs/2612.28965v1",
+      "date": "2026-12-17",
+      "summary": "Earth observation foundation models (EOFMs) support diverse geospatial tasks, but adapting and deploying them could be computationally expensive. We introduce NewOrder, a framework for structured pruning of EOFMs before full downstream fine-tuning. Structural…"
+    },
+    {
+      "track": "foundation",
+      "title": "Towards a Universal Optical Foundation Model for Earth Observation",
+      "authors": "Xuyang Li, Danfeng Hong, Chenyu Li 외 1명",
+      "url": "https://arxiv.org/abs/2612.28858v1",
+      "date": "2026-12-17",
+      "summary": "Optical remote sensing foundation models are expected to serve as reusable backbones across diverse sensors and spatial resolutions, yet most remain tied to a fixed channel layout and tokenization scale. Transferring them to heterogeneous optical imagery typi…"
+    },
+    {
+      "track": "foundation",
+      "title": "Street to Earth: Image Geo-localization with Earth Embedding Fields",
+      "authors": "Zichao Zeng, Junyuan Liu, Xinglei Wang 외 5명",
+      "url": "https://arxiv.org/abs/2612.28734v1",
+      "date": "2026-12-17",
+      "summary": "Image geo-localization is commonly formulated as retrieval against geo-referenced ground-level images, aerial imagery, or rendered maps. However, such reference galleries can be costly to collect, store, update, and scale to dense geographic coverage. Recent …"
+    },
+    {
+      "track": "vlm",
+      "title": "HierGeo: Place-Aware Image-Text Retrieval for Earth Observation",
+      "authors": "Shubham Patle, Muhammad Zaigham Zaheer, Salman Khan",
+      "url": "https://arxiv.org/abs/2612.29418v1",
+      "date": "2026-12-17",
+      "summary": "Earth observation (EO) vision-language models have grown in popularity, yet two limitations remain. First, existing EO training data relies on short category labels or generic captions that describe a typical scene of a category and rarely state where an imag…"
+    },
+    {
+      "track": "vlm",
+      "title": "CloudCLIP: Leveraging Point Clouds for Geolocalization of Images",
+      "authors": "Noah Oberweis, Beltran Fiz, Radu State",
+      "url": "https://arxiv.org/abs/2612.28410v1",
+      "date": "2026-12-17",
+      "summary": "Image geo-localization has been studied extensively with deep learning. While recent methods nearly saturate retrieval benchmarks when the query is a panoramic image, performance on non-panoramic, ground-level queries still lags behind. We attribute this gap …"
+    },
+    {
+      "track": "vlm",
+      "title": "IIT Patna at \"ICPR 2026 Competition on Beyond Visible Spectrum: AI for Agriculture 2026\"",
+      "authors": "Soumyajyoti Mohanta, Sasmit Shashwat, Shresth Kasyap 외 8명",
+      "url": "https://arxiv.org/abs/2612.28273v1",
+      "date": "2026-12-17",
+      "summary": "The competition \"Beyond Visible Spectrum: AI for Agriculture 2026\" focused on leveraging multimodal and multispectral remote sensing data for automated crop disease recognition. We participated in both competition tasks with three independent solution framewo…"
+    },
+    {
+      "track": "restoration",
+      "title": "Latent Diffusion with a Detail Prior for Continuous Remote Sensing Super-Resolution",
+      "authors": "Yunan Liu, Yueming Hu, Man Wu 외 3명",
+      "url": "https://arxiv.org/abs/2612.27968v1",
+      "date": "2026-12-17",
+      "summary": "Continuous super-resolution reconstructs a remote sensing image on a user-selected grid, where narrow gaps and repeated boundaries may occupy only a few pixels in the observation. A latent diffusion model can generate plausible detail at these scales, but the…"
+    },
+    {
+      "track": "foundation",
       "title": "RingMo-Embedding: Structured Spatiotemporal Representation Learning for Earth Observation",
       "authors": "Di Jiang, Chang Ge, Wanxuan Lu 외 5명",
       "url": "https://arxiv.org/abs/2612.25836v1",
       "date": "2026-12-16",
       "summary": "Geospatial embeddings provide reusable representations for Earth observation (EO), but features effective for surface recognition may be insufficient for predicting surface evolution or reconstructing fine spatial structures. Temporal aggregation may entangle…"
+    },
+    {
+      "track": "agentic",
+      "title": "SAEarth: Interpreting Earth Embeddings with Sparse Representations and LLM Agents",
+      "authors": "Wenrui Xu, Gabriel Agostini, Joshua Blumenstock 외 2명",
+      "url": "https://arxiv.org/abs/2612.27330v1",
+      "date": "2026-12-16",
+      "summary": "Earth embeddings encode rich geospatial information, but their dimensions are not interpretable, hampering downstream applications. Here, we translate Earth embeddings into interpretable, sparse representations by (1) training a sparse autoencoder on the embe…"
     },
     {
       "track": "foundation",
@@ -79,30 +143,6 @@
       "summary": "Cross-view geo-localization is commonly learned by matching independently encoded global representations from paired training data, an approach that breaks down in a strictly zero-shot setting where no paired UAV-satellite images of the target region are avai…"
     },
     {
-      "track": "foundation",
-      "title": "Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models",
-      "authors": "Filip Wolf, Blaž Rolih, Luka Čehovin Zajc",
-      "url": "https://arxiv.org/abs/2612.24482v1",
-      "date": "2026-12-15",
-      "summary": "Foundation models are increasingly used as pretrained backbones for dense prediction tasks in Earth observation, such as segmentation, where downstream adaptation is commonly performed by attaching large hierarchical decoders, such as UPerNet, to backbone fea…"
-    },
-    {
-      "track": "foundation",
-      "title": "InFORM: InSAR Foundation Model for Observation and Risk Monitoring",
-      "authors": "Ashutosh Tiwari, Manoochehr Shirzaei, Jonathan Lucy 외 6명",
-      "url": "https://arxiv.org/abs/2612.24040v1",
-      "date": "2026-12-15",
-      "summary": "Satellite interferometric synthetic aperture radar (InSAR) records ground deformation across cities, coasts, volcanoes and fault zones, yet its multi-temporal observations remain difficult to exploit across regions and applications. Most Earth-observation fou…"
-    },
-    {
-      "track": "foundation",
-      "title": "Separate Changes from Differences: Common-Feature Learning for Multimodal Remote Sensing Change Detection",
-      "authors": "Kan Wei, Jiahui Cui, Enze Zhu 외 6명",
-      "url": "https://arxiv.org/abs/2612.23991v1",
-      "date": "2026-12-15",
-      "summary": "Multimodal change detection is essential for Earth observation yet remains challenging due to pervasive spatial misregistration and domain discrepancies. Existing approaches either address these issues in isolation or struggle to exploit Vision Foundation Mod…"
-    },
-    {
       "track": "vlm",
       "title": "When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation",
       "authors": "Atul Dev, Shivank Garg, Gaurav Kumar Nayak",
@@ -111,28 +151,12 @@
       "summary": "Earth Observation (EO) uses satellite and aerial imagery to monitor the Earth's surface, supporting critical applications in infrastructure, agriculture, and climate change. As governments and industry scale EO pipelines, reliable automation has become essent…"
     },
     {
-      "track": "vlm",
+      "track": "agentic",
       "title": "Agentic visual retrieval-augmented generation for evidence-grounded land-use characterization",
       "authors": "Evania Cheng, Daniela Ushizima",
       "url": "https://arxiv.org/abs/2612.24630v1",
       "date": "2026-12-15",
       "summary": "Vision language models (VLMs) perform well at interpreting satellite and remote sensing imagery for tasks such as land use classification, infrastructure identification, and environmental monitoring. However, they remain prone to plausible but unsupported cla…"
-    },
-    {
-      "track": "vlm",
-      "title": "ReDAT: Reasoning-Enriched Description-Anchored Transfer for Open-Vocabulary Remote Sensing Scene Segmentation",
-      "authors": "Ziyi Wang, Maonan Wang, Ziyao Wang 외 3명",
-      "url": "https://arxiv.org/abs/2612.24190v1",
-      "date": "2026-12-15",
-      "summary": "Recent advances in vision-language models have significantly promoted open-vocabulary remote sensing image semantic segmentation (OVRSIS). However, existing methods typically rely on isolated class names or fixed textual prompts, which provide limited visual …"
-    },
-    {
-      "track": "vlm",
-      "title": "HelioBench: A Multispectral Remote Sensing Vision-Language Benchmark for Photovoltaic Assessment and Energy Reasoning",
-      "authors": "Kan Wei, Hengyu Lin, Xukun Zhu 외 11명",
-      "url": "https://arxiv.org/abs/2612.24001v1",
-      "date": "2026-12-15",
-      "summary": "Vision-language models (VLMs) are now widely applied in Earth observation, yet their ability to understand photovoltaic (PV) infrastructure and support energy-oriented assessment remains unevaluated, and whether the additional bands of multispectral imagery c…"
     },
     {
       "track": "restoration",
@@ -183,14 +207,6 @@
       "summary": "Digital surface models (DSMs) are widely used for urban 3D reconstruction, but low-resolution DSMs (LRDSMs) often lack fine geometric details. High-resolution remote sensing imagery (HRSI) can help recover these details. However, spatially varying blur, eleva…"
     },
     {
-      "track": "agentic",
-      "title": "The Evolution of Multisource Remote Sensing Change Analysis: From Change Detection to Change Understanding",
-      "authors": "Yongjie Zheng, Hao Liu, Sicong Liu 외 1명",
-      "url": "https://arxiv.org/abs/2612.20919v1",
-      "date": "2026-12-13",
-      "summary": "Monitoring the Earth's surface increasingly relies on multisource remote sensing, because no single sensor provides both all-weather coverage and sufficiently detailed measurements. However, multisource observations are not directly comparable: differences in…"
-    },
-    {
       "track": "restoration",
       "title": "TerraWorld: A Conditional Generative Foundation Model for Sparse-to-Continuous Earth Observation",
       "authors": "Yingyan Hou, Xianchi Dong, Fangjie Tan 외 8명",
@@ -231,14 +247,6 @@
       "summary": "Each point-cloud domain still gets its own model, trained from scratch on its own labels. Point-cloud self-supervision has followed scaling \\emph{within} domains rather than across them. Utonia is a step towards one encoder for all point clouds, pretrained jo…"
     },
     {
-      "track": "restoration",
-      "title": "ReInsGen: Visual Prior-Guided Layout-to-Image Generation for Remote Sensing",
-      "authors": "Yi Zuo, Lingling Li, Xiaowen Zhang 외 2명",
-      "url": "https://arxiv.org/abs/2612.10337v1",
-      "date": "2026-12-07",
-      "summary": "Layout-to-image generation can create annotated remote sensing imagery, yet existing methods often suffer from low-fidelity objects, structural distortions, and weak semantic consistency. More importantly, their generation capability is usually limited by cat…"
-    },
-    {
       "track": "sar",
       "title": "FAIR-SAR-2M: A Measured-Generated Full-Aspect SAR Dataset for Automatic Target Recognition",
       "authors": "Yingyan Hou, Yuhong Huang, Zhenghao Lu 외 9명",
@@ -253,14 +261,6 @@
       "url": "https://arxiv.org/abs/2612.08219v1",
       "date": "2026-12-04",
       "summary": "Vision-language models align visual and textual representations, yet prior remote sensing detection methods in low-label settings typically rely on either zero-shot text prompting or visual feature comparisons, rather than jointly leveraging both modalities. …"
-    },
-    {
-      "track": "ssl",
-      "title": "Generalist VLMs Are (Almost) Natural Earth Observers",
-      "authors": "Niccolo Avogaro, Adrian Selk, Li Mi 외 3명",
-      "url": "https://arxiv.org/abs/2612.06651v1",
-      "date": "2026-12-04",
-      "summary": "Vision-Language Models (VLMs) promise to replace fragmented, task-specific remote sensing pipelines with a single framework that aligns diverse sensors and image sequences to language. However, because each new geospatial VLM changes the encoder, dataset, and…"
     },
     {
       "track": "sar",
