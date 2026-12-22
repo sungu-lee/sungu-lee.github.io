@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T00:17:11Z",
+  "updated": "2026-12-22T02:35:51Z",
   "source": "arXiv API (cs.CV · cs.LG · eess.IV), filtered to Earth-observation context",
   "window": "last 12 months",
   "trackCounts": {
@@ -131,6 +131,14 @@
       "summary": "Earth Observation (EO) uses satellite and aerial imagery to monitor the Earth's surface, supporting critical applications in infrastructure, agriculture, and climate change. As governments and industry scale EO pipelines, reliable automation has become essent…"
     },
     {
+      "track": "sar",
+      "title": "InFORM: InSAR Foundation Model for Observation and Risk Monitoring",
+      "authors": "Ashutosh Tiwari, Manoochehr Shirzaei, Jonathan Lucy 외 6명",
+      "url": "https://arxiv.org/abs/2612.24040v2",
+      "date": "2026-12-15",
+      "summary": "Despite the growing global archive of interferometric synthetic aperture radar (InSAR) observations, our ability to generalize deformation patterns across regions remains limited. Here we introduce InFORM (InSAR Foundation Model for Observation and Risk Monit…"
+    },
+    {
       "track": "agentic",
       "title": "Agentic visual retrieval-augmented generation for evidence-grounded land-use characterization",
       "authors": "Evania Cheng, Daniela Ushizima",
@@ -249,14 +257,6 @@
       "url": "https://arxiv.org/abs/2611.40899v1",
       "date": "2026-11-30",
       "summary": "Synthetic aperture radar (SAR) images the Earth by day and night and through clouds, but very-high-resolution (VHR) SAR analysis remains limited by scarce reliable supervision. Synthetic data offer a remedy, but SAR appearance is determined by 3D structure, a…"
-    },
-    {
-      "track": "sar",
-      "title": "Pretraining Linear-Time Foundation Models on Information-Thin SAR Images",
-      "authors": "Ke Wang, Jiale Liu, Lei Chen 외 4명",
-      "url": "https://arxiv.org/abs/2611.40319v1",
-      "date": "2026-11-30",
-      "summary": "Most synthetic aperture radar (SAR) foundation models follow the optical recipe: Transformers, often initialized from ImageNet, pretrained with masked image modeling, plus designs that suppress speckle as interference. This recipe pays the quadratic cost of s…"
     }
   ],
   "warnings": [

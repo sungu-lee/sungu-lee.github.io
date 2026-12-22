@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-21T00:16:13Z",
+  "updated": "2026-12-22T02:34:48Z",
   "sources": [
     "arXiv"
   ],
   "count": 18,
-  "aiCount": 16,
+  "aiCount": 17,
   "categories": [
     "High-resolution EO",
     "Standard products · L1",
@@ -15,6 +15,15 @@
     "Multi-sensor fusion"
   ],
   "items": [
+    {
+      "source": "arXiv",
+      "cat": "L2 value-added",
+      "title": "Machine Learning-Based Physics-Guided Spectral Fusion for Glacier Detection Using Landsat-8 Imagery",
+      "url": "https://arxiv.org/abs/2612.29946v1",
+      "date": "2026-12-18",
+      "summary": "Monitoring glaciers in polar regions is essential for understanding cryosphere dynamics and sea-level rise. However, satellite-based glacier segmentation remains challenging because of seasonal variation, atmospheric effects, and spectral …",
+      "ai": true
+    },
     {
       "source": "arXiv",
       "cat": "Optical · multispectral",
@@ -73,9 +82,9 @@
       "source": "arXiv",
       "cat": "SAR",
       "title": "InFORM: InSAR Foundation Model for Observation and Risk Monitoring",
-      "url": "https://arxiv.org/abs/2612.24040v1",
+      "url": "https://arxiv.org/abs/2612.24040v2",
       "date": "2026-12-15",
-      "summary": "Satellite interferometric synthetic aperture radar (InSAR) records ground deformation across cities, coasts, volcanoes and fault zones, yet its multi-temporal observations remain difficult to exploit across regions and applications. Most E…",
+      "summary": "Despite the growing global archive of interferometric synthetic aperture radar (InSAR) observations, our ability to generalize deformation patterns across regions remains limited. Here we introduce InFORM (InSAR Foundation Model for Observ…",
       "ai": true
     },
     {
@@ -161,20 +170,11 @@
     },
     {
       "source": "arXiv",
-      "cat": "Optical · multispectral",
-      "title": "A physically motivated layered-interface model for mapping alpine snowpack stratigraphy using SAR tomography",
-      "url": "https://arxiv.org/abs/2612.28392v1",
-      "date": "2026-12-17",
-      "summary": "Characterising the internal structure of seasonal snow over spatially distributed areas remains challenging, as conventional stratigraphic measurements are limited to individual locations. Previous ground-based SAR tomography experiments h…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
       "cat": "High-resolution EO",
-      "title": "Thirty Planet Candidates around K and M Dwarfs from an Independent Search of TESS Light Curves",
-      "url": "https://arxiv.org/abs/2612.26493v1",
-      "date": "2026-12-16",
-      "summary": "We present a catalog of 30 transiting-planet candidates around K and M dwarfs identified in an independent search of public light curves from the Transiting Exoplanet Survey Satellite (TESS). The search covered 10,334 stars with two-minute…",
+      "title": "How is the Neptune Desert Populated? Insights from 20 Newly Validated Planets",
+      "url": "https://arxiv.org/abs/2612.31483v1",
+      "date": "2026-12-18",
+      "summary": "Neptune-sized planets on close-in orbits are notably rare, a distinctive gap known as the ``Neptune desert.\" Recent observational and theoretical work suggests that the desert may be populated with stripped cores of Jovian-mass progenitors…",
       "ai": false
     }
   ]
