@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T02:35:51Z",
+  "updated": "2026-12-23T01:11:18Z",
   "source": "arXiv API (cs.CV · cs.LG · eess.IV), filtered to Earth-observation context",
   "window": "last 12 months",
   "trackCounts": {
@@ -38,10 +38,78 @@
     {
       "month": "2026-06",
       "count": 58
+    },
+    {
+      "month": "2026-07",
+      "count": 58
+    },
+    {
+      "month": "2026-08",
+      "count": 69
+    },
+    {
+      "month": "2026-09",
+      "count": 49
+    },
+    {
+      "month": "2026-10",
+      "count": 46
+    },
+    {
+      "month": "2026-11",
+      "count": 67
     }
   ],
-  "count": 27,
+  "count": 28,
   "papers": [
+    {
+      "track": "sar",
+      "title": "Calibrated Confidence-Aware Fusion Network (CCAFN) for COVID-19 CT Image Classification",
+      "authors": "Tuba Jameel, Fatima Asif, Ayesha Arshad 외 1명",
+      "url": "https://arxiv.org/abs/2612.35165v1",
+      "date": "2026-12-21",
+      "summary": "The COVID-19 pandemic has created an urgent need for fast and accurate diagnostic systems. While recent advances in deep learning have enabled effective COVID-19 classification from chest CT scans, individual CNNs may lack global contextualization, confidence…"
+    },
+    {
+      "track": "sar",
+      "title": "Shooting and Scattering Approach for Millimeter-Wave Body-Scan Modeling",
+      "authors": "Wenyi Shao",
+      "url": "https://arxiv.org/abs/2612.33851v1",
+      "date": "2026-12-21",
+      "summary": "A shooting and scattering method (SSM) is proposed for efficiently modeling of millimeter-wave whole-body scanning. Unlike conventional techniques such as the shooting and bouncing ray (SAR) method, the proposed SSM does not trace launched rays all the way to…"
+    },
+    {
+      "track": "vlm",
+      "title": "Remember Before You Sharpen: Memory-Routed Test-Time Prompt Tuning for Calibrated VLMs",
+      "authors": "Hariseetharam Gunduboina, Biplab Banerjee",
+      "url": "https://arxiv.org/abs/2612.33449v1",
+      "date": "2026-12-20",
+      "summary": "Test-Time Prompt Tuning (TPT) adapts Vision-Language Models (VLMs) at inference without any labelled target data, yet its standard entropy-based objective treats every test sample identically: it sharpens predictions indiscriminately, producing overconfident …"
+    },
+    {
+      "track": "vlm",
+      "title": "Eliciting Visual Reasoning in Vision-Language Agents for Building Damage Assessment",
+      "authors": "Tan Shu, Yuanxin Ye, Yao Zheng",
+      "url": "https://arxiv.org/abs/2612.33401v1",
+      "date": "2026-12-20",
+      "summary": "Building damage assessment is critical to disaster response. Agents driven by vision-language models (VLMs) can autonomously orchestrate perception, reasoning, and tool use, offering greater flexibility than single-purpose algorithms. However, general-purpose…"
+    },
+    {
+      "track": "agentic",
+      "title": "GeoSkill: Benchmarking and Evolving Domain Skills for Remote-Sensing Multimodal Agents",
+      "authors": "Fengxiang Wang, Yueying Li, Mingshuo Chen 외 8명",
+      "url": "https://arxiv.org/abs/2612.32926v1",
+      "date": "2026-12-20",
+      "summary": "Ultra-high-resolution (UHR) remote-sensing interpretation requires coordinating local visual inspection and broader spatial analysis under task-specific constraints. Domain skills encode these procedures as reusable guidance, but whether agents find and carry…"
+    },
+    {
+      "track": "foundation",
+      "title": "What from Tokens, Where from Pixels: A Lightweight Image-Guided Segmentation Head for Geospatial Foundation Models",
+      "authors": "Giuseppe Guarino, Cássio F. Dantas, Roberto Interdonato 외 3명",
+      "url": "https://arxiv.org/abs/2612.32332v1",
+      "date": "2026-12-19",
+      "summary": "Geospatial foundation models (GFMs) are increasingly used for semantic segmentation of satellite imagery, where labels are scarce and expensive. However, the standard segmentation heads decode from the encoder tokens alone, which are 8 to 32 times coarser tha…"
+    },
     {
       "track": "foundation",
       "title": "Faster, lighter, better: compressed earth observation foundation models",
@@ -115,28 +183,20 @@
       "summary": "Earth embeddings encode rich geospatial information, but their dimensions are not interpretable, hampering downstream applications. Here, we translate Earth embeddings into interpretable, sparse representations by (1) training a sparse autoencoder on the embe…"
     },
     {
-      "track": "foundation",
-      "title": "TokenGeo: Dense Differential Token Matching for Zero-Shot UAV-Satellite Geo-Localization",
-      "authors": "Cong Pan, Yueqiang Tang, Wentong Li 외 1명",
-      "url": "https://arxiv.org/abs/2612.25006v1",
-      "date": "2026-12-15",
-      "summary": "Cross-view geo-localization is commonly learned by matching independently encoded global representations from paired training data, an approach that breaks down in a strictly zero-shot setting where no paired UAV-satellite images of the target region are avai…"
-    },
-    {
-      "track": "vlm",
-      "title": "When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation",
-      "authors": "Atul Dev, Shivank Garg, Gaurav Kumar Nayak",
-      "url": "https://arxiv.org/abs/2612.24920v1",
-      "date": "2026-12-15",
-      "summary": "Earth Observation (EO) uses satellite and aerial imagery to monitor the Earth's surface, supporting critical applications in infrastructure, agriculture, and climate change. As governments and industry scale EO pipelines, reliable automation has become essent…"
-    },
-    {
       "track": "sar",
       "title": "InFORM: InSAR Foundation Model for Observation and Risk Monitoring",
       "authors": "Ashutosh Tiwari, Manoochehr Shirzaei, Jonathan Lucy 외 6명",
       "url": "https://arxiv.org/abs/2612.24040v2",
       "date": "2026-12-15",
       "summary": "Despite the growing global archive of interferometric synthetic aperture radar (InSAR) observations, our ability to generalize deformation patterns across regions remains limited. Here we introduce InFORM (InSAR Foundation Model for Observation and Risk Monit…"
+    },
+    {
+      "track": "agentic",
+      "title": "When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation",
+      "authors": "Atul Dev, Shivank Garg, Gaurav Kumar Nayak",
+      "url": "https://arxiv.org/abs/2612.24920v1",
+      "date": "2026-12-15",
+      "summary": "Earth Observation (EO) uses satellite and aerial imagery to monitor the Earth's surface, supporting critical applications in infrastructure, agriculture, and climate change. As governments and industry scale EO pipelines, reliable automation has become essent…"
     },
     {
       "track": "agentic",
@@ -169,22 +229,6 @@
       "url": "https://arxiv.org/abs/2612.22630v1",
       "date": "2026-12-14",
       "summary": "Recent advances in Semi-Supervised Semantic Segmentation (S4) combine ideas from consistency regularization, pseudo-labeling, and contrastive learning, but still struggle in scenarios of extreme data scarcity, e.g., 1% labeled data. This is primarily because …"
-    },
-    {
-      "track": "agentic",
-      "title": "Multimodal Foundation Models for Natural Hazard Monitoring and Forecasting: Methods, Benchmarks, and Perspectives",
-      "authors": "Qingsong Xu, Yao Li, Jonathan L. Bamber 외 1명",
-      "url": "https://arxiv.org/abs/2612.23292v1",
-      "date": "2026-12-14",
-      "summary": "As climate change intensifies and human exposure expands, effective monitoring and forecasting of natural hazards are increasingly important for disaster risk reduction. Yet monitoring and forecasting have largely developed as separate research streams: monit…"
-    },
-    {
-      "track": "agentic",
-      "title": "EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation",
-      "authors": "Bingxian Wu, Zhounan Yu, Jin Bai 외 7명",
-      "url": "https://arxiv.org/abs/2612.22462v1",
-      "date": "2026-12-14",
-      "summary": "Scientific investigations in Earth observation (EO) rely heavily on rigorous spatiotemporal reasoning and physical modeling, combining multi-source heterogeneous sensor data, geospatial processing pipelines, and interdisciplinary analysis into long-horizon wo…"
     },
     {
       "track": "restoration",
@@ -235,35 +279,13 @@
       "summary": "Each point-cloud domain still gets its own model, trained from scratch on its own labels. Point-cloud self-supervision has followed scaling \\emph{within} domains rather than across them. Utonia is a step towards one encoder for all point clouds, pretrained jo…"
     },
     {
-      "track": "sar",
-      "title": "FAIR-SAR-2M: A Measured-Generated Full-Aspect SAR Dataset for Automatic Target Recognition",
-      "authors": "Yingyan Hou, Yuhong Huang, Zhenghao Lu 외 9명",
-      "url": "https://arxiv.org/abs/2612.09873v1",
-      "date": "2026-12-06",
-      "summary": "Automatic target recognition (ATR) from synthetic aperture radar (SAR) is challenged by aspect-dependent scattering and incomplete angular coverage in measured datasets. Existing generative models can supplement missing observations, but semantic and angular …"
-    },
-    {
       "track": "ssl",
       "title": "TARPLE: Target-Aware Semantic Prompt Learning for Few-Shot Object Detection in Remote Sensing",
       "authors": "Madeline Anderson, Miriam Cha, Nathaniel Maidel 외 4명",
       "url": "https://arxiv.org/abs/2612.08219v1",
       "date": "2026-12-04",
       "summary": "Vision-language models align visual and textual representations, yet prior remote sensing detection methods in low-label settings typically rely on either zero-shot text prompting or visual feature comparisons, rather than jointly leveraging both modalities. …"
-    },
-    {
-      "track": "sar",
-      "title": "SynSAR: A Scene-Scale Physics-Based SAR Simulator and Dataset for Remote Sensing",
-      "authors": "Jian Song, Hongruixuan Chen, Hao Zheng 외 8명",
-      "url": "https://arxiv.org/abs/2611.40899v1",
-      "date": "2026-11-30",
-      "summary": "Synthetic aperture radar (SAR) images the Earth by day and night and through clouds, but very-high-resolution (VHR) SAR analysis remains limited by scarce reliable supervision. Synthetic data offer a remedy, but SAR appearance is determined by 3D structure, a…"
     }
   ],
-  "warnings": [
-    "volume/2026-07: HTTP 429 ",
-    "volume/2026-08: HTTP 429 ",
-    "volume/2026-09: HTTP 429 ",
-    "volume/2026-10: HTTP 429 ",
-    "volume/2026-11: HTTP 429 "
-  ]
+  "warnings": []
 }
