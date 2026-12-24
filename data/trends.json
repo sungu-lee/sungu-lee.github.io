@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-22T02:34:48Z",
+  "updated": "2026-12-24T01:14:51Z",
   "sources": [
     "arXiv"
   ],
-  "count": 18,
-  "aiCount": 17,
+  "count": 12,
+  "aiCount": 3,
   "categories": [
     "High-resolution EO",
     "Standard products · L1",
@@ -17,65 +17,11 @@
   "items": [
     {
       "source": "arXiv",
-      "cat": "L2 value-added",
-      "title": "Machine Learning-Based Physics-Guided Spectral Fusion for Glacier Detection Using Landsat-8 Imagery",
-      "url": "https://arxiv.org/abs/2612.29946v1",
-      "date": "2026-12-18",
-      "summary": "Monitoring glaciers in polar regions is essential for understanding cryosphere dynamics and sea-level rise. However, satellite-based glacier segmentation remains challenging because of seasonal variation, atmospheric effects, and spectral …",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "Optical · multispectral",
-      "title": "IIT Patna at \"ICPR 2026 Competition on Beyond Visible Spectrum: AI for Agriculture 2026\"",
-      "url": "https://arxiv.org/abs/2612.28273v1",
-      "date": "2026-12-17",
-      "summary": "The competition \"Beyond Visible Spectrum: AI for Agriculture 2026\" focused on leveraging multimodal and multispectral remote sensing data for automated crop disease recognition. We participated in both competition tasks with three independ…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "Optical · multispectral",
-      "title": "Latent Diffusion with a Detail Prior for Continuous Remote Sensing Super-Resolution",
-      "url": "https://arxiv.org/abs/2612.27968v1",
-      "date": "2026-12-17",
-      "summary": "Continuous super-resolution reconstructs a remote sensing image on a user-selected grid, where narrow gaps and repeated boundaries may occupy only a few pixels in the observation. A latent diffusion model can generate plausible detail at t…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "Multi-sensor fusion",
-      "title": "Towards a Universal Optical Foundation Model for Earth Observation",
-      "url": "https://arxiv.org/abs/2612.28858v1",
-      "date": "2026-12-17",
-      "summary": "Optical remote sensing foundation models are expected to serve as reusable backbones across diverse sensors and spatial resolutions, yet most remain tied to a fixed channel layout and tokenization scale. Transferring them to heterogeneous …",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "Multi-sensor fusion",
-      "title": "CloudCLIP: Leveraging Point Clouds for Geolocalization of Images",
-      "url": "https://arxiv.org/abs/2612.28410v1",
-      "date": "2026-12-17",
-      "summary": "Image geo-localization has been studied extensively with deep learning. While recent methods nearly saturate retrieval benchmarks when the query is a panoramic image, performance on non-panoramic, ground-level queries still lags behind. We…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "Hyperspectral",
-      "title": "A Hybrid Lightweight DNN Framework for Artificial Degreening Detection in Lemons Leveraging Hyperspectral Imaging",
-      "url": "https://arxiv.org/abs/2612.26969v1",
-      "date": "2026-12-16",
-      "summary": "Artificial degreening is used in the fruit supply chain to modify peel colour, raising concerns about the reliability of visual inspection for distinguishing naturally and artificially degreened fruits. In lemons, surface appearance alone …",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
       "cat": "High-resolution EO",
-      "title": "Reusing Computation to Maintain Earth Embeddings of Dynamic Rasters",
-      "url": "https://arxiv.org/abs/2612.24011v1",
-      "date": "2026-12-15",
-      "summary": "Earth embeddings are dense vector layers that a neural network, the encoder, computes over satellite images, elevation models and other rasters. Keeping them current is hard because these rasters are large, high-resolution and refreshed of…",
+      "title": "Eliciting Visual Reasoning in Vision-Language Agents for Building Damage Assessment",
+      "url": "https://arxiv.org/abs/2612.33401v1",
+      "date": "2026-12-20",
+      "summary": "Building damage assessment is critical to disaster response. Agents driven by vision-language models (VLMs) can autonomously orchestrate perception, reasoning, and tool use, offering greater flexibility than single-purpose algorithms. Howe…",
       "ai": true
     },
     {
@@ -89,69 +35,6 @@
     },
     {
       "source": "arXiv",
-      "cat": "Optical · multispectral",
-      "title": "Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models",
-      "url": "https://arxiv.org/abs/2612.24482v1",
-      "date": "2026-12-15",
-      "summary": "Foundation models are increasingly used as pretrained backbones for dense prediction tasks in Earth observation, such as segmentation, where downstream adaptation is commonly performed by attaching large hierarchical decoders, such as UPer…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "Optical · multispectral",
-      "title": "HelioBench: A Multispectral Remote Sensing Vision-Language Benchmark for Photovoltaic Assessment and Energy Reasoning",
-      "url": "https://arxiv.org/abs/2612.24001v1",
-      "date": "2026-12-15",
-      "summary": "Vision-language models (VLMs) are now widely applied in Earth observation, yet their ability to understand photovoltaic (PV) infrastructure and support energy-oriented assessment remains unevaluated, and whether the additional bands of mul…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "L2 value-added",
-      "title": "HyMFU-Net: Fuzzy Uncertainty-Aware Hybrid Feature Fusion for Multispectral Classification",
-      "url": "https://arxiv.org/abs/2612.22376v1",
-      "date": "2026-12-14",
-      "summary": "Accurate land-use and land-cover classification from satellite imagery supports a range of environmental monitoring tasks. Models that rely on a single feature representation may struggle to capture the diverse spatial and spectral pattern…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "Hyperspectral",
-      "title": "Onboard Georeferencing on a CubeSat: In-Orbit Demonstration Enabling Location-Aware Data Reduction",
-      "url": "https://arxiv.org/abs/2612.22104v1",
-      "date": "2026-12-14",
-      "summary": "Small satellites increasingly carry high data-rate payloads, but they are still constrained in downlink capabilities. Onboard processing can reduce the data volume to be transmitted to the ground. Many applications require the captured dat…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "Hyperspectral",
-      "title": "SIGMA: Self-supervised Isotropic-Gaussian-regularized Mamba Architecture for Spectral-Spatial Hyperspectral Image Classification with Adaptive Gated Fusion",
-      "url": "https://arxiv.org/abs/2612.19797v1",
-      "date": "2026-12-12",
-      "summary": "Hyperspectral image classification (HSIC) is limited by the scarcity and cost of pixel-level labels, despite the high dimensionality and spectral redundancy of the data. Yet recent CNN-based, transformer-based, and Mamba-based advances rem…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "L2 value-added",
-      "title": "Context-Conditioned Multimodal Transformer With Water-Balance Dynamics for Multi-Depth Soil Moisture Estimation on a 10-m Grid",
-      "url": "https://arxiv.org/abs/2612.18136v1",
-      "date": "2026-12-11",
-      "summary": "Soil moisture (SM) across the soil profile controls plant water availability, agricultural drought and land-atmosphere exchanges. Yet fine-grid estimates below the surface remain difficult to obtain because satellite measurements primarily…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "L2 value-added",
-      "title": "TerraMoisture: satellite foundation-model embeddings reveal global root-zone soil moisture dynamics across space and time",
-      "url": "https://arxiv.org/abs/2612.14734v1",
-      "date": "2026-12-09",
-      "summary": "Root-zone soil moisture regulates the exchange of water, energy and carbon between land and atmosphere. Machine-learning models are increasingly trained on in-situ observations with meteorology, maps of soil, elevation and land cover, and …",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
       "cat": "SAR",
       "title": "Polarization Aware Deep Learning Framework for SAR Despeckling",
       "url": "https://arxiv.org/abs/2611.10091v2",
@@ -161,12 +44,21 @@
     },
     {
       "source": "arXiv",
-      "cat": "Standard products · L1",
-      "title": "Multimodal Remote Sensing Image Registration: A Comprehensive Review, Challenges and Prospects",
-      "url": "https://arxiv.org/abs/2610.11176v1",
-      "date": "2026-10-08",
-      "summary": "Multimodal remote sensing image registration is a crucial prerequisite for the collaborative processing and downstream application of remote sensing data, such as image fusion, change detection, and target recognition. However, significant…",
-      "ai": true
+      "cat": "High-resolution EO",
+      "title": "Within-Day Movement of Wildfire Ignition Risk: A Forecast-Driven Detection and Intensity Framework",
+      "url": "https://arxiv.org/abs/2612.36067v1",
+      "date": "2026-12-22",
+      "summary": "Wildfire ignitions are not spread evenly across the day, yet the forecasts used to prepare for them are issued as a single daily map. This creates a temporal mismatch as response resources are staged hour by hour, while ignition risk is re…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "High-resolution EO",
+      "title": "GeoSkill: Benchmarking and Evolving Domain Skills for Remote-Sensing Multimodal Agents",
+      "url": "https://arxiv.org/abs/2612.32926v1",
+      "date": "2026-12-20",
+      "summary": "Ultra-high-resolution (UHR) remote-sensing interpretation requires coordinating local visual inspection and broader spatial analysis under task-specific constraints. Domain skills encode these procedures as reusable guidance, but whether a…",
+      "ai": false
     },
     {
       "source": "arXiv",
@@ -175,6 +67,60 @@
       "url": "https://arxiv.org/abs/2612.31483v1",
       "date": "2026-12-18",
       "summary": "Neptune-sized planets on close-in orbits are notably rare, a distinctive gap known as the ``Neptune desert.\" Recent observational and theoretical work suggests that the desert may be populated with stripped cores of Jovian-mass progenitors…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "High-resolution EO",
+      "title": "Thirty Planet Candidates around K and M Dwarfs from an Independent Search of TESS Light Curves",
+      "url": "https://arxiv.org/abs/2612.26493v1",
+      "date": "2026-12-16",
+      "summary": "We present a catalog of 30 transiting-planet candidates around K and M dwarfs identified in an independent search of public light curves from the Transiting Exoplanet Survey Satellite (TESS). The search covered 10,334 stars with two-minute…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "High-resolution EO",
+      "title": "MOSS: Generative Super-Resolved Semantic Segmentation from Satellite Image Time Series",
+      "url": "https://arxiv.org/abs/2612.24898v1",
+      "date": "2026-12-15",
+      "summary": "Satellite image time series (SITS) provide rich temporal information, but their spatial resolution is often insufficient to map fine-scale structures such as buildings, roads, and field boundaries. We investigate super-resolved semantic se…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "SAR",
+      "title": "Image Quality Improvement based on the Variance of Diffusion Restoration Models : an Application to SAR and Medical Ultrasound Imagery",
+      "url": "https://arxiv.org/abs/2612.24563v1",
+      "date": "2026-12-15",
+      "summary": "The combination of speckle, additive noise and blurring poses a major challenge in coherent imaging modalities such as Synthetic Aperture Radar (SAR), degrading image quality and hindering accurate interpretation. This paper proposes a hyb…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "SAR",
+      "title": "SynSAR: A Scene-Scale Physics-Based SAR Simulator and Dataset for Remote Sensing",
+      "url": "https://arxiv.org/abs/2611.40899v1",
+      "date": "2026-11-30",
+      "summary": "Synthetic aperture radar (SAR) images the Earth by day and night and through clouds, but very-high-resolution (VHR) SAR analysis remains limited by scarce reliable supervision. Synthetic data offer a remedy, but SAR appearance is determine…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "SAR",
+      "title": "A Quantum Capon Beamformer for TomoSAR: Super-Resolution Retrieval of Forest Vertical Structure via Quantum Singular Value Transformation",
+      "url": "https://arxiv.org/abs/2611.35299v1",
+      "date": "2026-11-25",
+      "summary": "Synthetic aperture radar tomography (TomoSAR) reconstructs the vertical distribution of backscattered power within each resolution cell, enabling the separation of ground and canopy returns that is central to forest height and biomass retr…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "SAR",
+      "title": "MOVR-SAR: A Multi-resolution SAR Registration Dataset under Orbit-crossing and View-variant Imaging Differences",
+      "url": "https://arxiv.org/abs/2611.33673v1",
+      "date": "2026-11-25",
+      "summary": "Synthetic aperture radar (SAR) image registration under varying acquisition geometries is challenging because orbit direction, look side, and incidence angle affect backscatter, terrain-induced distortion, and feature visibility. However, …",
       "ai": false
     }
   ]
