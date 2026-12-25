@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-24T01:14:51Z",
+  "updated": "2026-12-25T01:08:50Z",
   "sources": [
     "arXiv"
   ],
-  "count": 12,
-  "aiCount": 3,
+  "count": 6,
+  "aiCount": 4,
   "categories": [
     "High-resolution EO",
     "Standard products · L1",
@@ -17,110 +17,56 @@
   "items": [
     {
       "source": "arXiv",
-      "cat": "High-resolution EO",
-      "title": "Eliciting Visual Reasoning in Vision-Language Agents for Building Damage Assessment",
-      "url": "https://arxiv.org/abs/2612.33401v1",
-      "date": "2026-12-20",
-      "summary": "Building damage assessment is critical to disaster response. Agents driven by vision-language models (VLMs) can autonomously orchestrate perception, reasoning, and tool use, offering greater flexibility than single-purpose algorithms. Howe…",
+      "cat": "L2 value-added",
+      "title": "GEOID-Land: a Pan-European Dataset and Benchmark for Season-Robust Land Cover Mapping",
+      "url": "https://arxiv.org/abs/2612.38809v1",
+      "date": "2026-12-23",
+      "summary": "Deep learning models have recently enabled the on-demand generation of land cover and land use maps: given any area and date, a map can be produced on the fly rather than waiting for a periodic product. This flexibility exposes a key weakn…",
       "ai": true
     },
     {
       "source": "arXiv",
-      "cat": "SAR",
-      "title": "InFORM: InSAR Foundation Model for Observation and Risk Monitoring",
-      "url": "https://arxiv.org/abs/2612.24040v2",
-      "date": "2026-12-15",
-      "summary": "Despite the growing global archive of interferometric synthetic aperture radar (InSAR) observations, our ability to generalize deformation patterns across regions remains limited. Here we introduce InFORM (InSAR Foundation Model for Observ…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "SAR",
-      "title": "Polarization Aware Deep Learning Framework for SAR Despeckling",
-      "url": "https://arxiv.org/abs/2611.10091v2",
-      "date": "2026-11-06",
-      "summary": "Speckle is an inherent characteristic of synthetic aperture radar (SAR) imagery that complicates image interpretation and the extraction of reliable information. Although deep-learning-based despeckling methods have demonstrated promising …",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "High-resolution EO",
-      "title": "Within-Day Movement of Wildfire Ignition Risk: A Forecast-Driven Detection and Intensity Framework",
-      "url": "https://arxiv.org/abs/2612.36067v1",
+      "cat": "L2 value-added",
+      "title": "TRACE: Adaptive Multi-Track Verification for Zero-Tuning Open-Vocabulary Remote Sensing Change Detection",
+      "url": "https://arxiv.org/abs/2612.36376v1",
       "date": "2026-12-22",
-      "summary": "Wildfire ignitions are not spread evenly across the day, yet the forecasts used to prepare for them are issued as a single daily map. This creates a temporal mismatch as response resources are staged hour by hour, while ignition risk is re…",
-      "ai": false
+      "summary": "Remote sensing change detection is essential for monitoring dynamic changes in the Earth's surface. Advances in vision foundation models have enabled training-free open-vocabulary change detection (OVCD) using bi-temporal imagery and text …",
+      "ai": true
     },
     {
       "source": "arXiv",
-      "cat": "High-resolution EO",
-      "title": "GeoSkill: Benchmarking and Evolving Domain Skills for Remote-Sensing Multimodal Agents",
-      "url": "https://arxiv.org/abs/2612.32926v1",
-      "date": "2026-12-20",
-      "summary": "Ultra-high-resolution (UHR) remote-sensing interpretation requires coordinating local visual inspection and broader spatial analysis under task-specific constraints. Domain skills encode these procedures as reusable guidance, but whether a…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "High-resolution EO",
-      "title": "How is the Neptune Desert Populated? Insights from 20 Newly Validated Planets",
-      "url": "https://arxiv.org/abs/2612.31483v1",
+      "cat": "L2 value-added",
+      "title": "Machine Learning-Based Physics-Guided Spectral Fusion for Glacier Detection Using Landsat-8 Imagery",
+      "url": "https://arxiv.org/abs/2612.29946v1",
       "date": "2026-12-18",
-      "summary": "Neptune-sized planets on close-in orbits are notably rare, a distinctive gap known as the ``Neptune desert.\" Recent observational and theoretical work suggests that the desert may be populated with stripped cores of Jovian-mass progenitors…",
+      "summary": "Monitoring glaciers in polar regions is essential for understanding cryosphere dynamics and sea-level rise. However, satellite-based glacier segmentation remains challenging because of seasonal variation, atmospheric effects, and spectral …",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "L2 value-added",
+      "title": "HyMFU-Net: Fuzzy Uncertainty-Aware Hybrid Feature Fusion for Multispectral Classification",
+      "url": "https://arxiv.org/abs/2612.22376v1",
+      "date": "2026-12-14",
+      "summary": "Accurate land-use and land-cover classification from satellite imagery supports a range of environmental monitoring tasks. Models that rely on a single feature representation may struggle to capture the diverse spatial and spectral pattern…",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "L2 value-added",
+      "title": "Multi-Resolution Satellite Data Processing for Contextually Relevant Land Use-Land Cover Mapping",
+      "url": "https://arxiv.org/abs/2612.21756v1",
+      "date": "2026-12-14",
+      "summary": "Scrub-shrub areas and rain-fed farmlands form a major share of India's semi-arid and dryland landscapes but are difficult to distinguish reliably in global land-use products derived from satellite data, such as Google's Dynamic World, beca…",
       "ai": false
     },
     {
       "source": "arXiv",
-      "cat": "High-resolution EO",
-      "title": "Thirty Planet Candidates around K and M Dwarfs from an Independent Search of TESS Light Curves",
-      "url": "https://arxiv.org/abs/2612.26493v1",
-      "date": "2026-12-16",
-      "summary": "We present a catalog of 30 transiting-planet candidates around K and M dwarfs identified in an independent search of public light curves from the Transiting Exoplanet Survey Satellite (TESS). The search covered 10,334 stars with two-minute…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "High-resolution EO",
-      "title": "MOSS: Generative Super-Resolved Semantic Segmentation from Satellite Image Time Series",
-      "url": "https://arxiv.org/abs/2612.24898v1",
-      "date": "2026-12-15",
-      "summary": "Satellite image time series (SITS) provide rich temporal information, but their spatial resolution is often insufficient to map fine-scale structures such as buildings, roads, and field boundaries. We investigate super-resolved semantic se…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "SAR",
-      "title": "Image Quality Improvement based on the Variance of Diffusion Restoration Models : an Application to SAR and Medical Ultrasound Imagery",
-      "url": "https://arxiv.org/abs/2612.24563v1",
-      "date": "2026-12-15",
-      "summary": "The combination of speckle, additive noise and blurring poses a major challenge in coherent imaging modalities such as Synthetic Aperture Radar (SAR), degrading image quality and hindering accurate interpretation. This paper proposes a hyb…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "SAR",
-      "title": "SynSAR: A Scene-Scale Physics-Based SAR Simulator and Dataset for Remote Sensing",
-      "url": "https://arxiv.org/abs/2611.40899v1",
-      "date": "2026-11-30",
-      "summary": "Synthetic aperture radar (SAR) images the Earth by day and night and through clouds, but very-high-resolution (VHR) SAR analysis remains limited by scarce reliable supervision. Synthetic data offer a remedy, but SAR appearance is determine…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "SAR",
-      "title": "A Quantum Capon Beamformer for TomoSAR: Super-Resolution Retrieval of Forest Vertical Structure via Quantum Singular Value Transformation",
-      "url": "https://arxiv.org/abs/2611.35299v1",
-      "date": "2026-11-25",
-      "summary": "Synthetic aperture radar tomography (TomoSAR) reconstructs the vertical distribution of backscattered power within each resolution cell, enabling the separation of ground and canopy returns that is central to forest height and biomass retr…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "SAR",
-      "title": "MOVR-SAR: A Multi-resolution SAR Registration Dataset under Orbit-crossing and View-variant Imaging Differences",
-      "url": "https://arxiv.org/abs/2611.33673v1",
-      "date": "2026-11-25",
-      "summary": "Synthetic aperture radar (SAR) image registration under varying acquisition geometries is challenging because orbit direction, look side, and incidence angle affect backscatter, terrain-induced distortion, and feature visibility. However, …",
+      "cat": "L2 value-added",
+      "title": "GeoBanana: Unified Generative Learning for Remote Sensing Perception",
+      "url": "https://arxiv.org/abs/2612.20380v1",
+      "date": "2026-12-13",
+      "summary": "Remote sensing perception spans individual objects, extended land-cover regions, continuous geometry, and spatial localization. Unifying these predictions offers an opportunity for annotations at different spatial granularities to jointly …",
       "ai": false
     }
   ]
