@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-25T01:08:50Z",
+  "updated": "2026-12-26T00:58:31Z",
   "sources": [
     "arXiv"
   ],
-  "count": 6,
-  "aiCount": 4,
+  "count": 18,
+  "aiCount": 17,
   "categories": [
     "High-resolution EO",
     "Standard products · L1",
@@ -17,11 +17,38 @@
   "items": [
     {
       "source": "arXiv",
+      "cat": "High-resolution EO",
+      "title": "ComplexLU: An Evidence-Assisted Multi-Modal Dataset for Complex Land-Use Segmentation",
+      "url": "https://arxiv.org/abs/2612.40959v1",
+      "date": "2026-12-24",
+      "summary": "Thematic mapping of complex land-use categories is essential for regional planning and sustainable development. However, complex functional regions exhibit diverse spatial configurations and are often characterized by multiple constituent …",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "Multi-sensor fusion",
+      "title": "InstructCD: A Unified Instruction-Following Frameworkfor Remote Sensing Change Detection",
+      "url": "https://arxiv.org/abs/2612.40454v1",
+      "date": "2026-12-24",
+      "summary": "Remote-sensing change detection has diverged into four paradigms: binary, semantic, referring, and reasoning, each addressed by specialized models and increasingly driven by natural-language instructions. Existing unified models cover only…",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
       "cat": "L2 value-added",
       "title": "GEOID-Land: a Pan-European Dataset and Benchmark for Season-Robust Land Cover Mapping",
       "url": "https://arxiv.org/abs/2612.38809v1",
       "date": "2026-12-23",
       "summary": "Deep learning models have recently enabled the on-demand generation of land cover and land use maps: given any area and date, a map can be produced on the fly rather than waiting for a periodic product. This flexibility exposes a key weakn…",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "High-resolution EO",
+      "title": "Generative sea ice forecasting with data-driven weather ensembles",
+      "url": "https://arxiv.org/abs/2612.37961v1",
+      "date": "2026-12-22",
+      "summary": "Ships in polar waters plan their routes around and among sea ice features that can shift by several kilometres overnight. Yet operational high-resolution sea ice forecasts are scarce, often deterministic and mostly limited to the Arctic, l…",
       "ai": true
     },
     {
@@ -35,11 +62,83 @@
     },
     {
       "source": "arXiv",
+      "cat": "Optical · multispectral",
+      "title": "SERA-D: Mapping Canopy Height Change Directly from Sentinel Time Series",
+      "url": "https://arxiv.org/abs/2612.37275v1",
+      "date": "2026-12-22",
+      "summary": "Monitoring forest growth and disturbances is essential for carbon accounting and forest management. Most products derived from satellite imagery map tree cover loss as a binary label at 10 to 30 m resolution. They largely miss small distur…",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "High-resolution EO",
+      "title": "Eliciting Visual Reasoning in Vision-Language Agents for Building Damage Assessment",
+      "url": "https://arxiv.org/abs/2612.33401v1",
+      "date": "2026-12-20",
+      "summary": "Building damage assessment is critical to disaster response. Agents driven by vision-language models (VLMs) can autonomously orchestrate perception, reasoning, and tool use, offering greater flexibility than single-purpose algorithms. Howe…",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "Optical · multispectral",
+      "title": "What from Tokens, Where from Pixels: A Lightweight Image-Guided Segmentation Head for Geospatial Foundation Models",
+      "url": "https://arxiv.org/abs/2612.32332v1",
+      "date": "2026-12-19",
+      "summary": "Geospatial foundation models (GFMs) are increasingly used for semantic segmentation of satellite imagery, where labels are scarce and expensive. However, the standard segmentation heads decode from the encoder tokens alone, which are 8 to …",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
       "cat": "L2 value-added",
       "title": "Machine Learning-Based Physics-Guided Spectral Fusion for Glacier Detection Using Landsat-8 Imagery",
       "url": "https://arxiv.org/abs/2612.29946v1",
       "date": "2026-12-18",
       "summary": "Monitoring glaciers in polar regions is essential for understanding cryosphere dynamics and sea-level rise. However, satellite-based glacier segmentation remains challenging because of seasonal variation, atmospheric effects, and spectral …",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "Optical · multispectral",
+      "title": "IIT Patna at \"ICPR 2026 Competition on Beyond Visible Spectrum: AI for Agriculture 2026\"",
+      "url": "https://arxiv.org/abs/2612.28273v1",
+      "date": "2026-12-17",
+      "summary": "The competition \"Beyond Visible Spectrum: AI for Agriculture 2026\" focused on leveraging multimodal and multispectral remote sensing data for automated crop disease recognition. We participated in both competition tasks with three independ…",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "Optical · multispectral",
+      "title": "Latent Diffusion with a Detail Prior for Continuous Remote Sensing Super-Resolution",
+      "url": "https://arxiv.org/abs/2612.27968v1",
+      "date": "2026-12-17",
+      "summary": "Continuous super-resolution reconstructs a remote sensing image on a user-selected grid, where narrow gaps and repeated boundaries may occupy only a few pixels in the observation. A latent diffusion model can generate plausible detail at t…",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "Hyperspectral",
+      "title": "A Hybrid Lightweight DNN Framework for Artificial Degreening Detection in Lemons Leveraging Hyperspectral Imaging",
+      "url": "https://arxiv.org/abs/2612.26969v1",
+      "date": "2026-12-16",
+      "summary": "Artificial degreening is used in the fruit supply chain to modify peel colour, raising concerns about the reliability of visual inspection for distinguishing naturally and artificially degreened fruits. In lemons, surface appearance alone …",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "SAR",
+      "title": "InFORM: InSAR Foundation Model for Observation and Risk Monitoring",
+      "url": "https://arxiv.org/abs/2612.24040v2",
+      "date": "2026-12-15",
+      "summary": "Despite the growing global archive of interferometric synthetic aperture radar (InSAR) observations, our ability to generalize deformation patterns across regions remains limited. Here we introduce InFORM (InSAR Foundation Model for Observ…",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "Optical · multispectral",
+      "title": "Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models",
+      "url": "https://arxiv.org/abs/2612.24482v1",
+      "date": "2026-12-15",
+      "summary": "Foundation models are increasingly used as pretrained backbones for dense prediction tasks in Earth observation, such as segmentation, where downstream adaptation is commonly performed by attaching large hierarchical decoders, such as UPer…",
       "ai": true
     },
     {
@@ -53,20 +152,29 @@
     },
     {
       "source": "arXiv",
-      "cat": "L2 value-added",
-      "title": "Multi-Resolution Satellite Data Processing for Contextually Relevant Land Use-Land Cover Mapping",
-      "url": "https://arxiv.org/abs/2612.21756v1",
+      "cat": "Hyperspectral",
+      "title": "Onboard Georeferencing on a CubeSat: In-Orbit Demonstration Enabling Location-Aware Data Reduction",
+      "url": "https://arxiv.org/abs/2612.22104v1",
       "date": "2026-12-14",
-      "summary": "Scrub-shrub areas and rain-fed farmlands form a major share of India's semi-arid and dryland landscapes but are difficult to distinguish reliably in global land-use products derived from satellite data, such as Google's Dynamic World, beca…",
-      "ai": false
+      "summary": "Small satellites increasingly carry high data-rate payloads, but they are still constrained in downlink capabilities. Onboard processing can reduce the data volume to be transmitted to the ground. Many applications require the captured dat…",
+      "ai": true
     },
     {
       "source": "arXiv",
-      "cat": "L2 value-added",
-      "title": "GeoBanana: Unified Generative Learning for Remote Sensing Perception",
-      "url": "https://arxiv.org/abs/2612.20380v1",
-      "date": "2026-12-13",
-      "summary": "Remote sensing perception spans individual objects, extended land-cover regions, continuous geometry, and spatial localization. Unifying these predictions offers an opportunity for annotations at different spatial granularities to jointly …",
+      "cat": "Standard products · L1",
+      "title": "Multimodal Remote Sensing Image Registration: A Comprehensive Review, Challenges and Prospects",
+      "url": "https://arxiv.org/abs/2610.11176v1",
+      "date": "2026-10-08",
+      "summary": "Multimodal remote sensing image registration is a crucial prerequisite for the collaborative processing and downstream application of remote sensing data, such as image fusion, change detection, and target recognition. However, significant…",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "SAR",
+      "title": "SAR Pixel Transformation using Custom-Loss U-Net for Glacier Facies Segmentation",
+      "url": "https://arxiv.org/abs/2612.41081v1",
+      "date": "2026-12-24",
+      "summary": "Glacier facies segmentation in Synthetic Aperture Radar (SAR) images is critical for monitoring glacier health in all-weather conditions and understanding their response to climate change. SAR image segmentation is difficult due to high le…",
       "ai": false
     }
   ]
