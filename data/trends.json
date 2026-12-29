@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-28T00:44:01Z",
+  "updated": "2026-12-29T03:30:37Z",
   "sources": [
     "arXiv"
   ],
   "count": 18,
-  "aiCount": 17,
+  "aiCount": 16,
   "categories": [
     "High-resolution EO",
     "Standard products · L1",
@@ -134,15 +134,6 @@
     },
     {
       "source": "arXiv",
-      "cat": "Optical · multispectral",
-      "title": "Rethinking Semantic Segmentation Strategies for Earth Observation Foundation Models",
-      "url": "https://arxiv.org/abs/2612.24482v1",
-      "date": "2026-12-15",
-      "summary": "Foundation models are increasingly used as pretrained backbones for dense prediction tasks in Earth observation, such as segmentation, where downstream adaptation is commonly performed by attaching large hierarchical decoders, such as UPer…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
       "cat": "L2 value-added",
       "title": "HyMFU-Net: Fuzzy Uncertainty-Aware Hybrid Feature Fusion for Multispectral Classification",
       "url": "https://arxiv.org/abs/2612.22376v1",
@@ -170,11 +161,20 @@
     },
     {
       "source": "arXiv",
-      "cat": "SAR",
-      "title": "SAR Pixel Transformation using Custom-Loss U-Net for Glacier Facies Segmentation",
-      "url": "https://arxiv.org/abs/2612.41081v1",
-      "date": "2026-12-24",
-      "summary": "Glacier facies segmentation in Synthetic Aperture Radar (SAR) images is critical for monitoring glacier health in all-weather conditions and understanding their response to climate change. SAR image segmentation is difficult due to high le…",
+      "cat": "Optical · multispectral",
+      "title": "Automated virtual forest reconstruction from terrestrial lidar for radiative transfer simulation and synthetic data generation",
+      "url": "https://arxiv.org/abs/2612.42481v1",
+      "date": "2026-12-26",
+      "summary": "Realistic virtual forests combined with 3D radiative transfer (RT) simulation offer a powerful instrument for remote sensing validation, sensitivity analysis, and synthetic data generation. However, detailed reconstruction of virtual fores…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "Multi-sensor fusion",
+      "title": "PhenoMap: Phenological Neural Fields for Ecological Mapping",
+      "url": "https://arxiv.org/abs/2612.42360v1",
+      "date": "2026-12-25",
+      "summary": "Foundation models in scientific domains have predominantly organized representations around a single dominant axis of supervision. In biology, this axis has been species identity, typically captured via image-text contrastive pretraining o…",
       "ai": false
     }
   ]
