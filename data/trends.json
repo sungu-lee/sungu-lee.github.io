@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-29T03:30:37Z",
+  "updated": "2026-12-30T01:47:46Z",
   "sources": [
     "arXiv"
   ],
   "count": 18,
-  "aiCount": 16,
+  "aiCount": 17,
   "categories": [
     "High-resolution EO",
     "Standard products · L1",
@@ -15,6 +15,33 @@
     "Multi-sensor fusion"
   ],
   "items": [
+    {
+      "source": "arXiv",
+      "cat": "Multi-sensor fusion",
+      "title": "FreqRoute: Frequency-Guided Low-Rank Adaptation for Fine-Grained Remote Sensing Vision-Language Understanding",
+      "url": "https://arxiv.org/abs/2612.43116v1",
+      "date": "2026-12-27",
+      "summary": "Remote sensing visual question answering (VQA) requires models to integrate global structure and fine-grained visual evidence across spatial locations and scales according to the question. Models trained on general-purpose multimodal pretr…",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "L2 value-added",
+      "title": "SeasonalViT: A Dual-Scale Temporal Transformer for NDVI Forecasting",
+      "url": "https://arxiv.org/abs/2612.43018v1",
+      "date": "2026-12-26",
+      "summary": "Forecasting vegetation dynamics over decades requires learning from both seasonal cycles and long-term trends. Accurate forecasting over such timescales is challenging because ecosystems carry legacy effects of past disturbances, climatic …",
+      "ai": true
+    },
+    {
+      "source": "arXiv",
+      "cat": "L2 value-added",
+      "title": "Spatio-Temporal Transformers For Long Term NDVI Prediction",
+      "url": "https://arxiv.org/abs/2612.43013v1",
+      "date": "2026-12-26",
+      "summary": "Satellite Image Time Series (SITS) analysis is essential for understanding environmental dynamics and forecasting future trends. This study introduces a novel spatio-temporal transformer-based model for long-term Normalized Difference Vege…",
+      "ai": true
+    },
     {
       "source": "arXiv",
       "cat": "High-resolution EO",
@@ -134,15 +161,6 @@
     },
     {
       "source": "arXiv",
-      "cat": "L2 value-added",
-      "title": "HyMFU-Net: Fuzzy Uncertainty-Aware Hybrid Feature Fusion for Multispectral Classification",
-      "url": "https://arxiv.org/abs/2612.22376v1",
-      "date": "2026-12-14",
-      "summary": "Accurate land-use and land-cover classification from satellite imagery supports a range of environmental monitoring tasks. Models that rely on a single feature representation may struggle to capture the diverse spatial and spectral pattern…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
       "cat": "Hyperspectral",
       "title": "Onboard Georeferencing on a CubeSat: In-Orbit Demonstration Enabling Location-Aware Data Reduction",
       "url": "https://arxiv.org/abs/2612.22104v1",
@@ -152,29 +170,11 @@
     },
     {
       "source": "arXiv",
-      "cat": "Standard products · L1",
-      "title": "Multimodal Remote Sensing Image Registration: A Comprehensive Review, Challenges and Prospects",
-      "url": "https://arxiv.org/abs/2610.11176v1",
-      "date": "2026-10-08",
-      "summary": "Multimodal remote sensing image registration is a crucial prerequisite for the collaborative processing and downstream application of remote sensing data, such as image fusion, change detection, and target recognition. However, significant…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "Optical · multispectral",
-      "title": "Automated virtual forest reconstruction from terrestrial lidar for radiative transfer simulation and synthetic data generation",
-      "url": "https://arxiv.org/abs/2612.42481v1",
-      "date": "2026-12-26",
-      "summary": "Realistic virtual forests combined with 3D radiative transfer (RT) simulation offer a powerful instrument for remote sensing validation, sensitivity analysis, and synthetic data generation. However, detailed reconstruction of virtual fores…",
-      "ai": false
-    },
-    {
-      "source": "arXiv",
-      "cat": "Multi-sensor fusion",
-      "title": "PhenoMap: Phenological Neural Fields for Ecological Mapping",
-      "url": "https://arxiv.org/abs/2612.42360v1",
-      "date": "2026-12-25",
-      "summary": "Foundation models in scientific domains have predominantly organized representations around a single dominant axis of supervision. In biology, this axis has been species identity, typically captured via image-text contrastive pretraining o…",
+      "cat": "L2 value-added",
+      "title": "Semantics Without Borders: Dual-Timescale Knowledge Consolidation for Bidirectional Cross-Domain Class-Incremental Segmentation",
+      "url": "https://arxiv.org/abs/2612.44499v1",
+      "date": "2026-12-28",
+      "summary": "Real-world multimodal remote sensing segmentation must accommodate both an expanding set of land-cover classes and regional domain shifts. Although substantial progress has been made in addressing these challenges separately, new-class ann…",
       "ai": false
     }
   ]

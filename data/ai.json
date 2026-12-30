@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T03:31:36Z",
+  "updated": "2026-12-30T01:49:39Z",
   "source": "arXiv API (cs.CV · cs.LG · eess.IV), filtered to Earth-observation context",
   "window": "last 12 months",
   "trackCounts": {
@@ -38,10 +38,62 @@
     {
       "month": "2026-06",
       "count": 57
+    },
+    {
+      "month": "2026-07",
+      "count": 58
+    },
+    {
+      "month": "2026-08",
+      "count": 69
+    },
+    {
+      "month": "2026-09",
+      "count": 49
+    },
+    {
+      "month": "2026-10",
+      "count": 46
+    },
+    {
+      "month": "2026-11",
+      "count": 68
     }
   ],
-  "count": 28,
+  "count": 30,
   "papers": [
+    {
+      "track": "foundation",
+      "title": "Task-Driven Collaborative Inference for Remote Sensing Foundation Models in LEO Satellite Networks",
+      "authors": "Wenyu Liang, Zesong Fei, Xinyi Wang 외 2명",
+      "url": "https://arxiv.org/abs/2612.44357v1",
+      "date": "2026-12-28",
+      "summary": "Remote sensing foundation models offer new opportunities for intelligent Earth observation, yet their substantial computing and communication demands pose challenges to timely inference in low-Earth-orbit(LEO) satellite networks. In this article, we present a…"
+    },
+    {
+      "track": "vlm",
+      "title": "Semantics Without Borders: Dual-Timescale Knowledge Consolidation for Bidirectional Cross-Domain Class-Incremental Segmentation",
+      "authors": "Lulu Shi, Yaqi Shang, Chunchao Li 외 2명",
+      "url": "https://arxiv.org/abs/2612.44499v1",
+      "date": "2026-12-28",
+      "summary": "Real-world multimodal remote sensing segmentation must accommodate both an expanding set of land-cover classes and regional domain shifts. Although substantial progress has been made in addressing these challenges separately, new-class annotations often becom…"
+    },
+    {
+      "track": "vlm",
+      "title": "FreqRoute: Frequency-Guided Low-Rank Adaptation for Fine-Grained Remote Sensing Vision-Language Understanding",
+      "authors": "Jiahao Li, Xiaohe Li, Jie Huang 외 6명",
+      "url": "https://arxiv.org/abs/2612.43116v1",
+      "date": "2026-12-27",
+      "summary": "Remote sensing visual question answering (VQA) requires models to integrate global structure and fine-grained visual evidence across spatial locations and scales according to the question. Models trained on general-purpose multimodal pretraining and instructi…"
+    },
+    {
+      "track": "ssl",
+      "title": "Spatio-Temporal Transformers For Long Term NDVI Prediction",
+      "authors": "Ido Faran, Nathan S. Netanyahu, Elena Roitberg 외 2명",
+      "url": "https://arxiv.org/abs/2612.43013v1",
+      "date": "2026-12-26",
+      "summary": "Satellite Image Time Series (SITS) analysis is essential for understanding environmental dynamics and forecasting future trends. This study introduces a novel spatio-temporal transformer-based model for long-term Normalized Difference Vegetation Index (NDVI) …"
+    },
     {
       "track": "vlm",
       "title": "TerraEvo: Skill-Guided Self-Evolution of Earth Observation Vision-Language Models",
@@ -78,7 +130,7 @@
       "track": "foundation",
       "title": "Mixture of Earths: A Layer-Selection Framework for Fusing Geospatial Foundation Models",
       "authors": "Georgios Athanasiou, Carmen Oliver Huidobro, Christian Lange 외 7명",
-      "url": "https://arxiv.org/abs/2612.41252v1",
+      "url": "https://arxiv.org/abs/2612.41252v2",
       "date": "2026-12-24",
       "summary": "Geospatial foundation models (GFMs) capture different aspects of Earth observation data, yet fusing them is fragile: a poorly chosen strategy can perform worse than a single model. We treat every layer of every frozen GFM as one pool of candidate members and …"
     },
@@ -107,14 +159,6 @@
       "summary": "Thematic mapping of complex land-use categories is essential for regional planning and sustainable development. However, complex functional regions exhibit diverse spatial configurations and are often characterized by multiple constituent elements, making the…"
     },
     {
-      "track": "vlm",
-      "title": "InstructCD: A Unified Instruction-Following Frameworkfor Remote Sensing Change Detection",
-      "authors": "Haoran Wang, Xu Yang, Jing Yao 외 2명",
-      "url": "https://arxiv.org/abs/2612.40454v1",
-      "date": "2026-12-24",
-      "summary": "Remote-sensing change detection has diverged into four paradigms: binary, semantic, referring, and reasoning, each addressed by specialized models and increasingly driven by natural-language instructions. Existing unified models cover only part of this spectr…"
-    },
-    {
       "track": "sar",
       "title": "SAR Pixel Transformation using Custom-Loss U-Net for Glacier Facies Segmentation",
       "authors": "Bikash C. Mahato, Gulab Singh",
@@ -140,6 +184,14 @@
     },
     {
       "track": "agentic",
+      "title": "InstructCD: A Unified Instruction-Following Frameworkfor Remote Sensing Change Detection",
+      "authors": "Haoran Wang, Xu Yang, Jing Yao 외 2명",
+      "url": "https://arxiv.org/abs/2612.40454v1",
+      "date": "2026-12-24",
+      "summary": "Remote-sensing change detection has diverged into four paradigms: binary, semantic, referring, and reasoning, each addressed by specialized models and increasingly driven by natural-language instructions. Existing unified models cover only part of this spectr…"
+    },
+    {
+      "track": "agentic",
       "title": "REGISTRAR: Multimodal Remote Sensing Image Registration in the Agentic Era",
       "authors": "Pengyu Dai, Hongruixuan Chen, Jian Song 외 6명",
       "url": "https://arxiv.org/abs/2612.40364v1",
@@ -153,14 +205,6 @@
       "url": "https://arxiv.org/abs/2612.39656v1",
       "date": "2026-12-23",
       "summary": "Ridge classifiers provide an analytic approach to adapting pretrained models to downstream classification tasks by learning a linear prediction head through regularized least squares on frozen feature representations. However, applying softmax directly to the…"
-    },
-    {
-      "track": "foundation",
-      "title": "mcDINO: Revisiting the Need for Domain-Specific Pretraining in Scientific Imaging",
-      "authors": "Paul Jünger, Matilde Fonseca, Neerav Karani 외 5명",
-      "url": "https://arxiv.org/abs/2612.36713v1",
-      "date": "2026-12-22",
-      "summary": "Scientific imaging increasingly relies on foundation models pretrained on domain-specific data. Yet such datasets are costly to assemble, and since channels vary in number and meaning even within a field, the resulting models do not always transfer across dat…"
     },
     {
       "track": "sar",
@@ -257,21 +301,7 @@
       "url": "https://arxiv.org/abs/2612.11516v1",
       "date": "2026-12-07",
       "summary": "Satellite Image Time Series (SITS) provide rich temporal information for a wide range of remote sensing (RS) applications. Although recent Geospatial Foundation Models (GFMs) have demonstrated strong representation learning capabilities through large-scale se…"
-    },
-    {
-      "track": "ssl",
-      "title": "Evaluation of a Cross-Domain SSL-Pretrained Point-Cloud Encoder on Aerial LiDAR",
-      "authors": "Nischal Singh",
-      "url": "https://arxiv.org/abs/2612.10974v1",
-      "date": "2026-12-07",
-      "summary": "Each point-cloud domain still gets its own model, trained from scratch on its own labels. Point-cloud self-supervision has followed scaling \\emph{within} domains rather than across them. Utonia is a step towards one encoder for all point clouds, pretrained jo…"
     }
   ],
-  "warnings": [
-    "volume/2026-07: HTTP 429 ",
-    "volume/2026-08: HTTP 429 ",
-    "volume/2026-09: HTTP 429 ",
-    "volume/2026-10: HTTP 429 ",
-    "volume/2026-11: HTTP 429 "
-  ]
+  "warnings": []
 }
