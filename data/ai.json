@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-30T01:49:39Z",
+  "updated": "2026-12-31T01:36:46Z",
   "source": "arXiv API (cs.CV · cs.LG · eess.IV), filtered to Earth-observation context",
   "window": "last 12 months",
   "trackCounts": {
-    "foundation": 5,
-    "vlm": 5,
-    "sar": 5,
+    "foundation": 0,
+    "vlm": 0,
+    "sar": 0,
     "ssl": 5,
     "agentic": 5,
     "restoration": 5
@@ -60,32 +60,8 @@
       "count": 68
     }
   ],
-  "count": 30,
+  "count": 15,
   "papers": [
-    {
-      "track": "foundation",
-      "title": "Task-Driven Collaborative Inference for Remote Sensing Foundation Models in LEO Satellite Networks",
-      "authors": "Wenyu Liang, Zesong Fei, Xinyi Wang 외 2명",
-      "url": "https://arxiv.org/abs/2612.44357v1",
-      "date": "2026-12-28",
-      "summary": "Remote sensing foundation models offer new opportunities for intelligent Earth observation, yet their substantial computing and communication demands pose challenges to timely inference in low-Earth-orbit(LEO) satellite networks. In this article, we present a…"
-    },
-    {
-      "track": "vlm",
-      "title": "Semantics Without Borders: Dual-Timescale Knowledge Consolidation for Bidirectional Cross-Domain Class-Incremental Segmentation",
-      "authors": "Lulu Shi, Yaqi Shang, Chunchao Li 외 2명",
-      "url": "https://arxiv.org/abs/2612.44499v1",
-      "date": "2026-12-28",
-      "summary": "Real-world multimodal remote sensing segmentation must accommodate both an expanding set of land-cover classes and regional domain shifts. Although substantial progress has been made in addressing these challenges separately, new-class annotations often becom…"
-    },
-    {
-      "track": "vlm",
-      "title": "FreqRoute: Frequency-Guided Low-Rank Adaptation for Fine-Grained Remote Sensing Vision-Language Understanding",
-      "authors": "Jiahao Li, Xiaohe Li, Jie Huang 외 6명",
-      "url": "https://arxiv.org/abs/2612.43116v1",
-      "date": "2026-12-27",
-      "summary": "Remote sensing visual question answering (VQA) requires models to integrate global structure and fine-grained visual evidence across spatial locations and scales according to the question. Models trained on general-purpose multimodal pretraining and instructi…"
-    },
     {
       "track": "ssl",
       "title": "Spatio-Temporal Transformers For Long Term NDVI Prediction",
@@ -95,92 +71,12 @@
       "summary": "Satellite Image Time Series (SITS) analysis is essential for understanding environmental dynamics and forecasting future trends. This study introduces a novel spatio-temporal transformer-based model for long-term Normalized Difference Vegetation Index (NDVI) …"
     },
     {
-      "track": "vlm",
-      "title": "TerraEvo: Skill-Guided Self-Evolution of Earth Observation Vision-Language Models",
-      "authors": "Mustansar Fiaz, Hiyam Debary, Paolo Fraccaro 외 3명",
-      "url": "https://arxiv.org/abs/2612.42310v1",
-      "date": "2026-12-25",
-      "summary": "Remote-sensing vision-language models (VLMs) remain heavily dependent on human-annotated supervision, constraining their scalability across increasingly diverse Earth observation (EO) imagery. Self-evolution offers a promising alternative, yet sustaining the …"
-    },
-    {
-      "track": "vlm",
-      "title": "LIFT: Feature Transport for Utility-Preserving CLIP Unlearning",
-      "authors": "Tran Dinh Tien, Zhiqiang Shen",
-      "url": "https://arxiv.org/abs/2612.42126v1",
-      "date": "2026-12-25",
-      "summary": "As vision-language models such as CLIP are increasingly deployed in real-world applications, model owners may need to remove sensitive or harmful visual concepts without retraining from scratch. Machine unlearning provides a natural framework for this goal: r…"
-    },
-    {
-      "track": "sar",
-      "title": "Improving tropical cyclone representation in training data for global machine-learning weather prediction",
-      "authors": "Zeyi Niu, Wei Huang, Zhuo Wang 외 7명",
-      "url": "https://arxiv.org/abs/2612.41805v1",
-      "date": "2026-12-25",
-      "summary": "Global machine learning weather prediction (MLWP) models predict tropical cyclone (TC) tracks with high skill. However, they often oversmooth inner core vortex structures and underestimate extreme TC intensities. This limitation may stem from systematic vorte…"
-    },
-    {
       "track": "ssl",
       "title": "PHIDet: Profile-Guided Head Intervention for Few-Shot Remote Sensing Object Detection",
       "authors": "Yimeng Tao, Yan Ding, Bo Mo 외 1명",
       "url": "https://arxiv.org/abs/2612.41675v1",
       "date": "2026-12-25",
       "summary": "Few-shot remote sensing object detection requires a pretrained detector to use visual cues that may remain latent under limited supervision. In GroundingDINO, masking a single attention head can either improve or degrade detection, raising the question of how…"
-    },
-    {
-      "track": "foundation",
-      "title": "Mixture of Earths: A Layer-Selection Framework for Fusing Geospatial Foundation Models",
-      "authors": "Georgios Athanasiou, Carmen Oliver Huidobro, Christian Lange 외 7명",
-      "url": "https://arxiv.org/abs/2612.41252v2",
-      "date": "2026-12-24",
-      "summary": "Geospatial foundation models (GFMs) capture different aspects of Earth observation data, yet fusing them is fragile: a poorly chosen strategy can perform worse than a single model. We treat every layer of every frozen GFM as one pool of candidate members and …"
-    },
-    {
-      "track": "foundation",
-      "title": "How Much of the Satellite-Poverty Temporal Gap Is Survey Noise? Measuring and Respecting the Label-Noise Ceiling",
-      "authors": "Shammo Biswas, Md. Fahmid-Ul-Alam Juboraj, Md. Golam Rabiul Alam 외 1명",
-      "url": "https://arxiv.org/abs/2612.40961v1",
-      "date": "2026-12-24",
-      "summary": "Satellite imagery can map local wealth where household surveys are sparse, but predicting wealth change, which program evaluation and monitoring require, is much harder. We show that much of this gap lies in the labels. Each \"ground truth\" averages the asset …"
-    },
-    {
-      "track": "foundation",
-      "title": "Maps as Claims: OpenMapTrust for Verifying Open Vector Maps Against Earth Observation Evidence",
-      "authors": "Yuzhe Sun, Zhe Dong, Haochen Jiang 외 3명",
-      "url": "https://arxiv.org/abs/2612.40468v1",
-      "date": "2026-12-24",
-      "summary": "Disaster response, urban planning, climate risk modeling, and geospatial AI rely on structured vector maps alongside Earth observation imagery. Because authoritative cadastres are costly and unevenly maintained, open vector maps exemplified by OpenStreetMap s…"
-    },
-    {
-      "track": "vlm",
-      "title": "ComplexLU: An Evidence-Assisted Multi-Modal Dataset for Complex Land-Use Segmentation",
-      "authors": "Guanjun Zhou, Jienan Lyu, Keyang Zhang 외 7명",
-      "url": "https://arxiv.org/abs/2612.40959v1",
-      "date": "2026-12-24",
-      "summary": "Thematic mapping of complex land-use categories is essential for regional planning and sustainable development. However, complex functional regions exhibit diverse spatial configurations and are often characterized by multiple constituent elements, making the…"
-    },
-    {
-      "track": "sar",
-      "title": "SAR Pixel Transformation using Custom-Loss U-Net for Glacier Facies Segmentation",
-      "authors": "Bikash C. Mahato, Gulab Singh",
-      "url": "https://arxiv.org/abs/2612.41081v1",
-      "date": "2026-12-24",
-      "summary": "Glacier facies segmentation in Synthetic Aperture Radar (SAR) images is critical for monitoring glacier health in all-weather conditions and understanding their response to climate change. SAR image segmentation is difficult due to high levels of coherent spe…"
-    },
-    {
-      "track": "sar",
-      "title": "Mamba-oil: A Compact State-Space Network with Physical Priors for Oil Spill Segmentation in SAR Imagery",
-      "authors": "Artem Vrenev, Artem Malyshko, Anton Kanev",
-      "url": "https://arxiv.org/abs/2612.41051v1",
-      "date": "2026-12-24",
-      "summary": "Oil spill detection in synthetic aperture radar (SAR) imagery is hindered by a long-tailed class distribution and the systematic confusion of oil slicks with look-alike phenomena. Convolutional networks have limited receptive fields, whereas transformer- and …"
-    },
-    {
-      "track": "sar",
-      "title": "An Onboard Earth-Observation Processing Chain on a Dual-DPU CubeSat Module",
-      "authors": "Trong-An Bui, Wei-Ming Chen, Shu-Hung Chou 외 5명",
-      "url": "https://arxiv.org/abs/2612.40572v1",
-      "date": "2026-12-24",
-      "summary": "Neural networks for Earth observation are reported by benchmark accuracy and parameter count, and neither tells whether a model will run on the accelerator a CubeSat carries. This paper reports the deployment of a five-stage onboard processing chain on flight…"
     },
     {
       "track": "agentic",
@@ -197,22 +93,6 @@
       "url": "https://arxiv.org/abs/2612.40364v1",
       "date": "2026-12-24",
       "summary": "Registering sub-meter optical and synthetic aperture radar (SAR) imagery remains a persistent challenge due to fundamental differences in sensor physics and viewing geometry, compounded by spatially varying misalignment from terrain relief. Conventional pipel…"
-    },
-    {
-      "track": "foundation",
-      "title": "Calibration Without a Calibration Set: Analytic Leave-One-Out Temperature Scaling for Ridge Classifiers",
-      "authors": "Farhad Pourkamali-Anaraki, Nisar R. Ahmed",
-      "url": "https://arxiv.org/abs/2612.39656v1",
-      "date": "2026-12-23",
-      "summary": "Ridge classifiers provide an analytic approach to adapting pretrained models to downstream classification tasks by learning a linear prediction head through regularized least squares on frozen feature representations. However, applying softmax directly to the…"
-    },
-    {
-      "track": "sar",
-      "title": "Scaling Graph Neural Bandits to Million-Molecule Virtual Screening",
-      "authors": "Zakaria Shams Siam, Yongchan Hong, Vsevolod Katritch 외 3명",
-      "url": "https://arxiv.org/abs/2612.37496v1",
-      "date": "2026-12-22",
-      "summary": "Molecules are naturally represented as graphs, making graph neural networks well suited for virtual screening. However, scaling graph-bandit methods to millions of molecules remains computationally challenging. Graph neural network phased elimination (GNN-PE)…"
     },
     {
       "track": "agentic",
@@ -303,5 +183,9 @@
       "summary": "Satellite Image Time Series (SITS) provide rich temporal information for a wide range of remote sensing (RS) applications. Although recent Geospatial Foundation Models (GFMs) have demonstrated strong representation learning capabilities through large-scale se…"
     }
   ],
-  "warnings": []
+  "warnings": [
+    "foundation: The read operation timed out",
+    "vlm: HTTP Error 429: Unknown Error",
+    "sar: HTTP Error 429: Too Many Requests"
+  ]
 }

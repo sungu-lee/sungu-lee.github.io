@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-30T01:47:46Z",
+  "updated": "2026-12-31T01:33:46Z",
   "sources": [
     "arXiv"
   ],
-  "count": 18,
-  "aiCount": 17,
+  "count": 17,
+  "aiCount": 8,
   "categories": [
     "High-resolution EO",
     "Standard products · L1",
@@ -15,15 +15,6 @@
     "Multi-sensor fusion"
   ],
   "items": [
-    {
-      "source": "arXiv",
-      "cat": "Multi-sensor fusion",
-      "title": "FreqRoute: Frequency-Guided Low-Rank Adaptation for Fine-Grained Remote Sensing Vision-Language Understanding",
-      "url": "https://arxiv.org/abs/2612.43116v1",
-      "date": "2026-12-27",
-      "summary": "Remote sensing visual question answering (VQA) requires models to integrate global structure and fine-grained visual evidence across spatial locations and scales according to the question. Models trained on general-purpose multimodal pretr…",
-      "ai": true
-    },
     {
       "source": "arXiv",
       "cat": "L2 value-added",
@@ -49,15 +40,6 @@
       "url": "https://arxiv.org/abs/2612.40959v1",
       "date": "2026-12-24",
       "summary": "Thematic mapping of complex land-use categories is essential for regional planning and sustainable development. However, complex functional regions exhibit diverse spatial configurations and are often characterized by multiple constituent …",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "Multi-sensor fusion",
-      "title": "InstructCD: A Unified Instruction-Following Frameworkfor Remote Sensing Change Detection",
-      "url": "https://arxiv.org/abs/2612.40454v1",
-      "date": "2026-12-24",
-      "summary": "Remote-sensing change detection has diverged into four paradigms: binary, semantic, referring, and reasoning, each addressed by specialized models and increasingly driven by natural-language instructions. Existing unified models cover only…",
       "ai": true
     },
     {
@@ -89,29 +71,11 @@
     },
     {
       "source": "arXiv",
-      "cat": "Optical · multispectral",
-      "title": "SERA-D: Mapping Canopy Height Change Directly from Sentinel Time Series",
-      "url": "https://arxiv.org/abs/2612.37275v1",
-      "date": "2026-12-22",
-      "summary": "Monitoring forest growth and disturbances is essential for carbon accounting and forest management. Most products derived from satellite imagery map tree cover loss as a binary label at 10 to 30 m resolution. They largely miss small distur…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
       "cat": "High-resolution EO",
       "title": "Eliciting Visual Reasoning in Vision-Language Agents for Building Damage Assessment",
       "url": "https://arxiv.org/abs/2612.33401v1",
       "date": "2026-12-20",
       "summary": "Building damage assessment is critical to disaster response. Agents driven by vision-language models (VLMs) can autonomously orchestrate perception, reasoning, and tool use, offering greater flexibility than single-purpose algorithms. Howe…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "Optical · multispectral",
-      "title": "What from Tokens, Where from Pixels: A Lightweight Image-Guided Segmentation Head for Geospatial Foundation Models",
-      "url": "https://arxiv.org/abs/2612.32332v1",
-      "date": "2026-12-19",
-      "summary": "Geospatial foundation models (GFMs) are increasingly used for semantic segmentation of satellite imagery, where labels are scarce and expensive. However, the standard segmentation heads decode from the encoder tokens alone, which are 8 to …",
       "ai": true
     },
     {
@@ -125,56 +89,83 @@
     },
     {
       "source": "arXiv",
-      "cat": "Optical · multispectral",
-      "title": "IIT Patna at \"ICPR 2026 Competition on Beyond Visible Spectrum: AI for Agriculture 2026\"",
-      "url": "https://arxiv.org/abs/2612.28273v1",
-      "date": "2026-12-17",
-      "summary": "The competition \"Beyond Visible Spectrum: AI for Agriculture 2026\" focused on leveraging multimodal and multispectral remote sensing data for automated crop disease recognition. We participated in both competition tasks with three independ…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "Optical · multispectral",
-      "title": "Latent Diffusion with a Detail Prior for Continuous Remote Sensing Super-Resolution",
-      "url": "https://arxiv.org/abs/2612.27968v1",
-      "date": "2026-12-17",
-      "summary": "Continuous super-resolution reconstructs a remote sensing image on a user-selected grid, where narrow gaps and repeated boundaries may occupy only a few pixels in the observation. A latent diffusion model can generate plausible detail at t…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "Hyperspectral",
-      "title": "A Hybrid Lightweight DNN Framework for Artificial Degreening Detection in Lemons Leveraging Hyperspectral Imaging",
-      "url": "https://arxiv.org/abs/2612.26969v1",
-      "date": "2026-12-16",
-      "summary": "Artificial degreening is used in the fruit supply chain to modify peel colour, raising concerns about the reliability of visual inspection for distinguishing naturally and artificially degreened fruits. In lemons, surface appearance alone …",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "SAR",
-      "title": "InFORM: InSAR Foundation Model for Observation and Risk Monitoring",
-      "url": "https://arxiv.org/abs/2612.24040v2",
-      "date": "2026-12-15",
-      "summary": "Despite the growing global archive of interferometric synthetic aperture radar (InSAR) observations, our ability to generalize deformation patterns across regions remains limited. Here we introduce InFORM (InSAR Foundation Model for Observ…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "Hyperspectral",
-      "title": "Onboard Georeferencing on a CubeSat: In-Orbit Demonstration Enabling Location-Aware Data Reduction",
-      "url": "https://arxiv.org/abs/2612.22104v1",
-      "date": "2026-12-14",
-      "summary": "Small satellites increasingly carry high data-rate payloads, but they are still constrained in downlink capabilities. Onboard processing can reduce the data volume to be transmitted to the ground. Many applications require the captured dat…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
       "cat": "L2 value-added",
       "title": "Semantics Without Borders: Dual-Timescale Knowledge Consolidation for Bidirectional Cross-Domain Class-Incremental Segmentation",
       "url": "https://arxiv.org/abs/2612.44499v1",
       "date": "2026-12-28",
       "summary": "Real-world multimodal remote sensing segmentation must accommodate both an expanding set of land-cover classes and regional domain shifts. Although substantial progress has been made in addressing these challenges separately, new-class ann…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "High-resolution EO",
+      "title": "LNEM: Lunar Neural Elevation Model",
+      "url": "https://arxiv.org/abs/2612.42683v1",
+      "date": "2026-12-26",
+      "summary": "High-resolution and high-precision digital elevation models (DEMs) of the lunar surface are essential for landing site selection and geological research. However, traditional stereo matching provides a limited representation of the 3D scen…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "High-resolution EO",
+      "title": "Within-Day Movement of Wildfire Ignition Risk: A Forecast-Driven Detection and Intensity Framework",
+      "url": "https://arxiv.org/abs/2612.36067v1",
+      "date": "2026-12-22",
+      "summary": "Wildfire ignitions are not spread evenly across the day, yet the forecasts used to prepare for them are issued as a single daily map. This creates a temporal mismatch as response resources are staged hour by hour, while ignition risk is re…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "High-resolution EO",
+      "title": "GeoSkill: Benchmarking and Evolving Domain Skills for Remote-Sensing Multimodal Agents",
+      "url": "https://arxiv.org/abs/2612.32926v1",
+      "date": "2026-12-20",
+      "summary": "Ultra-high-resolution (UHR) remote-sensing interpretation requires coordinating local visual inspection and broader spatial analysis under task-specific constraints. Domain skills encode these procedures as reusable guidance, but whether a…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "Standard products · L1",
+      "title": "Product-Level RPC Refinement from Sparse Local Bundle Adjustment for High-Resolution Remote Sensing Imagery",
+      "url": "https://arxiv.org/abs/2612.24485v1",
+      "date": "2026-12-15",
+      "summary": "Bundle adjustment is commonly used to refine Rational Polynomial Coefficients (RPCs) in optical satellite imagery. However, the large size of modern satellite products makes exhaustive correspondence extraction across the full image footpr…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "Standard products · L1",
+      "title": "GeoRefiner: Ephemeris- and Attitude-Free Georeferencing of Satellite Imagery via Deep Feature Matching and Rational Function Models",
+      "url": "https://arxiv.org/abs/2612.14524v1",
+      "date": "2026-12-09",
+      "summary": "Small satellites often lack accurate geolocation, limiting their use in precision Earth observation applications such as disaster monitoring. For PhiSat-2, the observed onboard georeferencing errors reach 5.6-35.9 km. We present GeoRefiner…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "Standard products · L1",
+      "title": "MapLift: Multi-View Pointmap Prediction from Orthorectified Satellite Imagery",
+      "url": "https://arxiv.org/abs/2612.14409v1",
+      "date": "2026-12-09",
+      "summary": "Overlapping satellite maps capture buildings from different viewing directions, offering a source of observations for urban 3D reconstruction. Their geometry, however, differs from that of raw satellite images: terrain orthorectification a…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "Standard products · L1",
+      "title": "Belief-Driven Quantum Magnetometer Control for GPS-Denied Navigation",
+      "url": "https://arxiv.org/abs/2611.28416v1",
+      "date": "2026-11-20",
+      "summary": "Autonomous vehicles increasingly need to navigate without satellite positioning. Magnetic anomaly navigation (Mag-Nav) with quantum magnetometers offers a passive, unjammable fix, but the low size-weight-and-power (SWaP) sensors that small…",
+      "ai": false
+    },
+    {
+      "source": "arXiv",
+      "cat": "Standard products · L1",
+      "title": "RSAJEV: Training-Free Abstaining Prototype Memory for Eliminating Silent Hallucination in JEV-Based Remote Sensing Classification",
+      "url": "https://arxiv.org/abs/2610.15742v1",
+      "date": "2026-10-11",
+      "summary": "Scene classification of remote sensing imagery with multimodal large language models (MLLMs) is formulated as a single-forward-pass decision problem: candidate class names are lettered options in the prompt, a registered answer slot is con…",
       "ai": false
     }
   ]
