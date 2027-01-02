@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T01:48:55Z",
+  "updated": "2027-01-02T01:50:30Z",
   "sources": [
     "arXiv"
   ],
@@ -15,6 +15,15 @@
     "Multi-sensor fusion"
   ],
   "items": [
+    {
+      "source": "arXiv",
+      "cat": "High-resolution EO",
+      "title": "Towards Regional Solar Power Modelling with High-Resolution Cloud Mapping from Satellite and All-Sky Imagery",
+      "url": "https://arxiv.org/abs/2612.50450v1",
+      "date": "2026-12-31",
+      "summary": "All-sky cameras and geostationary (GEO) satellites are essential measurement means for monitoring changing cloud conditions, on which solar power nowcasting heavily relies. However, georeferencing clouds from distorted sky images is diffic…",
+      "ai": true
+    },
     {
       "source": "arXiv",
       "cat": "High-resolution EO",
@@ -103,15 +112,6 @@
       "url": "https://arxiv.org/abs/2612.38809v1",
       "date": "2026-12-23",
       "summary": "Deep learning models have recently enabled the on-demand generation of land cover and land use maps: given any area and date, a map can be produced on the fly rather than waiting for a periodic product. This flexibility exposes a key weakn…",
-      "ai": true
-    },
-    {
-      "source": "arXiv",
-      "cat": "High-resolution EO",
-      "title": "Generative sea ice forecasting with data-driven weather ensembles",
-      "url": "https://arxiv.org/abs/2612.37961v1",
-      "date": "2026-12-22",
-      "summary": "Ships in polar waters plan their routes around and among sea ice features that can shift by several kilometres overnight. Yet operational high-resolution sea ice forecasts are scarce, often deterministic and mostly limited to the Arctic, l…",
       "ai": true
     },
     {
